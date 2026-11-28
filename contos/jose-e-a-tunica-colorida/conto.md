@@ -4,7 +4,7 @@ categoria: biblicas
 idade: 5+
 resumo: José ganha uma túnica especial, é levado para longe pelos irmãos e, anos depois, perdoa a todos.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Recontado de Gênesis 37 a 45, com palavras próprias e bem resumido.
   - Ficaram de fora a mulher de Potifar e os detalhes da prisão; a prisão aparece só como "um tempo difícil". O poço e a venda aos mercadores foram mantidos, sem violência.

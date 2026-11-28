@@ -4,7 +4,7 @@ categoria: fabulas
 idade: 3+
 resumo: Um leão poupa um ratinho, que promete retribuir. O leão dá risada, até o dia em que fica preso numa rede.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fábula de Esopo, de domínio público, recontada com palavras próprias.
 ---

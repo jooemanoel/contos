@@ -4,7 +4,7 @@ categoria: fadas
 idade: 4+
 resumo: Cinderela, que vivia entre as cinzas do fogão, vai ao baile com a ajuda da fada madrinha e perde um sapatinho de cristal.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Conto de Perrault ("Cendrillon"), de domínio público, recontado com palavras próprias. Nada dos filmes (nomes dos ratinhos, músicas, vestido azul).
   - Ficaram de fora as partes cruéis da versão dos Grimm (as irmãs cortando os pés, os pássaros bicando os olhos). No final, como em Perrault, Cinderela perdoa as irmãs.

@@ -4,7 +4,7 @@ categoria: folclore
 idade: 4+
 resumo: Dois caçadores entram na floresta para derrubar árvores e caçar demais, mas o menino de pés virados para trás não deixa.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Lenda tradicional do folclore brasileiro, de origem tupi. Elementos da tradição — o Curupira é um menino de cabelos de fogo e pés virados para trás, que deixa pegadas confusas; protege a mata e os animais; assobia e faz os caçadores se perderem; costuma ser agradado com presentes deixados na mata.
   - Os caçadores Zé e Juca, a menina Cauã (nome tupi) e a sequência da história são inventados.

@@ -4,7 +4,7 @@ categoria: folclore
 idade: 4+
 resumo: Na Amazônia, quando o uirapuru canta, toda a floresta fica em silêncio para escutar.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Lenda tradicional da Amazônia. Elementos da tradição — o uirapuru é um passarinho pequeno de canto belíssimo; quando ele canta, os outros pássaros se calam para ouvir; ele canta poucos dias por ano; é considerado um amuleto de sorte e de amor. Numa versão, um jovem guerreiro apaixonado foi transformado em uirapuru pelo deus Tupã.
   - O pássaro é de verdade (Cyphorhinus arada). A parte romântica foi trocada por uma amizade entre dois irmãos, inventados.

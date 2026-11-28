@@ -4,7 +4,7 @@ categoria: folclore
 idade: 5+
 resumo: Uma jovem indígena sonha em virar estrela e é transformada pela Lua na flor mais bonita das águas da Amazônia.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Lenda tradicional da Amazônia, de origem tupi-guarani. Elementos da tradição — os indígenas acreditavam que a Lua (Jaci) transformava as moças mais bonitas em estrelas; a jovem Naiá sonhava com isso; ao ver o reflexo da Lua no lago, se joga para alcançá-la; Jaci, comovida, a transforma na vitória-régia, a "estrela das águas".
   - Na lenda, Naiá se afoga. Aqui ela entra no lago, e a transformação acontece "antes que a água a levasse", sem falar em morte.

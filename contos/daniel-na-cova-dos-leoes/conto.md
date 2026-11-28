@@ -4,7 +4,7 @@ categoria: biblicas
 idade: 4+
 resumo: Daniel continua orando mesmo quando uma lei proíbe, passa a noite com os leões e amanhece sem nenhum arranhão.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Recontado de Daniel 6, com palavras próprias.
   - O final do capítulo (os acusadores jogados aos leões) foi omitido. Aqui, os acusadores são só "envergonhados" e o rei muda a lei.

@@ -4,7 +4,7 @@ categoria: ficcao
 idade: 3+
 resumo: Bento, um guarda-chuva amarelo, sonha em voar como os passarinhos, até que um dia de vento realiza o seu desejo.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - História original.
 ---

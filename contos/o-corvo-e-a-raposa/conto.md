@@ -4,7 +4,7 @@ categoria: fabulas
 idade: 3+
 resumo: Um corvo com um queijo no bico se deixa levar pelos elogios de uma raposa esperta.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fábula de Esopo e La Fontaine, de domínio público, recontada com palavras próprias.
 ---

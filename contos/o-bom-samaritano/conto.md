@@ -4,7 +4,7 @@ categoria: biblicas
 idade: 4+
 resumo: Um viajante machucado fica caído na estrada, e quem para para ajudar é justamente quem ninguém esperava.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Parábola contada por Jesus em Lucas 10:25-37, recontada com palavras próprias.
   - Jesus aparece só no começo e no fim, conversando, e não é desenhado. O assalto é contado sem violência ("levaram tudo e o deixaram machucado").

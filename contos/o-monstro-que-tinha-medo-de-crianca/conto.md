@@ -4,7 +4,7 @@ categoria: ficcao
 idade: 3+
 resumo: Debaixo da cama do Tomás mora um monstro peludo que morre de medo dele. Os dois vão descobrir que não precisam ter medo um do outro.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - História original, para a hora de dormir. O monstro é peludo, de olhos grandes e nada assustador.
 ---

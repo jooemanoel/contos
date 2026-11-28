@@ -4,7 +4,7 @@ categoria: ficcao
 idade: 3+
 resumo: Parafuso é um robô de fábrica que descobre uma sementinha e aprende que algumas coisas não podem ser apressadas.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - História original.
 ---

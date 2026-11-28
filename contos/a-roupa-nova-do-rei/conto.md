@@ -4,7 +4,7 @@ categoria: fadas
 idade: 5+
 resumo: Dois espertalhões vendem ao rei um tecido "invisível", e só uma criança tem coragem de dizer a verdade.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Conto de Hans Christian Andersen ("A roupa nova do imperador"), de domínio público, recontado com palavras próprias.
   - O rei não aparece nu no desenho: aparece de ceroulas compridas, para manter a graça sem constrangimento.

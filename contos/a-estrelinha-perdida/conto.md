@@ -4,7 +4,7 @@ categoria: ficcao
 idade: 3+
 resumo: Uma estrelinha cai do céu no quintal de uma menina, e as duas precisam descobrir um jeito de ela voltar para casa.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - História original, para a hora de dormir. Termina com a menina adormecendo.
 ---

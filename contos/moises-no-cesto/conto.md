@@ -4,7 +4,7 @@ categoria: biblicas
 idade: 3+
 resumo: Para salvar o filho, uma mãe coloca o bebê num cestinho no rio, e a irmã Miriã fica de olho até ele ser encontrado.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Recontado de Êxodo 2:1-10, com palavras próprias.
   - A ordem do faraó contra os bebês aparece só como "levar os bebês meninos embora", sem dizer o que aconteceria com eles.

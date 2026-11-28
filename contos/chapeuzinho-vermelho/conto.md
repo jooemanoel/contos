@@ -4,7 +4,7 @@ categoria: fadas
 idade: 4+
 resumo: Uma menina leva doces para a avó, conversa com quem não devia no meio da floresta e aprende a não sair do caminho.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Conto de Perrault e dos irmãos Grimm, de domínio público, recontado com palavras próprias.
   - Na versão dos Grimm, o lobo engole a avó e a menina, e o caçador abre a barriga dele. Aqui a avó se esconde no armário quando o lobo entra, o lenhador chega a tempo, e o lobo foge pela floresta.

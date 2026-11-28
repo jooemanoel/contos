@@ -4,7 +4,7 @@ categoria: historicas
 idade: 5+
 resumo: Há mais de trezentos anos, um brasileiro de Santos mostrou ao rei de Portugal um balãozinho que subia pelo ar.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — Bartolomeu Lourenço de Gusmão nasceu em 1685 em Santos (então parte do Brasil colônia); estudou e foi para Portugal; em agosto de 1709, em Lisboa, mostrou ao rei Dom João V e à corte um pequeno balão de papel que subiu com ar quente; num dos testes o balão pegou fogo em cortinas do palácio; desenhou também uma máquina voadora chamada Passarola; ficou conhecido como "o padre voador".
   - A cena exata do fogo nas cortinas vem de relatos da época, com detalhes que variam. Diálogos inventados.

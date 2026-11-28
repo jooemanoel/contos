@@ -4,7 +4,7 @@ categoria: fabulas
 idade: 4+
 resumo: Um casal tem uma galinha que bota um ovo de ouro por dia, mas a pressa de ficar rico põe tudo a perder.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fábula de Esopo, de domínio público, recontada com palavras próprias.
   - Na versão antiga, o dono mata a galinha para procurar o ouro dentro dela. Aqui ele a assusta tanto com a pressa e as exigências que ela foge para a floresta e não volta. A lição (a ganância perde o que tem) se mantém.

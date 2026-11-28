@@ -4,7 +4,7 @@ categoria: historicas
 idade: 5+
 resumo: Um médico mineiro descobre como fazer um remédio contra veneno de cobra e salva milhares de pessoas no campo.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — Vital Brazil Mineiro da Campanha nasceu em 1865 em Campanha, Minas Gerais; foi médico no interior de São Paulo, onde viu muitas mortes por picada de cobra; estudou os venenos e descobriu que cada tipo de cobra pedia um soro diferente (o soro "específico"); dirigiu o Instituto Butantan, criado em 1901 em São Paulo; os agricultores mandavam cobras em caixas pelo trem e recebiam soro em troca.
   - Simplificações — o soro é feito com cavalos, que recebem um pouquinho de veneno e produzem defesas; isso aparece de forma leve. Diálogos inventados.

@@ -4,7 +4,7 @@ categoria: fabulas
 idade: 4+
 resumo: Um menino que cuidava das ovelhas grita "lobo!" de brincadeira, até o dia em que o lobo aparece de verdade.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fábula de Esopo, de domínio público, recontada com palavras próprias.
   - Na versão antiga, o lobo come as ovelhas (às vezes o menino também). Aqui as ovelhas se espalham e se escondem, e o menino passa a noite procurando; o susto é a lição.

@@ -4,7 +4,7 @@ categoria: ficcao
 idade: 3+
 resumo: Gigi nasceu com o pescoço mais curto de todas as girafas e descobre que ser diferente também tem suas vantagens.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - História original.
 ---

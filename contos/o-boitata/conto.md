@@ -4,7 +4,7 @@ categoria: folclore
 idade: 5+
 resumo: Uma cobra de fogo enorme protege os campos e as matas das queimadas, e um menino descobre isso numa noite escura.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Lenda tradicional do folclore brasileiro (o nome vem do tupi "mboî tatá", cobra de fogo). Elementos da tradição — uma cobra enorme de olhos de fogo, que brilha à noite nos campos; numa versão, surgiu de um grande dilúvio, quando comeu os olhos dos bichos mortos e ficou iluminada; protege as matas contra quem põe fogo nelas.
   - A parte de comer olhos foi trocada por "guardou a luz dos vaga-lumes e das estrelas". O menino Bento e o fazendeiro são inventados.

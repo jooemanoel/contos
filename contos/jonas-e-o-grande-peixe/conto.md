@@ -4,7 +4,7 @@ categoria: biblicas
 idade: 4+
 resumo: Jonas tenta fugir de uma missão, vai parar dentro de um peixe enorme e descobre que Deus dá novas chances.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Recontado do livro de Jonas, com palavras próprias.
   - A maldade de Nínive aparece só como "as pessoas faziam muitas coisas erradas". O capítulo 4 (a planta e a raiva de Jonas) foi resumido numa frase final.

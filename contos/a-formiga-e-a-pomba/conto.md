@@ -4,7 +4,7 @@ categoria: fabulas
 idade: 3+
 resumo: Uma pomba salva uma formiguinha que caiu no rio, e a formiga encontra um jeito de retribuir.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fábula de Esopo e La Fontaine, de domínio público, recontada com palavras próprias.
   - Na versão antiga o caçador quer matar a pomba com uma flecha ou estilingue. Aqui ele quer pegá-la numa rede, e a formiga pica o pé dele.

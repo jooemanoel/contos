@@ -4,7 +4,7 @@ categoria: fadas
 idade: 3+
 resumo: Um burro, um cachorro, um gato e um galo, já velhinhos, formam uma banda e espantam uns ladrões com a sua cantoria.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Conto dos irmãos Grimm, de domínio público, recontado com palavras próprias.
   - Os donos que queriam se livrar dos bichos aparecem de forma leve ("não queria mais cuidar dele").

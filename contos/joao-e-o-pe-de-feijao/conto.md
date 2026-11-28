@@ -4,7 +4,7 @@ categoria: fadas
 idade: 4+
 resumo: João troca a vaca por feijões mágicos, sobe num pé de feijão até as nuvens e encontra o castelo de um gigante.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Conto popular inglês, de domínio público, recontado com palavras próprias.
   - Na versão antiga, João rouba três vezes e o gigante morre ao cair. Aqui João sobe uma vez, recupera a galinha que o gigante tinha tomado do povo da vila, e o gigante não cai: o pé de feijão é cortado depois que ele volta, e ele fica lá em cima, sem conseguir descer.

@@ -4,7 +4,7 @@ categoria: fabulas
 idade: 3+
 resumo: Uma raposa tenta de tudo para alcançar um cacho de uvas e, quando não consegue, diz que elas estavam verdes.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fábula de Esopo, de domínio público, recontada com palavras próprias.
   - Acrescentei um final em que a raposa admite a verdade e pede ajuda à girafa, para mostrar o outro lado da lição.

@@ -4,7 +4,7 @@ categoria: historicas
 idade: 6+
 resumo: Machado de Assis nasceu pobre, aprendeu quase tudo sozinho e se tornou o maior escritor do Brasil.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — Joaquim Maria Machado de Assis nasceu em 1839 no Morro do Livramento, no Rio de Janeiro; o pai, pintor de paredes, era filho de pessoas escravizadas que conquistaram a liberdade; a mãe, portuguesa dos Açores, morreu quando ele tinha uns dez anos; estudou pouco na escola e aprendeu muito sozinho, inclusive francês; trabalhou como aprendiz de tipógrafo (montando letras para imprimir) e depois em jornais; escreveu romances, contos e poemas; foi o primeiro presidente da Academia Brasileira de Letras (1897).
   - A cena da padaria onde ele teria aprendido francês é contada em biografias, mas não é certa; está como "dizem que".

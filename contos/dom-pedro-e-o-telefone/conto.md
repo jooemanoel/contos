@@ -4,7 +4,7 @@ categoria: historicas
 idade: 5+
 resumo: O imperador do Brasil, que adorava ciência, foi um dos primeiros a ouvir um telefone, numa feira nos Estados Unidos.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — Dom Pedro II foi imperador do Brasil de 1840 a 1889; era apaixonado por ciência, livros e línguas; em 1876 visitou a Exposição do Centenário, na Filadélfia (Estados Unidos), e lá parou para ver a invenção de Alexander Graham Bell, o telefone; pouco depois, o Brasil teve um dos primeiros telefones fora dos Estados Unidos, instalado para o imperador no Rio de Janeiro.
   - A frase "Meu Deus, isto fala!" é contada em muitos livros, mas não há certeza de que ele tenha dito exatamente isso. Mantive como "dizem que ele exclamou".

@@ -4,7 +4,7 @@ categoria: fadas
 idade: 3+
 resumo: Um filhote diferente dos irmãos é deixado de lado por todos, até descobrir quem ele realmente é.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Conto de Hans Christian Andersen, de domínio público, recontado com palavras próprias e encurtado.
   - O inverno sozinho foi suavizado; ele passa o frio na casa de um lavrador gentil.

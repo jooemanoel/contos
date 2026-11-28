@@ -4,7 +4,7 @@ categoria: historicas
 idade: 6+
 resumo: Na Polônia, meninas não podiam ir à universidade. Maria estudou escondida, foi para Paris e ganhou dois prêmios Nobel.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — Maria Skłodowska nasceu em 1867 em Varsóvia, na Polônia, então dominada pela Rússia; a universidade de lá não aceitava mulheres, e ela estudou na "universidade volante", que funcionava escondida; trabalhou como governanta para ajudar a irmã a estudar em Paris e depois foi também; estudou na Sorbonne; casou-se com Pierre Curie; descobriram os elementos polônio (nome em homenagem à Polônia) e rádio; ela foi a primeira mulher a ganhar um Nobel (Física, 1903, com Pierre e Becquerel) e a primeira pessoa a ganhar dois (Química, 1911); na Primeira Guerra criou carros com aparelhos de raio X para os hospitais.
   - Não se fala da morte de Pierre nem dos perigos da radiação para a saúde dela.

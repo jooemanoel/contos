@@ -4,7 +4,7 @@ categoria: ficcao
 idade: 4+
 resumo: Um lápis mágico desenha tudo o que Theo pede, até que o menino descobre que os desenhos mais bonitos são os que ele mesmo faz.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - História original.
 ---

@@ -4,7 +4,7 @@ categoria: folclore
 idade: 4+
 resumo: O boi mais bonito da fazenda passa mal, e toda a gente se junta, com música e dança, para trazê-lo de volta.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Festa e auto popular do Brasil, muito forte no Maranhão, no Pará e no Amazonas (onde se chama Boi-Bumbá). Elementos da tradição — Pai Francisco e Mãe Catirina; Catirina, grávida, tem desejo de comer a língua do boi mais bonito da fazenda; Pai Francisco tira a língua do boi; o boi "morre"; o fazendeiro manda prender Francisco; um pajé ou curandeiro faz o boi ressuscitar; todos festejam com música e dança.
   - Aqui o boi não morre nem tem a língua cortada: Francisco leva o boi escondido para a festa, o boi come demais e desmaia de cansaço, e o pajé o acorda. A festa no final é a da tradição.

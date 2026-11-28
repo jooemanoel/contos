@@ -4,7 +4,7 @@ categoria: historicas
 idade: 6+
 resumo: Uma senhora da Bahia deixou a sua casa para cuidar dos feridos e se tornou a primeira enfermeira do Brasil.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — Ana Justina Ferreira Néri nasceu em 1814 em Cachoeira, na Bahia; ficou viúva; quando começou a Guerra do Paraguai (1864 a 1870), os filhos foram convocados, e ela, com cerca de 50 anos, se ofereceu para trabalhar como enfermeira; cuidou de feridos nos hospitais de campanha; é contado que tratava também feridos do outro lado; ficou conhecida como "mãe dos brasileiros"; é considerada a primeira enfermeira do Brasil, e o seu nome está no Livro dos Heróis e Heroínas da Pátria.
   - A guerra aparece só como pano de fundo, sem batalhas. Um dos filhos dela morreu na guerra; isso foi omitido.

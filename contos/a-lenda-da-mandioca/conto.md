@@ -4,7 +4,7 @@ categoria: folclore
 idade: 6+
 resumo: Mani, uma menina muito querida de uma aldeia indígena, dá origem a uma planta que alimenta todo o povo.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Lenda tradicional de origem tupi. Elementos da tradição — Mani, uma menina de pele muito clara, nasce numa aldeia e é muito amada; morre ainda pequena, sem doença, e é enterrada dentro da oca; da sua cova nasce uma planta de raiz branca, a "Mani-oca" (casa de Mani), que alimenta o povo.
   - A morte é contada de forma suave ("adormeceu e não acordou mais") e foi deixada porque é o centro da lenda. Por isso a idade indicada é 6+. Vale ler antes e decidir se combina com a sua família.

@@ -4,7 +4,7 @@ categoria: biblicas
 idade: 3+
 resumo: Um pastor tem cem ovelhas, mas, quando falta uma, ele sai pela noite para procurá-la.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Parábola contada por Jesus em Lucas 15:3-7 e Mateus 18:12-14, recontada e ampliada com palavras próprias.
   - O nome da ovelhinha (Fofinha) e os detalhes da busca foram inventados.
