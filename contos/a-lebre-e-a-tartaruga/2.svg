@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>A lebre dormindo debaixo da árvore enquanto a tartaruga passa devagarinho</title>
+<g transform="translate(330 40)"><path d="M0 0 q-14 0 -12 -12 q2 -12 16 -10 q4 -14 20 -12 q14 2 14 14 q14 -2 14 10 q0 10 -12 10 Z" fill="#FFFFFF"/></g>
+<path d="M0 220 Q200 212 400 220"/>
+<g transform="translate(120 222) scale(1.6)"><path d="M0 0 V-42 M0 -24 l-10 -10 M0 -32 l9 -8"/><path d="M0 -42 C-33 -40 -36 -82 -13 -86 C-18 -112 20 -118 26 -94 C50 -96 54 -46 0 -42 Z" fill="#FFFFFF"/><path d="M-13 -70 q5 -4 10 0 M10 -82 q5 -4 10 0 M4 -57 q5 -4 10 0"/></g>
+<g transform="translate(130 218)"><path d="M-30 -4 q-10 -2 -10 4 q8 4 12 -2" fill="#FFFFFF"/><path d="M-30 0 Q-30 -30 0 -30 Q30 -30 30 0 Z" fill="#FFFFFF"/><path d="M24 -28 Q10 -40 -10 -40 Q8 -30 22 -24 M28 -24 Q20 -34 0 -46 Q20 -30 30 -20" fill="#FFFFFF"/><ellipse cx="34" cy="-12" rx="14" ry="11" fill="#FFFFFF"/><path d="M32 -14 q4 3 8 0"/><path d="M50 -40 h8 l-8 8 h8 M64 -56 h10 l-10 10 h10"/></g>
+<g transform="translate(280 232) scale(1.5)"><path d="M-14 0 v-6 M10 0 v-6"/><path d="M14 -8 q10 -2 12 -8 q-6 -6 -14 0" fill="#FFFFFF"/><path d="M-20 -6 Q-18 -28 0 -28 Q18 -28 20 -6 Z" fill="#FFFFFF"/><path d="M-10 -6 l4 -12 h12 l4 12 M-6 -18 l-8 -6 M10 -18 l6 -6"/><circle cx="21" cy="-14" r="1.2" fill="currentColor"/></g>
+<path d="M236 218 h-14 M240 208 h-10"/>
+<path d="M30 240 l4 -8 l4 8 M360 244 l4 -8 l4 8"/>
+</svg>

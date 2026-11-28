@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>A vó Dita contando a história do Saci para Tonico, perto do fogão a lenha</title>
+<path d="M0 236 H400"/>
+<path d="M240 236 V150 H380 V236" fill="#FFFFFF"/><path d="M240 170 H380 M262 236 v-40 h40 v40 M320 150 V90 h24 V150"/><path d="M270 196 q6 -16 12 -6 q4 -14 10 2"/>
+<path d="M300 150 q-8 -6 0 -14 h-12 v14 Z" fill="#FFFFFF"/><path d="M290 132 q2 -6 0 -10 M296 130 q2 -6 0 -10"/>
+<path d="M150 192 h50 v-6 h-50 Z M154 192 v44 M196 192 v44 M196 186 v-50" fill="#FFFFFF"/>
+<g transform="translate(175 238)"><path d="M-16 1 h10 M6 1 h10"/><path d="M-11 -76 Q-30 -60 -34 -46 M11 -76 Q26 -60 22 -44"/><path d="M-12 -82 L-24 0 L24 0 L12 -82 Z" fill="#FFFFFF"/><path d="M-10 -66 L-14 -24 L14 -24 L10 -66 Z" fill="#FFFFFF"/><circle cx="0" cy="-96" r="14" fill="#FFFFFF"/><circle cx="0" cy="-114" r="7" fill="#FFFFFF"/><path d="M-14 -100 Q0 -112 14 -100"/><circle cx="-5" cy="-95" r="4"/><circle cx="5" cy="-95" r="4"/><path d="M-1 -95 h2"/><path d="M-5 -86 q5 3 10 0"/></g>
+<g transform="translate(90 238)"><path d="M-6 -30 L-7 0 M6 -30 L7 0 M-13 1 h7 M6 1 h7"/><path d="M-12 -36 h24 v8 h-24 Z" fill="#FFFFFF"/><path d="M-12 -62 Q-20 -48 -18 -36 M12 -62 Q24 -58 30 -50"/><path d="M-12 -66 L-12 -34 L12 -34 L12 -66 Z" fill="#FFFFFF"/><circle cx="0" cy="-78" r="12" fill="#FFFFFF"/><path d="M-12 -82 Q0 -96 12 -82 Z M10 -82 h12" fill="#FFFFFF"/><circle cx="-4" cy="-77" r="1.4" fill="currentColor"/><circle cx="4" cy="-77" r="1.4" fill="currentColor"/><path d="M-4 -71 q4 3 8 0"/></g>
+<path d="M0 40 h120 V110 H0" /><path d="M60 40 V110"/>
+</svg>

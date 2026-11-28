@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>A cigarra, com frio e com um cachecol, batendo na porta do formigueiro coberto de neve</title>
+<path d="M0 212 Q200 204 400 212"/>
+<path d="M200 212 Q200 90 290 80 Q380 90 380 212 Z" fill="#FFFFFF"/>
+<path d="M210 140 q30 -10 60 0 q30 -10 60 0 q20 -6 44 0"/>
+<path d="M270 212 V170 Q290 154 310 170 V212 Z" fill="#FFFFFF"/><circle cx="302" cy="190" r="2" fill="currentColor"/>
+<path d="M286 160 h8 v-8 h-8 Z"/>
+<g transform="translate(210 222) scale(1.2)"><path d="M-6 -20 L-10 0 M6 -20 L10 0"/><path d="M-12 -60 Q-34 -40 -22 -8 Q-12 -30 -10 -50 Z M12 -60 Q34 -40 22 -8 Q12 -30 10 -50 Z" fill="#FFFFFF"/><ellipse cx="0" cy="-38" rx="10" ry="22" fill="#FFFFFF"/><path d="M-9 -34 h18 M-8 -26 h16"/><path d="M-8 -50 Q-14 -40 -10 -30 M8 -50 Q24 -60 40 -54"/><ellipse cx="0" cy="-68" rx="12" ry="10" fill="#FFFFFF"/><circle cx="-10" cy="-70" r="5" fill="#FFFFFF"/><circle cx="10" cy="-70" r="5" fill="#FFFFFF"/><circle cx="-10" cy="-70" r="2" fill="currentColor"/><circle cx="10" cy="-70" r="2" fill="currentColor"/><path d="M-4 -62 q4 3 8 0 M-4 -77 q-6 -12 -14 -12 M4 -77 q6 -12 14 -12"/><path d="M-10 -58 h20 v6 h-20 Z M4 -52 v14 h6 v-14" fill="#FFFFFF"/></g>
+<path d="M248 146 l6 -4 M252 158 l8 -2"/>
+<path d="M25 40 h10 M30 35 v10 M27 37 l6 6 M33 37 l-6 6"/><path d="M85 80 h10 M90 75 v10 M87 77 l6 6 M93 77 l-6 6"/><path d="M145 30 h10 M150 25 v10 M147 27 l6 6 M153 27 l-6 6"/><path d="M55 140 h10 M60 135 v10 M57 137 l6 6 M63 137 l-6 6"/><path d="M125 120 h10 M130 115 v10 M127 117 l6 6 M133 117 l-6 6"/><path d="M335 40 h10 M340 35 v10 M337 37 l6 6 M343 37 l-6 6"/><path d="M375 110 h10 M380 105 v10 M377 107 l6 6 M383 107 l-6 6"/><path d="M245 50 h10 M250 45 v10 M247 47 l6 6 M253 47 l-6 6"/><path d="M165 180 h10 M170 175 v10 M167 177 l6 6 M173 177 l-6 6"/>
+<path d="M30 232 l4 -8 l4 8 M120 236 l4 -8 l4 8"/>
+</svg>

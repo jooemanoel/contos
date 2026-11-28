@@ -1,0 +1,15 @@
+{
+  "name": "contos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Contos infantis (texto + ilustrações em SVG) lidos pelo app contos-mobile",
+  "scripts": {
+    "construir": "node scripts/construir.js",
+    "previa": "node scripts/previa.js",
+    "folhas": "node scripts/folhas.js",
+    "test": "node --no-warnings --test test/"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.5"
+  }
+}

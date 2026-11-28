@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>A casinha de palafitas na beira do rio, com a canoa amarrada</title>
+<circle cx="340" cy="60" r="18"/><path d="M340 32 v-7 M340 88 v7 M312 60 h-7 M368 60 h7 M320 40 l-5 -5 M360 40 l5 -5 M320 80 l-5 5 M360 80 l5 5"/>
+<g transform="translate(40 190)"><path d="M0 0 Q6 -60 0 -110"/><path d="M0 -110 Q-30 -124 -50 -100 Q-26 -108 0 -110 Q-14 -140 -40 -146 Q-12 -130 0 -110 Q14 -140 40 -144 Q14 -128 0 -110 Q30 -126 52 -102 Q26 -108 0 -110" fill="#FFFFFF"/></g><g transform="translate(380 186) scale(0.8)"><path d="M0 0 Q6 -60 0 -110"/><path d="M0 -110 Q-30 -124 -50 -100 Q-26 -108 0 -110 Q-14 -140 -40 -146 Q-12 -130 0 -110 Q14 -140 40 -144 Q14 -128 0 -110 Q30 -126 52 -102 Q26 -108 0 -110" fill="#FFFFFF"/></g>
+<path d="M0 190 Q60 180 120 190"/>
+<path d="M140 120 V210 M180 120 V210 M240 120 V210 M280 120 V210"/>
+<path d="M130 120 H290 V70 H130 Z" fill="#FFFFFF"/><path d="M120 72 L210 30 L300 72 Z" fill="#FFFFFF"/>
+<path d="M150 120 v-34 h24 v34 M220 84 h30 v20 h-30 Z M235 84 v20"/>
+<path d="M120 120 L100 190 M110 154 h16 M104 172 h16"/>
+<path d="M0 200 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0"/><path d="M0 225 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0"/>
+<g transform="translate(330 222) scale(0.8)"><path d="M-60 -14 Q0 -10 60 -14 Q54 4 0 6 Q-54 4 -60 -14 Z" fill="#FFFFFF"/></g><path d="M290 210 L280 140"/>
+<path d="M60 240 q10 -6 20 0 M200 248 q10 -6 20 0"/>
+</svg>

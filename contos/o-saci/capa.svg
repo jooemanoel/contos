@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O Saci pulando numa perna só no meio de um redemoinho</title>
+<path d="M35 260 V40 M45 260 V40 M35 194 h10 M35 128 h10 M35 73 h10 M45 123.6 q14 -6 22 -20 q-14 2 -22 12"/><path d="M65 260 V60 M75 260 V60 M65 200 h10 M65 140 h10 M65 90 h10 M75 136 q14 -6 22 -20 q-14 2 -22 12"/><path d="M345 260 V30 M355 260 V30 M345 191 h10 M345 122 h10 M345 64.5 h10 M355 117.4 q14 -6 22 -20 q-14 2 -22 12"/><path d="M373 260 V70 M383 260 V70 M373 203 h10 M373 146 h10 M373 98.5 h10 M383 142.2 q14 -6 22 -20 q-14 2 -22 12"/>
+<path d="M0 260 Q200 252 400 260"/>
+<g transform="translate(200 262) scale(1.8)"><path d="M-30 0 Q0 8 30 0 M-24 -14 Q0 -6 24 -14 M-30 -28 Q0 -20 26 -30 M-20 -44 Q2 -36 22 -46"/><path d="M-36 -20 l-6 -4 M36 -36 l6 -2 M-30 -48 l-4 -6"/></g>
+<g transform="translate(200 246) scale(2)"><path d="M0 -28 V0 M-6 1 h12"/><path d="M-12 -34 h24 l2 10 h-28 Z" fill="#FFFFFF"/><path d="M-10 -56 Q-26 -64 -30 -78 M10 -56 Q26 -50 30 -40"/><path d="M-11 -60 L-12 -32 L12 -32 L11 -60 Z" fill="#FFFFFF"/><circle cx="0" cy="-72" r="12" fill="#FFFFFF"/><path d="M-13 -78 Q-6 -110 22 -104 Q8 -96 13 -78 Z" fill="#FFFFFF"/><circle cx="23" cy="-104" r="3" fill="#FFFFFF"/><path d="M-14 -78 h28"/><circle cx="-4" cy="-72" r="1.5" fill="currentColor"/><circle cx="5" cy="-72" r="1.5" fill="currentColor"/><path d="M-4 -66 q4 4 9 0"/><path d="M5 -65 l10 4"/><path d="M14 -64 h6 v6 h-6 Z" fill="#FFFFFF"/><path d="M18 -68 q2 -4 0 -8 M22 -70 q3 -5 0 -10"/></g>
+<path d="M240 260 l6 -6 M160 258 l-6 -6"/>
+</svg>

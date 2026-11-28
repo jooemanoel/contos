@@ -1,0 +1,8 @@
+[
+  { "id": "biblicas", "nome": "Histórias bíblicas", "descricao": "Histórias da Bíblia recontadas para crianças" },
+  { "id": "historicas", "nome": "Contos históricos", "descricao": "Gente de verdade que fez coisas importantes" },
+  { "id": "fadas", "nome": "Contos de fadas", "descricao": "Os contos clássicos, recontados" },
+  { "id": "fabulas", "nome": "Fábulas", "descricao": "Bichos que ensinam alguma coisa" },
+  { "id": "folclore", "nome": "Folclore brasileiro", "descricao": "Lendas e personagens do Brasil" },
+  { "id": "ficcao", "nome": "Ficção", "descricao": "Histórias inventadas, novinhas" }
+]

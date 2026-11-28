@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>A lebre e a tartaruga lado a lado no caminho</title>
+<circle cx="60" cy="50" r="16"/><path d="M60 24 v-7 M60 76 v7 M34 50 h-7 M86 50 h7 M42 32 l-5 -5 M78 32 l5 -5 M42 68 l-5 5 M78 68 l5 5"/><g transform="translate(300 50)"><path d="M0 0 q-14 0 -12 -12 q2 -12 16 -10 q4 -14 20 -12 q14 2 14 14 q14 -2 14 10 q0 10 -12 10 Z" fill="#FFFFFF"/></g>
+<path d="M0 250 Q200 242 400 250"/>
+<g transform="translate(350 252) scale(1.1)"><path d="M0 0 V-42 M0 -24 l-10 -10 M0 -32 l9 -8"/><path d="M0 -42 C-33 -40 -36 -82 -13 -86 C-18 -112 20 -118 26 -94 C50 -96 54 -46 0 -42 Z" fill="#FFFFFF"/><path d="M-13 -70 q5 -4 10 0 M10 -82 q5 -4 10 0 M4 -57 q5 -4 10 0"/></g><path d="M346 230 h8 l6 8 M354 230 l2 10"/>
+<g transform="translate(130 220) scale(1.6)"><path d="M-30 -20 L-50 -6 M-24 -18 L-40 0 M18 -24 L40 -14 M14 -22 L30 -4"/><path d="M-36 -36 q-10 -2 -10 6 q8 4 12 -2" fill="#FFFFFF"/><path d="M-36 -30 Q-30 -50 0 -48 Q24 -46 26 -30 Q20 -16 -6 -18 Q-30 -18 -36 -30 Z" fill="#FFFFFF"/><path d="M28 -54 Q18 -84 6 -88 Q6 -70 22 -52 M36 -54 Q34 -86 24 -94 Q18 -76 30 -54" fill="#FFFFFF"/><ellipse cx="34" cy="-44" rx="14" ry="11" fill="#FFFFFF"/><circle cx="38" cy="-47" r="1.6" fill="currentColor"/><path d="M48 -42 l-2 3"/><path d="M-60 -40 h-18 M-60 -28 h-24 M-58 -16 h-16"/></g>
+<g transform="translate(230 270) scale(2.2)"><path d="M-14 0 v-6 M10 0 v-6"/><path d="M14 -8 q10 -2 12 -8 q-6 -6 -14 0" fill="#FFFFFF"/><path d="M-20 -6 Q-18 -28 0 -28 Q18 -28 20 -6 Z" fill="#FFFFFF"/><path d="M-10 -6 l4 -12 h12 l4 12 M-6 -18 l-8 -6 M10 -18 l6 -6"/><circle cx="21" cy="-14" r="1.2" fill="currentColor"/></g>
+<path d="M30 280 l4 -8 l4 8 M300 284 l4 -8 l4 8"/>
+</svg>

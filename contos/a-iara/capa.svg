@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>A Iara sentada numa pedra no rio, com os cabelos compridos</title>
+<circle cx="320" cy="70" r="22"/><path d="M290 96 h60 M300 104 h40"/>
+<path d="M0 150 Q60 140 120 150 M280 150 Q340 140 400 150"/>
+<g transform="translate(40 150) scale(0.8)"><path d="M0 0 Q6 -60 0 -110"/><path d="M0 -110 Q-30 -124 -50 -100 Q-26 -108 0 -110 Q-14 -140 -40 -146 Q-12 -130 0 -110 Q14 -140 40 -144 Q14 -128 0 -110 Q30 -126 52 -102 Q26 -108 0 -110" fill="#FFFFFF"/></g><g transform="translate(370 150) scale(0.7)"><path d="M0 0 Q6 -60 0 -110"/><path d="M0 -110 Q-30 -124 -50 -100 Q-26 -108 0 -110 Q-14 -140 -40 -146 Q-12 -130 0 -110 Q14 -140 40 -144 Q14 -128 0 -110 Q30 -126 52 -102 Q26 -108 0 -110" fill="#FFFFFF"/></g>
+<g transform="translate(200 250) scale(1.6)">
+<path d="M-40 0 Q-40 -30 0 -32 Q40 -30 44 0 Z" fill="#FFFFFF"/>
+<path d="M-4 -50 Q-30 -40 -36 -20 Q-44 -6 -56 -14 Q-50 -2 -62 6 Q-46 8 -34 -6 Q-12 -26 10 -34 Z" fill="#FFFFFF"/>
+<path d="M-24 -34 q4 4 8 0 M-36 -22 q4 4 8 0 M-14 -40 q4 4 8 0"/>
+<path d="M-10 -86 L-6 -48 L12 -46 L10 -86 Z" fill="#FFFFFF"/>
+<path d="M-8 -78 Q-20 -64 -16 -52 M10 -78 Q22 -68 26 -58"/>
+<path d="M-12 -108 Q-26 -80 -22 -40 Q-16 -60 -12 -80 M12 -108 Q28 -76 24 -36 Q18 -60 12 -80" fill="#FFFFFF"/>
+<circle cx="0" cy="-98" r="12" fill="#FFFFFF"/>
+<path d="M-12 -100 Q0 -116 12 -100"/>
+<circle cx="-4" cy="-98" r="1.4" fill="currentColor"/><circle cx="4" cy="-98" r="1.4" fill="currentColor"/><path d="M-4 -92 q4 3 8 0"/></g>
+<path d="M0 250 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0 V300 H0 Z" fill="#FFFFFF" stroke="none"/>
+<path d="M0 250 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0"/><path d="M0 276 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0"/>
+<path d="M110 70 q6 -6 12 0 q6 -6 12 0"/><path d="M140 56 q4.800000000000001 -4.800000000000001 9.600000000000001 0 q4.800000000000001 -4.800000000000001 9.600000000000001 0"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Alberto acenando ao lado do pequeno avião Demoiselle</title>
+<circle cx="60" cy="50" r="16"/><path d="M60 24 v-7 M60 76 v7 M34 50 h-7 M86 50 h7 M42 32 l-5 -5 M78 32 l5 -5 M42 68 l-5 5 M78 68 l5 5"/>
+<path d="M150 50 q6 -6 12 0 q6 -6 12 0"/>
+<path d="M0 220 Q200 212 400 220"/>
+<path d="M20 240 l4 -8 l4 8 M160 245 l4 -8 l4 8 M380 240 l4 -8 l4 8"/>
+<g transform="translate(250 214)">
+  <path d="M-80 -20 L40 -36 M-80 -20 L40 -6"/>
+  <path d="M-92 -36 h18 v30 h-18 Z M-96 -21 h26" fill="#FFFFFF"/>
+  <path d="M-30 -72 h110 l-4 10 h-102 Z" fill="#FFFFFF"/>
+  <path d="M10 -62 L22 -30 M50 -62 L38 -30"/>
+  <path d="M40 -36 v30"/>
+  <path d="M48 -40 q6 18 0 36 q-6 -18 0 -36 Z" fill="#FFFFFF"/>
+  <path d="M20 -6 L14 2 M34 -6 L40 2"/>
+  <circle cx="14" cy="4" r="6" fill="#FFFFFF"/><circle cx="40" cy="4" r="6" fill="#FFFFFF"/></g>
+<g transform="translate(110 222)"><path d="M-8 -46 L-10 0 M8 -46 L10 0 M-18 1 h9 M9 1 h9"/><path d="M-16 -98 L-20 -44 L20 -44 L16 -98 Z" fill="#FFFFFF"/><path d="M0 -92 V-46"/><circle cx="4" cy="-80" r="1.3" fill="currentColor"/><circle cx="4" cy="-66" r="1.3" fill="currentColor"/><path d="M-14 -92 Q-24 -70 -20 -54"/><path d="M14 -92 Q28 -110 24 -130"/><circle cx="24" cy="-132" r="4" fill="#FFFFFF"/><path d="M-6 -98 v-6 h12 v6"/><circle cx="0" cy="-114" r="13" fill="#FFFFFF"/><circle cx="-5" cy="-115" r="1.5" fill="currentColor"/><circle cx="5" cy="-115" r="1.5" fill="currentColor"/><path d="M-8 -107 q4 -3 8 0 q4 -3 8 0"/><path d="M-13 -122 L-11 -138 H11 L13 -122 Z" fill="#FFFFFF"/><path d="M-24 -121 Q0 -128 24 -121 Q0 -115 -24 -121 Z" fill="#FFFFFF"/><path d="M-12 -127 h24"/></g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O dragão Faísca e a vaga-lume Lumi debaixo das estrelas</title>
+<path d="M80 38 A22 22 0 1 0 80 82 A16.5 22 0 1 1 80 38 Z" fill="#FFFFFF"/>
+<path d="M150 23 L152.1 27.9 L157 30 L152.1 32.1 L150 37 L147.9 32.1 L143 30 L147.9 27.9 Z"/><path d="M200 65 L201.5 68.5 L205 70 L201.5 71.5 L200 75 L198.5 71.5 L195 70 L198.5 68.5 Z"/><path d="M260 19 L262.1 23.9 L267 26 L262.1 28.1 L260 33 L257.9 28.1 L253 26 L257.9 23.9 Z"/><path d="M330 45 L331.5 48.5 L335 50 L331.5 51.5 L330 55 L328.5 51.5 L325 50 L328.5 48.5 Z"/><path d="M370 93 L372.1 97.9 L377 100 L372.1 102.1 L370 107 L367.9 102.1 L363 100 L367.9 97.9 Z"/><path d="M40 135 L41.5 138.5 L45 140 L41.5 141.5 L40 145 L38.5 141.5 L35 140 L38.5 138.5 Z"/>
+<path d="M0 270 Q200 258 400 270"/>
+<g transform="translate(200 272) scale(1.3)">
+<path d="M-40 -10 Q-90 0 -110 -20 Q-120 -30 -108 -36 Q-96 -20 -50 -26" fill="#FFFFFF"/>
+<path d="M-98 -28 l-4 -12 l10 6 M-80 -20 l-2 -12 l10 8 M-62 -18 l0 -12 l10 10" fill="#FFFFFF"/>
+<path d="M-20 -80 Q-70 -150 -100 -120 Q-80 -110 -84 -96 Q-66 -100 -64 -84 Q-46 -92 -40 -76 Z" fill="#FFFFFF"/>
+<path d="M-20 -80 L-80 -118 M-20 -80 L-64 -90"/>
+<ellipse cx="-8" cy="-44" rx="44" ry="40" fill="#FFFFFF"/>
+<path d="M14 -76 Q30 -56 26 -16 Q10 -4 -4 -6 Q14 -40 14 -76 Z" fill="#FFFFFF"/>
+<path d="M12 -60 h12 M16 -44 h12 M16 -28 h10"/>
+<path d="M-30 -4 h20 v4 h-22 Z M10 -4 h22 v4 h-22 Z" fill="#FFFFFF"/>
+<path d="M-20 -60 l6 -10 l6 10 M-36 -50 l6 -10 l6 10" />
+<path d="M8 -70 Q20 -110 40 -116 L52 -100 Q34 -96 30 -66 Z" fill="#FFFFFF"/>
+
+<path d="M30 -130 l-6 -16 l14 10 M44 -132 l2 -16 l8 14" fill="#FFFFFF"/>
+<path d="M22 -118 Q24 -138 44 -136 Q58 -134 62 -122 L82 -118 Q90 -108 82 -100 L52 -98 Q30 -96 22 -118 Z" fill="#FFFFFF"/>
+<circle cx="44" cy="-122" r="5" fill="#FFFFFF"/><circle cx="45" cy="-122" r="2" fill="currentColor"/>
+<circle cx="80" cy="-114" r="1.6" fill="currentColor"/><path d="M60 -104 q8 4 16 0"/>
+<path d="M24 -36 q10 -4 14 4" /></g>
+<g transform="translate(330 140)"><path d="M-10 -6 q-8 -10 2 -12 q4 4 4 10 M2 -6 q6 -12 12 -6 q-4 6 -10 8"/><ellipse cx="0" cy="0" rx="7" ry="5" fill="#FFFFFF"/><circle cx="-9" cy="2" r="3.5" fill="currentColor"/><path d="M6 -2 l5 -6 M7 2 l6 -2 M-14 -2 l-7 -4 M-14 4 l-7 2 M-11 9 l-4 6"/></g>
+<path d="M318 130 l-4 -4 M342 130 l4 -4 M330 124 v-6"/>
+</svg>

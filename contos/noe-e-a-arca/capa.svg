@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>A arca de Noé boiando, com a girafa e o elefante na janela</title>
+<path d="M30 200 A170 160 0 0 1 370 200 M45 200 A155 145 0 0 1 355 200 M60 200 A140 130 0 0 1 340 200 M75 200 A125 115 0 0 1 325 200"/>
+<g transform="translate(330 60)"><path d="M-14 0 q4 -6 14 -4 q8 -10 18 -8 q-4 8 -10 12 q8 2 10 8 q-12 2 -20 -2 q-8 2 -12 -6 Z" fill="#FFFFFF"/><path d="M-2 -4 q4 -12 14 -16" /><circle cx="-8" cy="-2" r="1" fill="currentColor"/><path d="M-16 0 l-8 2"/><path d="M-24 2 q-6 -6 -12 0 q6 6 12 0 Z" fill="#FFFFFF"/></g>
+<g transform="translate(200 250) scale(1.15)"><path d="M-130 -40 L130 -40 L106 0 L-106 0 Z" fill="#FFFFFF"/><path d="M-122 -27 h244 M-114 -14 h228"/><path d="M-70 -40 V-86 H70 V-40 Z" fill="#FFFFFF"/><path d="M-84 -86 L0 -116 L84 -86 Z" fill="#FFFFFF"/><path d="M-20 -70 h40 v-10 h-40 Z M16 -40 v-32 h24 v32"/></g>
+<g transform="translate(150 184)"><path d="M12 -20 L22 -60 L32 -58 L24 -16 Z" fill="#FFFFFF"/><path d="M26 -67 l-2 -8 M32 -68 v-8"/><ellipse cx="34" cy="-62" rx="12" ry="7" fill="#FFFFFF"/><circle cx="36" cy="-65" r="1.5" fill="currentColor"/><circle cx="24" cy="-36" r="2.5"/></g>
+<path d="M0 250 q20 -12 40 0 q20 12 40 0 q20 -12 40 0 q20 12 40 0 q20 -12 40 0 q20 12 40 0 q20 -12 40 0 q20 12 40 0 q20 -12 40 0 q20 12 40 0 V300 H0 Z" fill="#FFFFFF" stroke="none"/>
+<path d="M0 250 q20 -12 40 0 q20 12 40 0 q20 -12 40 0 q20 12 40 0 q20 -12 40 0 q20 12 40 0 q20 -12 40 0 q20 12 40 0 q20 -12 40 0 q20 12 40 0"/>
+<path d="M20 275 q20 -10 40 0 q20 10 40 0 M180 282 q20 -10 40 0 q20 10 40 0 M300 272 q20 -10 40 0"/>
+</svg>

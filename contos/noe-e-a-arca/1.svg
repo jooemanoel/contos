@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Noé martelando as tábuas da arca</title>
+<circle cx="350" cy="40" r="16"/><path d="M350 14 v-7 M350 66 v7 M324 40 h-7 M376 40 h7 M332 22 l-5 -5 M368 22 l5 -5 M332 58 l-5 5 M368 58 l5 5"/>
+<path d="M250 50 q6 -6 12 0 q6 -6 12 0"/><path d="M280 70 q4.800000000000001 -4.800000000000001 9.600000000000001 0 q4.800000000000001 -4.800000000000001 9.600000000000001 0"/>
+<path d="M0 235 Q200 226 400 235"/>
+<path d="M20 250 l4 -8 l4 8 M150 252 l4 -8 l4 8 M380 250 l4 -8 l4 8"/>
+<path d="M70 205 L58 236 M220 205 L232 236 M145 205 v31"/>
+<path d="M70 150 v-42 M110 150 v-52 M150 150 v-52 M190 150 v-52 M230 150 v-42 M70 108 L110 98 H190 L230 108"/>
+<path d="M30 150 L260 150 L240 205 L50 205 Z" fill="#FFFFFF"/>
+<path d="M38 168 h214 M44 186 h202 M100 150 v55 M170 150 v55"/>
+<path d="M262 232 h46 v-6 h-46 Z M264 226 h42 v-6 h-42 Z" fill="#FFFFFF"/>
+<g transform="translate(330 234)"><path d="M-20 2 h12 M8 2 h12"/><path d="M-18 -88 Q-26 -40 -26 0 L26 0 Q26 -40 18 -88 Z" fill="#FFFFFF"/><path d="M-23 -50 h46"/>
+  <path d="M-16 -80 Q-34 -66 -40 -54"/><circle cx="-40" cy="-52" r="4" fill="#FFFFFF"/>
+  <path d="M-44 -48 L-40 -60 L-22 -12 L-26 -10 Z" fill="#FFFFFF"/>
+  <path d="M16 -80 Q36 -96 32 -116"/>
+  <path d="M32 -116 L20 -140"/><path d="M10 -146 L28 -136 L24 -130 L6 -140 Z" fill="#FFFFFF"/>
+  <circle cx="32" cy="-117" r="4" fill="#FFFFFF"/>
+  <circle cx="0" cy="-104" r="16" fill="#FFFFFF"/><path d="M-15 -112 q-6 4 -3 12 M15 -112 q6 4 3 12"/><circle cx="-6" cy="-108" r="1.6" fill="currentColor"/><circle cx="6" cy="-108" r="1.6" fill="currentColor"/><path d="M-14 -100 Q-15 -72 0 -64 Q15 -72 14 -100 Q8 -95 0 -97 Q-8 -95 -14 -100 Z" fill="#FFFFFF"/><path d="M-6 -88 v12 M0 -86 v14 M6 -88 v12"/>
+  <path d="M-48 -136 l-8 -6 M-44 -146 l-4 -10 M-56 -124 h-10"/></g>
+</svg>
