@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O Boitatá, cobra de fogo de olhos brilhantes, debaixo das estrelas</title>
+<path d="M330 32 A18 18 0 1 0 330 68 A13.5 18 0 1 1 330 32 Z" fill="#FFFFFF"/><path d="M50 34 L51.8 38.2 L56 40 L51.8 41.8 L50 46 L48.2 41.8 L44 40 L48.2 38.2 Z"/><path d="M120 66 L121.2 68.8 L124 70 L121.2 71.2 L120 74 L118.8 71.2 L116 70 L118.8 68.8 Z"/><path d="M200 24 L201.8 28.2 L206 30 L201.8 31.8 L200 36 L198.2 31.8 L194 30 L198.2 28.2 Z"/><path d="M260 66 L261.2 68.8 L264 70 L261.2 71.2 L260 74 L258.8 71.2 L256 70 L258.8 68.8 Z"/><path d="M380 114 L381.8 118.2 L386 120 L381.8 121.8 L380 126 L378.2 121.8 L374 120 L378.2 118.2 Z"/>
+<path d="M0 190 Q200 170 400 190"/>
+<path d="M30 270 L90 236 L150 272 L210 232 L260 258 L290 214" stroke-width="20"/><path d="M30 270 L90 236 L150 272 L210 232 L260 258 L290 214" stroke="#FFFFFF" stroke-width="15"/><path d="M30 270 L90 236 L150 272 L210 232 L260 258 L290 214" stroke-dasharray="4 10"/><path d="M90 220 l-4 -8 M96 222 l4 -9"/><path d="M210 216 l-4 -8 M216 218 l4 -9"/><path d="M290 198 l-4 -8 M296 200 l4 -9"/><ellipse cx="306" cy="196" rx="22" ry="14" fill="#FFFFFF"/><circle cx="310" cy="192" r="6" fill="#FFFFFF"/><circle cx="310" cy="192" r="2.5" fill="currentColor"/><path d="M310 182 v-6 M320 186 l6 -4 M300 184 l-4 -6 M328 196 l8 -2 M328 198 l8 4"/>
+<path d="M30 296 l4 -8 l4 8 M180 294 l4 -8 l4 8 M370 292 l4 -8 l4 8"/>
+</svg>

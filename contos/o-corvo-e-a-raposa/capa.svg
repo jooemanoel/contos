@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O corvo no galho com o queijo, e a raposa olhando lá de baixo</title>
+<path d="M260 300 V40 M284 300 V40"/><path d="M272 120 L380 96 M272 80 L150 60"/>
+<path d="M200 40 Q220 -4 290 4 Q370 0 380 40 Q330 52 270 46 Q230 52 200 40 Z" fill="#FFFFFF"/>
+<g transform="translate(160 66) scale(2)"><path d="M-2 0 v-4 M3 0 v-4"/><path d="M-12 -12 l-14 -2 l6 8 Z" fill="#FFFFFF"/><ellipse cx="0" cy="-12" rx="14" ry="9" fill="#FFFFFF"/><circle cx="12" cy="-22" r="7" fill="#FFFFFF"/><path d="M18 -24 l10 2 l-10 4 Z" fill="#FFFFFF"/><circle cx="13" cy="-24" r="1.3" fill="currentColor"/><path d="M-8 -14 q8 -8 16 -2"/></g>
+<path d="M206 18 l16 -6 v8 l-16 6 Z" fill="#FFFFFF"/><circle cx="214" cy="18" r="1.2"/>
+<path d="M0 286 Q200 278 400 286"/>
+<g transform="translate(110 290) scale(2.2)"><path d="M-24 -26 Q-50 -30 -54 -10 Q-40 -16 -26 -16" fill="#FFFFFF"/><path d="M-16 -18 v18 M-6 -18 v18 M8 -18 v18 M18 -18 v18"/><ellipse cx="0" cy="-26" rx="26" ry="12" fill="#FFFFFF"/><path d="M18 -32 L24 -52 L32 -40 L40 -52 L42 -32 L58 -26 L40 -18 Q24 -16 18 -32 Z" fill="#FFFFFF"/><circle cx="34" cy="-30" r="1.6" fill="currentColor"/><circle cx="58" cy="-26" r="2" fill="currentColor"/></g>
+</svg>

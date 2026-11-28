@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Dona Lurdes encontrando o ovo de ouro brilhando no ninho da galinha</title>
+<circle cx="60" cy="40" r="16"/><path d="M60 14 v-7 M60 66 v7 M34 40 h-7 M86 40 h7 M42 22 l-5 -5 M78 22 l5 -5 M42 58 l-5 5 M78 58 l5 5"/>
+<path d="M240 230 V120 H390 V230" fill="#FFFFFF"/><path d="M230 124 L315 80 L400 124"/><path d="M260 160 H370 M260 190 H370"/>
+<path d="M0 232 Q200 232 400 232"/>
+<path d="M270 210 Q270 194 300 194 Q330 194 330 210 Z" fill="#FFFFFF"/><path d="M276 202 l10 4 M294 198 l12 4 M312 200 l10 4"/>
+<ellipse cx="300" cy="190" rx="8.8" ry="11" fill="#FFFFFF"/><path d="M282.4 183.4 l-6 -4 M317.6 183.4 l6 -4 M300 170.2 v-6 M284.6 196.6 l-6 2 M315.4 196.6 l6 2"/>
+<g transform="translate(350 230) scale(1.1)"><path d="M-4 0 v-8 M4 0 v-8 M-8 1 h6 M2 1 h6"/><path d="M-22 -22 q-6 -14 4 -14 q-2 8 4 12" fill="#FFFFFF"/><ellipse cx="0" cy="-18" rx="20" ry="13" fill="#FFFFFF"/><circle cx="16" cy="-32" r="8" fill="#FFFFFF"/><path d="M12 -40 q2 -6 4 -2 q2 -6 4 0 q3 -4 3 2"/><path d="M24 -32 l6 2 l-6 2 Z" fill="#FFFFFF"/><path d="M22 -27 q2 4 0 6"/><circle cx="18" cy="-33" r="1.2" fill="currentColor"/><path d="M-6 -20 q8 -8 16 0"/></g>
+<g transform="translate(170 236)"><path d="M-12 1 h8 M4 1 h8"/><path d="M-12 -96 L-24 -4 L24 -4 L12 -96 Z" fill="#FFFFFF"/><path d="M-14 -90 Q-26 -108 -24 -132 M14 -90 Q26 -108 24 -132"/><circle cx="-24" cy="-134" r="3.5" fill="#FFFFFF"/><circle cx="24" cy="-134" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><circle cx="0" cy="-131" r="6" fill="#FFFFFF"/><path d="M-14 -114 Q0 -134 14 -114"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-4 -106 q4 4 8 0"/></g>
+</svg>

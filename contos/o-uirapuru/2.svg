@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O pequeno uirapuru cantando no galho, e os outros bichos quietos, escutando</title>
+<path d="M40 260 V40 M60 260 V40 M50 120 L200 100 M50 80 L-20 60"/>
+<path d="M-10 40 Q20 0 80 10 Q140 0 150 40 Q100 52 40 46 Q0 52 -10 40 Z" fill="#FFFFFF"/>
+<g transform="translate(180 100) scale(1.4)"><path d="M-2 0 v-4 M2 0 v-4"/><path d="M-12 -12 l-10 -4 l2 8 Z" fill="#FFFFFF"/><ellipse cx="0" cy="-10" rx="12" ry="8" fill="#FFFFFF"/><circle cx="10" cy="-18" r="6" fill="#FFFFFF"/><path d="M15 -18 l7 1 l-7 3"/><circle cx="11" cy="-19" r="1" fill="currentColor"/><path d="M-6 -12 q6 -6 12 0"/></g>
+<path d="M220 70 v-14 l10 -3 v14"/><circle cx="217" cy="70" r="3" fill="currentColor"/><circle cx="227" cy="67" r="3" fill="currentColor"/><path d="M250 90 v-14 l10 -3 v14"/><circle cx="247" cy="90" r="3" fill="currentColor"/><circle cx="257" cy="87" r="3" fill="currentColor"/><path d="M240 50 v-14 l10 -3 v14"/><circle cx="237" cy="50" r="3" fill="currentColor"/><circle cx="247" cy="47" r="3" fill="currentColor"/>
+<path d="M330 260 V60 M350 260 V60 M340 150 L260 140"/>
+<g transform="translate(290 140) scale(1.1)"><path d="M-10 -4 q-14 4 -12 -14 q2 -8 -6 -12"/><ellipse cx="0" cy="-12" rx="12" ry="14" fill="#FFFFFF"/><circle cx="0" cy="-34" r="10" fill="#FFFFFF"/><circle cx="-11" cy="-34" r="4" fill="#FFFFFF"/><circle cx="11" cy="-34" r="4" fill="#FFFFFF"/><ellipse cx="0" cy="-31" rx="6" ry="5" fill="#FFFFFF"/><circle cx="-3" cy="-36" r="1.2" fill="currentColor"/><circle cx="3" cy="-36" r="1.2" fill="currentColor"/></g>
+<g transform="translate(360 220) scale(1.1)"><path d="M-4 0 v-6 M4 0 v-6"/><path d="M-10 -10 l-6 10 l8 -2 Z" fill="#FFFFFF"/><ellipse cx="0" cy="-16" rx="10" ry="14" fill="#FFFFFF"/><circle cx="4" cy="-30" r="7" fill="#FFFFFF"/><path d="M10 -32 Q34 -32 36 -24 Q24 -22 10 -26 Z" fill="#FFFFFF"/><circle cx="4" cy="-31" r="1.4" fill="currentColor"/></g>
+<path d="M0 252 Q200 252 400 252"/>
+<g transform="translate(120 252) scale(1)"><path d="M-14 -6 q-14 2 -22 -6"/><ellipse cx="0" cy="-8" rx="14" ry="9" fill="#FFFFFF"/><circle cx="6" cy="-18" r="5" fill="#FFFFFF"/><circle cx="14" cy="-10" r="6" fill="#FFFFFF"/><path d="M20 -10 l4 1"/><circle cx="15" cy="-12" r="1.2" fill="currentColor"/><path d="M-6 0 v2 M6 0 v2"/></g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>A menina Lia, de pijama, encontrando a estrelinha brilhando no meio da grama do quintal</title>
+<path d="M340 22 A18 18 0 1 0 340 58 A13.5 18 0 1 1 340 22 Z" fill="#FFFFFF"/><path d="M40 34 L41.8 38.2 L46 40 L41.8 41.8 L40 46 L38.2 41.8 L34 40 L38.2 38.2 Z"/><path d="M110 26 L111.2 28.8 L114 30 L111.2 31.2 L110 34 L108.8 31.2 L106 30 L108.8 28.8 Z"/><path d="M180 54 L181.8 58.2 L186 60 L181.8 61.8 L180 66 L178.2 61.8 L174 60 L178.2 58.2 Z"/><path d="M260 26 L261.2 28.8 L264 30 L261.2 31.2 L260 34 L258.8 31.2 L256 30 L258.8 28.8 Z"/>
+<g transform="translate(70 220) scale(0.9)"><path d="M-50 0 V-64 H50 V0 Z" fill="#FFFFFF"/><path d="M-62 -60 L0 -104 L62 -60 Z" fill="#FFFFFF"/><path d="M-12 0 V-36 H12 V0 M-38 -50 h18 v16 h-18 Z M20 -50 h18 v16 h-18 Z M-29 -50 v16 M29 -50 v16"/></g>
+<g transform="translate(340 226) scale(1.4)"><path d="M0 0 V-42 M0 -24 l-10 -10 M0 -32 l9 -8"/><path d="M0 -42 C-33 -40 -36 -82 -13 -86 C-18 -112 20 -118 26 -94 C50 -96 54 -46 0 -42 Z" fill="#FFFFFF"/><path d="M-13 -70 q5 -4 10 0 M10 -82 q5 -4 10 0 M4 -57 q5 -4 10 0"/></g>
+<path d="M0 230 Q200 226 400 230"/>
+<g transform="translate(180 236)"><path d="M-12 1 h8 M4 1 h8"/><path d="M-8 -66 L-20 -4 L20 -4 L8 -66 Z" fill="#FFFFFF"/><path d="M-10 -60 Q-20 -42 -18 -26 M10 -60 Q26 -56 38 -52"/><circle cx="40" cy="-52" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-90" r="12" fill="#FFFFFF"/><path d="M-12 -91 Q0 -108 12 -91 M10 -98 q12 2 10 18"/><circle cx="-4.615384615384615" cy="-90" r="1.6" fill="currentColor"/><circle cx="4.615384615384615" cy="-90" r="1.6" fill="currentColor"/><path d="M-4 -84 q4 4 8 0"/></g>
+<path d="M230 200 L234.48 208.4 L244 209.8 L237 216.1 L238.68 225.9 L230 221 L221.32 225.9 L223 216.1 L216 209.8 L225.52 208.4 Z" fill="#FFFFFF"/><circle cx="227.2" cy="213.3" r="1.4" fill="currentColor"/><circle cx="232.8" cy="213.3" r="1.4" fill="currentColor"/><path d="M227 216.8 q3 3 6 0"/>
+<path d="M230 194 v-8 M210 204 l-6 -4 M250 204 l6 -4 M214 226 l-6 2 M246 226 l6 2"/>
+<path d="M150 248 l4 -8 l4 8 M290 248 l4 -8 l4 8"/>
+</svg>

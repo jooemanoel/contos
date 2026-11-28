@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O patinho feio e, ao lado, o cisne em que ele se transformou</title>
+<circle cx="330" cy="60" r="16"/><path d="M330 34 v-7 M330 86 v7 M304 60 h-7 M356 60 h7 M312 42 l-5 -5 M348 42 l5 -5 M312 78 l-5 5 M348 78 l5 5"/>
+<path d="M0 170 Q100 160 200 170 T400 166"/>
+<path d="M0 190 q20 -4 40 0 q20 4 40 0 q20 -4 40 0 q20 4 40 0 q20 -4 40 0 q20 4 40 0 q20 -4 40 0 q20 4 40 0 q20 -4 40 0 q20 4 40 0 V300 H0 Z" fill="#FFFFFF" stroke="none"/><path d="M0 190 q20 -4 40 0 q20 4 40 0 q20 -4 40 0 q20 4 40 0 q20 -4 40 0 q20 4 40 0 q20 -4 40 0 q20 4 40 0 q20 -4 40 0 q20 4 40 0"/>
+<g transform="translate(110 240) scale(2.2)"><path d="M-4 0 v-8 M4 0 v-8"/><path d="M-20 -16 Q-22 -30 -8 -26 Q4 -32 16 -24 Q20 -10 0 -8 Q-18 -8 -20 -16 Z" fill="#FFFFFF"/><path d="M10 -26 Q14 -46 18 -50" stroke-width="5"/><path d="M10 -26 Q14 -46 18 -50" stroke="#FFFFFF" stroke-width="1.5"/><circle cx="20" cy="-52" r="6" fill="#FFFFFF"/><path d="M25 -52 l7 1 l-7 3 Z" fill="#FFFFFF"/><circle cx="21" cy="-53" r="1" fill="currentColor"/><path d="M-12 -18 l4 -4 l4 4 l4 -4"/></g>
+<g transform="translate(280 236) scale(2)"><path d="M-30 0 Q-36 -20 -14 -18 Q6 -30 24 -14 Q30 0 0 2 Q-24 2 -30 0 Z" fill="#FFFFFF"/><path d="M16 -16 Q8 -50 22 -60 Q34 -64 36 -54" stroke-width="5"/><path d="M16 -16 Q8 -50 22 -60 Q34 -64 36 -54" stroke="#FFFFFF" stroke-width="1.5"/><path d="M36 -56 l10 2 l-10 4 Z" fill="#FFFFFF"/><circle cx="30" cy="-57" r="1.2" fill="currentColor"/><path d="M-20 -10 q12 -10 30 -2"/></g>
+<path d="M0 250 q20 -4 40 0 q20 4 40 0 q20 -4 40 0 q20 4 40 0 q20 -4 40 0 q20 4 40 0 q20 -4 40 0 q20 4 40 0 q20 -4 40 0 q20 4 40 0"/>
+</svg>

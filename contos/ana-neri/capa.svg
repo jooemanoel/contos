@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Ana Néri de avental, com uma bacia e panos nas mãos</title>
+<circle cx="70" cy="60" r="16"/><path d="M70 34 v-7 M70 86 v7 M44 60 h-7 M96 60 h7 M52 42 l-5 -5 M88 42 l5 -5 M52 78 l-5 5 M88 78 l5 5"/>
+<path d="M0 282 Q200 274 400 282"/>
+<g transform="translate(200 284) scale(1.6)"><path d="M-12 1 h8 M4 1 h8"/><path d="M-12 -96 L-24 -4 L24 -4 L12 -96 Z" fill="#FFFFFF"/><path d="M-14 -90 Q-24 -72 -22 -56 M14 -90 Q24 -72 22 -56"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><circle cx="0" cy="-131" r="6" fill="#FFFFFF"/><path d="M-14 -114 Q0 -134 14 -114"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-4 -106 q4 4 8 0"/><path d="M-10 -82 h20 v10 h-20 Z M0 -82 v10 M-5 -77 h10" fill="#FFFFFF"/></g>
+<path d="M176 190 Q200 210 224 190 Z" fill="#FFFFFF"/><path d="M180 186 h40"/>
+<path d="M330 282 V220 H380 V282 M320 220 L355 190 L390 220" fill="#FFFFFF"/><path d="M346 240 h18 M355 231 v18"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O guarda-chuva Bento pendurado no cabideiro, olhando os passarinhos pela janela</title>
+<path d="M220 40 h140 v120 h-140 Z M290 40 v120 M220 100 h140"/>
+<path d="M250 70 q6 -6 12 0 q6 -6 12 0"/><path d="M310 60 q4.800000000000001 -4.800000000000001 9.600000000000001 0 q4.800000000000001 -4.800000000000001 9.600000000000001 0"/><path d="M320 120 q6 -6 12 0 q6 -6 12 0"/><g transform="translate(330 140) scale(0.6)"><path d="M0 0 q-14 0 -12 -12 q2 -12 16 -10 q4 -14 20 -12 q14 2 14 14 q14 -2 14 10 q0 10 -12 10 Z" fill="#FFFFFF"/></g>
+<path d="M0 240 Q200 240 400 240"/>
+<path d="M120 240 V70 M100 240 h40 M100 80 h40"/>
+<g transform="translate(132 150) scale(1.2)"><path d="M0 -60 L-10 0 H10 Z" fill="#FFFFFF"/><path d="M0 0 V24 q0 10 -10 10 q-8 0 -8 -8 M0 -60 v-6"/><circle cx="-3" cy="-22" r="1.2" fill="currentColor"/><circle cx="3" cy="-22" r="1.2" fill="currentColor"/></g>
+<path d="M104 80 q-14 10 -14 40 h28 q0 -30 -14 -40 Z" fill="#FFFFFF"/>
+<path d="M92 80 q-12 0 -14 12 h32 q-2 -12 -18 -12" fill="#FFFFFF"/>
+<path d="M60 240 v-30 h18 l6 30 Z M84 240 v-30 h18 l6 30 Z" fill="#FFFFFF"/>
+</svg>

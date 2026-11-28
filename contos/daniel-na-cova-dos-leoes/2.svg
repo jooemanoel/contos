@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Daniel sentado tranquilo na cova, com os leões deitados e uma luz em volta</title>
+<path d="M0 0 H400 V260 H0 Z" fill="#FFFFFF" stroke="none"/>
+<path d="M20 250 Q10 40 200 30 Q390 40 380 250"/>
+<path d="M0 250 H400"/>
+<path d="M200 70 v-20 M160 80 l-10 -14 M240 80 l10 -14 M130 104 l-16 -6 M270 104 l16 -6"/>
+<g transform="translate(200 246)"><path d="M-30 0 h60 M-20 -8 h40"/><path d="M-16 -10 L-22 -60 L22 -60 L16 -10 Z" fill="#FFFFFF"/><path d="M-16 -54 Q-10 -36 -2 -30 M16 -54 Q10 -36 2 -30"/><circle cx="0" cy="-74" r="13" fill="#FFFFFF"/><path d="M-12 -72 Q-12 -58 0 -58 Q12 -58 12 -72 Q6 -66 0 -67 Q-6 -66 -12 -72 Z" fill="#FFFFFF"/><path d="M-12 -78 q2 -10 12 -10 q10 0 12 10"/><circle cx="-5" cy="-76" r="1.4" fill="currentColor"/><circle cx="5" cy="-76" r="1.4" fill="currentColor"/></g>
+<g transform="translate(80 248) scale(0.9)"><path d="M-30 -20 v20 M-18 -20 v20 M14 -20 v20 M26 -20 v20"/><path d="M-36 -32 q-14 -4 -16 -20 q4 6 10 4"/><ellipse cx="0" cy="-30" rx="36" ry="16" fill="#FFFFFF"/><circle cx="34" cy="-48" r="22" fill="#FFFFFF"/><path d="M14 -60 l-6 -6 M16 -38 l-8 4 M26 -70 l-2 -8 M44 -70 l4 -7 M54 -56 l7 -3 M54 -38 l6 4 M40 -26 l2 7"/><circle cx="36" cy="-46" r="12" fill="#FFFFFF"/><path d="M30 -49 q3 2 6 0 M38 -49 q3 2 6 0"/><path d="M35 -42 l2 2 l2 -2 M32 -38 q5 3 10 0"/></g>
+<g transform="translate(320 248) scale(-0.9 0.9)"><path d="M-30 -20 v20 M-18 -20 v20 M14 -20 v20 M26 -20 v20"/><path d="M-36 -32 q-14 -4 -16 -20 q4 6 10 4"/><ellipse cx="0" cy="-30" rx="36" ry="16" fill="#FFFFFF"/><circle cx="34" cy="-48" r="22" fill="#FFFFFF"/><path d="M14 -60 l-6 -6 M16 -38 l-8 4 M26 -70 l-2 -8 M44 -70 l4 -7 M54 -56 l7 -3 M54 -38 l6 4 M40 -26 l2 7"/><circle cx="36" cy="-46" r="12" fill="#FFFFFF"/><path d="M30 -49 q3 2 6 0 M38 -49 q3 2 6 0"/><path d="M35 -42 l2 2 l2 -2 M32 -38 q5 3 10 0"/></g>
+<path d="M120 150 h8 l-8 8 h8 M134 132 h10 l-10 10 h10"/>
+</svg>

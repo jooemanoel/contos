@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Cinderela fugindo pela escadaria do palácio, e o sapatinho ficando no degrau</title>
+<g transform="translate(300 150) scale(0.9)"><path d="M-70 0 V-70 H70 V0 Z" fill="#FFFFFF"/><path d="M-90 0 V-110 H-60 V0 Z M60 0 V-110 H90 V0 Z" fill="#FFFFFF"/><path d="M-90 -110 v-10 h8 v6 h7 v-6 h8 v6 h7 v-6 h8 v10 M60 -110 v-10 h8 v6 h7 v-6 h8 v6 h7 v-6 h8 v10 M-70 -70 v-8 h10 v5 h10 v-5 h10 v5 h10 v-5 h10 v5 h10 v-5 h10 v5 h10 v-5 h10 v8"/><path d="M-16 0 V-36 Q0 -52 16 -36 V0 M-80 -90 v-12 h10 v12 Z M70 -90 v-12 h10 v12 Z M-40 -50 v-10 h8 v10 Z M32 -50 v-10 h8 v10 Z"/><path d="M-75 -120 V-150 L-55 -142 L-75 -136"/></g>
+<path d="M60 22 A18 18 0 1 0 60 58 A13.5 18 0 1 1 60 22 Z" fill="#FFFFFF"/><path d="M120 24 L121.8 28.2 L126 30 L121.8 31.8 L120 36 L118.2 31.8 L114 30 L118.2 28.2 Z"/><path d="M180 56 L181.2 58.8 L184 60 L181.2 61.2 L180 64 L178.8 61.2 L176 60 L178.8 58.8 Z"/>
+<circle cx="300" cy="60" r="14"/><path d="M300 60 v-8 M300 60 h6"/>
+<path d="M0 150 H400"/>
+<path d="M0 260 L70 150 H400 V260 Z" fill="#FFFFFF" stroke="none"/>
+<path d="M30 260 L80 180 H400 M60 260 L104 190 M100 260 L132 200 M140 260 L162 210 M180 260 L194 222 M220 260 L226 234"/>
+<g transform="translate(110 196)"><path d="M-12 1 h8 M4 1 h8"/><path d="M-12 -96 L-24 -4 L24 -4 L12 -96 Z" fill="#FFFFFF"/><path d="M-14 -90 L-38 -110 M14 -90 L38 -110"/><circle cx="-40" cy="-111" r="3.5" fill="#FFFFFF"/><circle cx="40" cy="-111" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><circle cx="0" cy="-131" r="6" fill="#FFFFFF"/><path d="M-14 -114 Q0 -134 14 -114"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-4 -106 q4 4 8 0"/></g>
+<path d="M200 226 l12 -2 l4 -6 l4 8 Z" fill="#FFFFFF"/>
+</svg>

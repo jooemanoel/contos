@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O monstro Bóris, peludo e de três olhos, escondido debaixo da cama, tremendo</title>
+<path d="M280 30 h70 v60 h-70 Z M315 30 v60 M280 60 h70"/><path d="M330 38 A8 8 0 1 0 330 54 A6 8 0 1 1 330 38 Z" fill="#FFFFFF"/>
+<path d="M0 240 Q200 240 400 240"/>
+<path d="M40 150 H360 V170 H40 Z M40 150 V100 M360 150 V120" fill="#FFFFFF"/><path d="M60 150 v-14 h50 v14" fill="#FFFFFF"/>
+<path d="M120 150 Q120 130 170 130 H360 V150 Z" fill="#FFFFFF"/>
+<g transform="translate(200 240) scale(0.8)"><path d="M30 -20 q30 0 30 -24"/><circle cx="60" cy="-48" r="6" fill="#FFFFFF"/><path d="M-30 0 Q-40 -10 -36 -30 Q-44 -50 -30 -62 Q-30 -82 -10 -84 Q0 -96 14 -84 Q32 -84 32 -62 Q44 -50 36 -30 Q40 -10 30 0 Z" fill="#FFFFFF"/><path d="M-16 -82 q-8 -14 -2 -20 M16 -82 q8 -14 2 -20"/><circle cx="-12" cy="-54" r="6" fill="#FFFFFF"/><circle cx="12" cy="-54" r="6" fill="#FFFFFF"/><circle cx="0" cy="-68" r="6" fill="#FFFFFF"/><circle cx="-12" cy="-53" r="2.4" fill="currentColor"/><circle cx="12" cy="-53" r="2.4" fill="currentColor"/><circle cx="0" cy="-67" r="2.4" fill="currentColor"/><path d="M-8 -38 q8 6 16 0"/><path d="M-24 0 v6 M-8 0 v6 M8 0 v6 M24 0 v6"/></g>
+<path d="M140 210 l-6 -2 M140 220 l-8 2 M262 210 l6 -2 M262 220 l8 2"/>
+<path d="M50 170 V240 M350 170 V240"/>
+</svg>

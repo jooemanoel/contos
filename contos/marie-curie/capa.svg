@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Marie Curie segurando um frasco que brilha</title>
+<path d="M60 34 L61.8 38.2 L66 40 L61.8 41.8 L60 46 L58.2 41.8 L54 40 L58.2 38.2 Z"/><path d="M340 46 L341.2 48.8 L344 50 L341.2 51.2 L340 54 L338.8 51.2 L336 50 L338.8 48.8 Z"/><path d="M300 94 L301.8 98.2 L306 100 L301.8 101.8 L300 106 L298.2 101.8 L294 100 L298.2 98.2 Z"/><path d="M80 116 L81.2 118.8 L84 120 L81.2 121.2 L80 124 L78.8 121.2 L76 120 L78.8 118.8 Z"/>
+<path d="M0 282 Q200 282 400 282"/>
+<g transform="translate(200 284) scale(1.6)"><path d="M-12 1 h8 M4 1 h8"/><path d="M-12 -96 L-24 -4 L24 -4 L12 -96 Z" fill="#FFFFFF"/><path d="M-14 -90 Q-24 -72 -22 -56 M14 -90 Q24 -72 22 -56"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><circle cx="0" cy="-131" r="6" fill="#FFFFFF"/><path d="M-14 -114 Q0 -134 14 -114"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-4 -106 q4 4 8 0"/></g>
+<g transform="translate(268 92) scale(1.2)"><path d="M-6 -30 h12 v10 l12 20 h-36 l12 -20 Z" fill="#FFFFFF"/><path d="M-12 -8 h24"/><path d="M-22 -14 l-8 -4 M22 -14 l8 -4 M0 -40 v-8 M-16 -32 l-6 -6 M16 -32 l6 -6"/></g>
+</svg>

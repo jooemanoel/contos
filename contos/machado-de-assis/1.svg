@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O menino Joaquim lendo um jornal, sentado na escada do morro</title>
+<circle cx="350" cy="40" r="16"/><path d="M350 14 v-7 M350 66 v7 M324 40 h-7 M376 40 h7 M332 22 l-5 -5 M368 22 l5 -5 M332 58 l-5 5 M368 58 l5 5"/>
+<path d="M0 150 L60 150 L60 120 L120 120 L120 90 L200 90" />
+<g transform="translate(320 180) scale(0.8)"><path d="M-50 0 V-64 H50 V0 Z" fill="#FFFFFF"/><path d="M-62 -60 L0 -104 L62 -60 Z" fill="#FFFFFF"/><path d="M-12 0 V-36 H12 V0 M-38 -50 h18 v16 h-18 Z M20 -50 h18 v16 h-18 Z M-29 -50 v16 M29 -50 v16"/></g><g transform="translate(60 120) scale(0.5)"><path d="M-50 0 V-64 H50 V0 Z" fill="#FFFFFF"/><path d="M-62 -60 L0 -104 L62 -60 Z" fill="#FFFFFF"/><path d="M-12 0 V-36 H12 V0 M-38 -50 h18 v16 h-18 Z M20 -50 h18 v16 h-18 Z M-29 -50 v16 M29 -50 v16"/></g>
+<path d="M120 250 V220 H180 V190 H240 V160 H300" />
+<path d="M0 250 Q200 250 400 250"/>
+<g transform="translate(200 222) scale(1.3)"><path d="M-12 -2 h-14 v28 M12 -2 h6 v28"/><path d="M-12 -40 L-14 -4 L14 -4 L12 -40 Z" fill="#FFFFFF"/><circle cx="0" cy="-54" r="12" fill="#FFFFFF"/><path d="M-12 -56 q2 -10 12 -10 q10 0 12 10"/><circle cx="-4" cy="-54" r="1.4" fill="currentColor"/><circle cx="4" cy="-54" r="1.4" fill="currentColor"/><path d="M-30 -30 L-6 -24 L-6 -2 L-30 -8 Z M-6 -24 L18 -30 L18 -8 L-6 -2 Z" fill="#FFFFFF"/><path d="M-26 -24 l16 4 M-26 -18 l16 4 M-2 -20 l16 -4 M-2 -14 l16 -4"/></g>
+</svg>

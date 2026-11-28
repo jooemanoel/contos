@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Machado de Assis segurando um livro aberto</title>
+<path d="M20 60 h50 v30 h-50 Z M330 40 h50 v30 h-50 Z" />
+<path d="M30 70 h30 M30 80 h20 M340 50 h30 M340 60 h20"/>
+<path d="M0 282 Q200 282 400 282"/>
+<g transform="translate(200 284) scale(1.6)"><path d="M-7 -46 L-8 0 M7 -46 L8 0 M-14 1 h8 M6 1 h8"/><path d="M-16 -96 L-18 -46 L18 -46 L16 -96 Z" fill="#FFFFFF"/><path d="M-14 -90 Q-24 -72 -22 -56 M14 -90 Q30 -86 42 -82"/><circle cx="44" cy="-82" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><path d="M-14 -113 q2 -12 14 -13 q12 0 14 13"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="-5.384615384615384" cy="-112" r="4"/><circle cx="5.384615384615384" cy="-112" r="4"/><path d="M-13 -110 Q-14 -86 0 -82 Q14 -86 13 -110 Q7 -104 0 -105 Q-7 -104 -13 -110 Z" fill="#FFFFFF"/></g>
+<path d="M226 150 L252 142 L252 168 L226 176 Z M252 142 L278 150 L278 176 L252 168 Z" fill="#FFFFFF"/>
+<path d="M230 156 l18 -6 M230 164 l18 -6 M256 150 l18 6 M256 158 l18 6"/>
+</svg>

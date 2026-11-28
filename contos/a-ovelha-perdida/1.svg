@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O pastor procurando a ovelhinha no escuro, com a lamparina, entre as pedras</title>
+<path d="M330 32 A18 18 0 1 0 330 68 A13.5 18 0 1 1 330 32 Z" fill="#FFFFFF"/><path d="M40 24 L41.8 28.2 L46 30 L41.8 31.8 L40 36 L38.2 31.8 L34 30 L38.2 28.2 Z"/><path d="M100 56 L101.2 58.8 L104 60 L101.2 61.2 L100 64 L98.8 61.2 L96 60 L98.8 58.8 Z"/><path d="M160 20 L161.8 24.2 L166 26 L161.8 27.8 L160 32 L158.2 27.8 L154 26 L158.2 24.2 Z"/><path d="M230 46 L231.2 48.8 L234 50 L231.2 51.2 L230 54 L228.8 51.2 L226 50 L228.8 48.8 Z"/><path d="M280 84 L281.8 88.2 L286 90 L281.8 91.8 L280 96 L278.2 91.8 L274 90 L278.2 88.2 Z"/><path d="M370 106 L371.2 108.8 L374 110 L371.2 111.2 L370 114 L368.8 111.2 L366 110 L368.8 108.8 Z"/>
+<path d="M0 170 L70 100 L120 145 L190 75 L270 155 L320 115 L400 170"/>
+<path d="M0 236 Q200 230 400 236"/>
+<path d="M30 236 Q40 210 70 214 Q90 220 92 236 Z M300 236 Q306 216 330 216 Q354 218 356 236 Z" fill="#FFFFFF"/>
+<path d="M220 236 V106 q0 -16 -14 -14"/>
+<g transform="translate(190 238)"><path d="M-12 1 h8 M4 1 h8"/><path d="M-12 -96 L-28 -4 L28 -4 L12 -96 Z" fill="#FFFFFF"/><path d="M-18 -46 h36"/><path d="M-14 -90 Q-24 -72 -22 -56 M14 -90 Q24 -72 22 -56"/><path d="M-19 -96 Q-21 -135 0 -135 Q21 -135 19 -96 L15 -102 Q16 -128 0 -128 Q-16 -128 -15 -102 Z" fill="#FFFFFF"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><path d="M-14 -113 q2 -12 14 -13 q12 0 14 13"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-13 -110 Q-14 -86 0 -82 Q14 -86 13 -110 Q7 -104 0 -105 Q-7 -104 -13 -110 Z" fill="#FFFFFF"/></g>
+<g transform="translate(146 172)"><path d="M0 -10 V0"/><path d="M-8 0 h16 l-2 16 h-12 Z" fill="#FFFFFF"/><path d="M-12 8 l-10 0 M12 8 l10 0 M-8 -6 l-6 -8 M8 -6 l6 -8"/></g>
+</svg>

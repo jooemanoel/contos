@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Machado de Assis adulto, de barba e óculos, escrevendo com uma pena na escrivaninha cheia de livros</title>
+<path d="M300 30 V200 M300 50 H390 M300 90 H390 M300 130 H390 M300 170 H390"/>
+<path d="M310 50 v-24 h8 v24 M322 50 v-28 h10 v28 M336 50 v-20 h8 v20 M310 90 v-26 h10 v26 M326 90 v-22 h8 v22 M340 90 v-28 h12 v28 M310 130 v-24 h12 v24 M326 130 v-20 h8 v20"/>
+<path d="M0 240 Q200 240 400 240"/>
+<path d="M60 170 H260 V180 H60 Z M80 180 V240 M240 180 V240" fill="#FFFFFF"/>
+<g transform="translate(150 236)"><path d="M-7 -46 L-8 0 M7 -46 L8 0 M-14 1 h8 M6 1 h8"/><path d="M-16 -96 L-18 -46 L18 -46 L16 -96 Z" fill="#FFFFFF"/><path d="M-14 -90 Q-24 -72 -22 -56 M14 -90 Q30 -86 42 -82"/><circle cx="44" cy="-82" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><path d="M-14 -113 q2 -12 14 -13 q12 0 14 13"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="-5.384615384615384" cy="-112" r="4"/><circle cx="5.384615384615384" cy="-112" r="4"/><path d="M-13 -110 Q-14 -86 0 -82 Q14 -86 13 -110 Q7 -104 0 -105 Q-7 -104 -13 -110 Z" fill="#FFFFFF"/></g>
+<path d="M120 168 l40 -6 l40 6 l-40 4 Z" fill="#FFFFFF"/>
+<path d="M180 146 L196 124 M180 146 l-3 6"/>
+<path d="M230 170 v-14 h14 v14" fill="#FFFFFF"/>
+</svg>

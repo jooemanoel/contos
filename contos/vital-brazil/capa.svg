@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Vital Brazil com um vidrinho de soro, e uma cobra enrolada num galho</title>
+<circle cx="330" cy="60" r="16"/><path d="M330 34 v-7 M330 86 v7 M304 60 h-7 M356 60 h7 M312 42 l-5 -5 M348 42 l5 -5 M312 78 l-5 5 M348 78 l5 5"/>
+<g transform="translate(330 270) scale(1.2)"><path d="M-6 0 V-90 M6 0 V-90 M0 -60 l-14 -14"/><path d="M0 -86 C-50 -84 -52 -130 -20 -132 C-20 -160 24 -160 26 -134 C56 -136 58 -86 0 -86 Z" fill="#FFFFFF"/><path d="M-20 -110 q6 -5 12 0 M10 -124 q6 -5 12 0 M14 -100 q6 -5 12 0"/></g>
+<path d="M240 180 Q300 170 330 190" stroke-width="5"/>
+<g transform="translate(290 182) scale(0.8)"><path d="M-40 0 Q-30 -14 -16 -4 Q-2 8 10 -4 Q22 -16 34 -6 Q42 0 50 -6" stroke-width="6"/><path d="M-40 0 Q-30 -14 -16 -4 Q-2 8 10 -4 Q22 -16 34 -6 Q42 0 50 -6" stroke="#FFFFFF" stroke-width="2"/><ellipse cx="56" cy="-8" rx="8" ry="5" fill="#FFFFFF"/><circle cx="58" cy="-10" r="1.2" fill="currentColor"/><path d="M64 -8 l6 -2 M64 -8 l6 2"/></g>
+<path d="M0 280 Q200 272 400 280"/>
+<g transform="translate(140 284) scale(1.5)"><path d="M-7 -46 L-8 0 M7 -46 L8 0 M-14 1 h8 M6 1 h8"/><path d="M-16 -96 L-18 -46 L18 -46 L16 -96 Z" fill="#FFFFFF"/><path d="M-14 -90 Q-24 -72 -22 -56 M14 -90 Q24 -72 22 -56"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><path d="M-14 -113 q2 -12 14 -13 q12 0 14 13"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-13 -110 Q-14 -86 0 -82 Q14 -86 13 -110 Q7 -104 0 -105 Q-7 -104 -13 -110 Z" fill="#FFFFFF"/><path d="M-6 -96 l6 8 l6 -8 M0 -88 v40"/></g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>A estrelinha sorrindo no colo da menina Lia, de noite</title>
+<path d="M70 42 A18 18 0 1 0 70 78 A13.5 18 0 1 1 70 42 Z" fill="#FFFFFF"/><path d="M150 34 L151.8 38.2 L156 40 L151.8 41.8 L150 46 L148.2 41.8 L144 40 L148.2 38.2 Z"/><path d="M230 56 L231.2 58.8 L234 60 L231.2 61.2 L230 64 L228.8 61.2 L226 60 L228.8 58.8 Z"/><path d="M300 24 L301.8 28.2 L306 30 L301.8 31.8 L300 36 L298.2 31.8 L294 30 L298.2 28.2 Z"/><path d="M360 76 L361.2 78.8 L364 80 L361.2 81.2 L360 84 L358.8 81.2 L356 80 L358.8 78.8 Z"/><path d="M120 104 L121.8 108.2 L126 110 L121.8 111.8 L120 116 L118.2 111.8 L114 110 L118.2 108.2 Z"/><path d="M340 136 L341.2 138.8 L344 140 L341.2 141.2 L340 144 L338.8 141.2 L336 140 L338.8 138.8 Z"/>
+<path d="M0 282 Q200 278 400 282"/>
+<g transform="translate(200 286) scale(1.8)"><path d="M-12 1 h8 M4 1 h8"/><path d="M-8 -66 L-20 -4 L20 -4 L8 -66 Z" fill="#FFFFFF"/><path d="M-10 -60 Q-20 -42 -18 -26 M10 -60 Q20 -42 18 -26"/><circle cx="0" cy="-90" r="12" fill="#FFFFFF"/><path d="M-12 -91 Q0 -108 12 -91 M10 -98 q12 2 10 18"/><circle cx="-4.615384615384615" cy="-90" r="1.6" fill="currentColor"/><circle cx="4.615384615384615" cy="-90" r="1.6" fill="currentColor"/><path d="M-4 -84 q4 4 8 0"/></g>
+<path d="M200 176 L206.4 188 L220 190 L210 199 L212.4 213 L200 206 L187.6 213 L190 199 L180 190 L193.6 188 Z" fill="#FFFFFF"/><circle cx="196" cy="195" r="1.4" fill="currentColor"/><circle cx="204" cy="195" r="1.4" fill="currentColor"/><path d="M197 200 q3 3 6 0"/>
+<path d="M200 168 v-8 M174 184 l-8 -4 M226 184 l8 -4"/>
+</svg>

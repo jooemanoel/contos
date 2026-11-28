@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O lápis mágico desenhando sozinho um castelo no papel, e Theo de boca aberta</title>
+<path d="M0 240 Q200 240 400 240"/>
+<path d="M40 170 H300 V180 H40 Z M50 180 V240 M290 180 V240" fill="#FFFFFF"/>
+<path d="M70 170 L90 110 H260 L270 170 Z" fill="#FFFFFF"/>
+<g transform="translate(170 158) scale(0.32)"><path d="M-70 0 V-70 H70 V0 Z" fill="#FFFFFF"/><path d="M-90 0 V-110 H-60 V0 Z M60 0 V-110 H90 V0 Z" fill="#FFFFFF"/><path d="M-90 -110 v-10 h8 v6 h7 v-6 h8 v6 h7 v-6 h8 v10 M60 -110 v-10 h8 v6 h7 v-6 h8 v6 h7 v-6 h8 v10 M-70 -70 v-8 h10 v5 h10 v-5 h10 v5 h10 v-5 h10 v5 h10 v-5 h10 v5 h10 v-5 h10 v8"/><path d="M-16 0 V-36 Q0 -52 16 -36 V0 M-80 -90 v-12 h10 v12 Z M70 -90 v-12 h10 v12 Z M-40 -50 v-10 h8 v10 Z M32 -50 v-10 h8 v10 Z"/><path d="M-75 -120 V-150 L-55 -142 L-75 -136"/></g>
+<g transform="translate(226 120) rotate(-20) scale(1)"><path d="M0 0 L8 -8 L70 54 L62 62 Z" fill="#FFFFFF"/><path d="M0 0 L-6 -14 L8 -8 Z" fill="#FFFFFF"/><path d="M62 62 l8 -8 l6 6 l-8 8 Z" fill="#FFFFFF"/><path d="M74 65 L75.5 68.5 L79 70 L75.5 71.5 L74 75 L72.5 71.5 L69 70 L72.5 68.5 Z"/></g>
+<path d="M250 110 l6 -8 M262 120 l8 -4"/>
+<g transform="translate(340 240)"><path d="M-7 -32 L-8 0 M7 -32 L8 0 M-14 1 h8 M6 1 h8"/><path d="M-11 -34 h22 v14 h-22 Z" fill="#FFFFFF"/><path d="M-12 -66 L-14 -32 L14 -32 L12 -66 Z" fill="#FFFFFF"/><path d="M-10 -60 Q-22 -78 -20 -102 M10 -60 Q22 -78 20 -102"/><circle cx="-20" cy="-104" r="3.5" fill="#FFFFFF"/><circle cx="20" cy="-104" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-90" r="12" fill="#FFFFFF"/><path d="M-12 -92 q-4 -6 2 -10 q-2 -8 6 -9 q2 -7 10 -5 q6 -6 12 0 q8 0 6 8 q6 3 2 10"/><circle cx="-4.615384615384615" cy="-90" r="1.6" fill="currentColor"/><circle cx="4.615384615384615" cy="-90" r="1.6" fill="currentColor"/><path d="M-4 -84 q4 4 8 0"/></g>
+<ellipse cx="340" cy="156" rx="3" ry="4"/>
+</svg>

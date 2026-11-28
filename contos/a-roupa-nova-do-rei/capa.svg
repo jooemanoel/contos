@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O rei de coroa, todo orgulhoso, achando que está com roupa nova</title>
+<path d="M60 40 h280 v230 h-280 Z" />
+<path d="M80 60 h240 v190 h-240 Z" />
+<path d="M0 282 Q200 282 400 282"/>
+<g transform="translate(200 286) scale(1.6)"><path d="M-14 1 h8 M6 1 h8"/><path d="M-16 -96 L-18 -40 L-10 0 L-2 0 L0 -36 L2 0 L10 0 L18 -40 L16 -96 Z" fill="#FFFFFF"/><path d="M-17 -46 h34"/><path d="M-14 -90 L-28 -76 L-15 -60 M14 -90 L28 -76 L15 -60"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><path d="M-12 -122 L-12 -136 L-6 -129 L0 -139 L6 -129 L12 -136 L12 -122 Z" fill="#FFFFFF"/><circle cx="-5" cy="-112" r="1.6" fill="currentColor"/><circle cx="5" cy="-112" r="1.6" fill="currentColor"/><path d="M-4 -105 q4 3 8 0"/></g>
+</svg>

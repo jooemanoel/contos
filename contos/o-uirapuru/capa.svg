@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O uirapuru cantando num galho da floresta amazônica</title>
+<g transform="translate(60 300) scale(1.6)"><path d="M-6 0 V-90 M6 0 V-90 M0 -60 l-14 -14"/><path d="M0 -86 C-50 -84 -52 -130 -20 -132 C-20 -160 24 -160 26 -134 C56 -136 58 -86 0 -86 Z" fill="#FFFFFF"/><path d="M-20 -110 q6 -5 12 0 M10 -124 q6 -5 12 0 M14 -100 q6 -5 12 0"/></g><g transform="translate(350 300) scale(1.7)"><path d="M-6 0 V-90 M6 0 V-90 M0 -60 l-14 -14"/><path d="M0 -86 C-50 -84 -52 -130 -20 -132 C-20 -160 24 -160 26 -134 C56 -136 58 -86 0 -86 Z" fill="#FFFFFF"/><path d="M-20 -110 q6 -5 12 0 M10 -124 q6 -5 12 0 M14 -100 q6 -5 12 0"/></g>
+<path d="M80 180 Q200 160 320 176" stroke-width="6"/><path d="M80 180 Q200 160 320 176" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M240 170 q10 -20 30 -18 M150 172 q-6 -16 -24 -18"/>
+<g transform="translate(200 168) scale(2.6)"><path d="M-2 0 v-4 M2 0 v-4"/><path d="M-12 -12 l-10 -4 l2 8 Z" fill="#FFFFFF"/><ellipse cx="0" cy="-10" rx="12" ry="8" fill="#FFFFFF"/><circle cx="10" cy="-18" r="6" fill="#FFFFFF"/><path d="M15 -18 l7 1 l-7 3"/><circle cx="11" cy="-19" r="1" fill="currentColor"/><path d="M-6 -12 q6 -6 12 0"/></g>
+<path d="M260 90 v-14 l10 -3 v14"/><circle cx="257" cy="90" r="3" fill="currentColor"/><circle cx="267" cy="87" r="3" fill="currentColor"/><path d="M290 120 v-14 l10 -3 v14"/><circle cx="287" cy="120" r="3" fill="currentColor"/><circle cx="297" cy="117" r="3" fill="currentColor"/><path d="M130 100 v-14 l10 -3 v14"/><circle cx="127" cy="100" r="3" fill="currentColor"/><circle cx="137" cy="97" r="3" fill="currentColor"/>
+</svg>

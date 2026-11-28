@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O Boitatá, cobra enorme e brilhante, rastejando pelo campo à noite</title>
+<path d="M350 22 A18 18 0 1 0 350 58 A13.5 18 0 1 1 350 22 Z" fill="#FFFFFF"/><path d="M40 24 L41.8 28.2 L46 30 L41.8 31.8 L40 36 L38.2 31.8 L34 30 L38.2 28.2 Z"/><path d="M100 56 L101.2 58.8 L104 60 L101.2 61.2 L100 64 L98.8 61.2 L96 60 L98.8 58.8 Z"/><path d="M170 24 L171.8 28.2 L176 30 L171.8 31.8 L170 36 L168.2 31.8 L164 30 L168.2 28.2 Z"/><path d="M240 46 L241.2 48.8 L244 50 L241.2 51.2 L240 54 L238.8 51.2 L236 50 L238.8 48.8 Z"/><path d="M300 84 L301.8 88.2 L306 90 L301.8 91.8 L300 96 L298.2 91.8 L294 90 L298.2 88.2 Z"/>
+<path d="M0 150 Q200 130 400 150"/>
+<path d="M20 220 L80 196 L140 222 L200 194 L260 214 L300 190" stroke-width="20"/><path d="M20 220 L80 196 L140 222 L200 194 L260 214 L300 190" stroke="#FFFFFF" stroke-width="15"/><path d="M20 220 L80 196 L140 222 L200 194 L260 214 L300 190" stroke-dasharray="4 10"/><path d="M80 180 l-4 -8 M86 182 l4 -9"/><path d="M200 178 l-4 -8 M206 180 l4 -9"/><path d="M300 174 l-4 -8 M306 176 l4 -9"/><ellipse cx="322" cy="182" rx="22" ry="14" fill="#FFFFFF"/><circle cx="326" cy="178" r="6" fill="#FFFFFF"/><circle cx="326" cy="178" r="2.5" fill="currentColor"/><path d="M326 168 v-6 M336 172 l6 -4 M316 170 l-4 -6 M344 182 l8 -2 M344 184 l8 4"/>
+<path d="M30 250 l4 -8 l4 8 M120 246 l4 -8 l4 8 M250 248 l4 -8 l4 8 M370 246 l4 -8 l4 8"/>
+</svg>
