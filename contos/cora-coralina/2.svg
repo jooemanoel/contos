@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Cora Coralina, velhinha de óculos, escrevendo no caderno na janela da casa da ponte</title>
+<path d="M0 220 Q100 180 200 220 Q300 180 400 220"/>
+<path d="M0 240 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 q20 6 40 0"/>
+<path d="M140 180 V60 H380 V180" fill="#FFFFFF"/><path d="M130 64 L260 20 L390 64"/>
+<path d="M180 90 h100 v90 h-100 Z" fill="#FFFFFF"/>
+<g transform="translate(230 194) scale(0.8)"><path d="M-12 1 h8 M4 1 h8"/><path d="M-12 -96 L-24 -4 L24 -4 L12 -96 Z" fill="#FFFFFF"/><path d="M-14 -90 Q-24 -72 -22 -56 M14 -90 Q30 -86 42 -82"/><circle cx="44" cy="-82" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><circle cx="0" cy="-131" r="6" fill="#FFFFFF"/><path d="M-14 -114 Q0 -134 14 -114"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-4 -106 q4 4 8 0"/><circle cx="-5.384615384615384" cy="-112" r="4"/><circle cx="5.384615384615384" cy="-112" r="4"/></g>
+<path d="M248 120 h22 l-2 10 h-22 Z" fill="#FFFFFF"/><path d="M262 116 l8 -12"/>
+<path d="M310 100 h40 v40 h-40 Z M330 100 v40 M310 120 h40"/>
+</svg>

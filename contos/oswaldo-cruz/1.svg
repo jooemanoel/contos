@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Oswaldo Cruz, de bigode e jaleco, olhando um mosquito pela lupa</title>
+<path d="M0 240 Q200 240 400 240"/>
+<path d="M220 180 H380 V190 H220 Z M230 190 V240 M370 190 V240" fill="#FFFFFF"/><path d="M282 180 h36 v-6 h-36 Z M296 174 v-14 M290 160 h20 v-4 h-20 Z M304 156 L314 120 M308 156 L318 122 M310 118 h12 v-6 h-12 Z" fill="#FFFFFF"/><path d="M310 150 q12 -2 12 -12"/>
+<g transform="translate(150 244) scale(1.1)"><path d="M-7 -46 L-8 0 M7 -46 L8 0 M-14 1 h8 M6 1 h8"/><path d="M-16 -96 L-18 -46 L18 -46 L16 -96 Z" fill="#FFFFFF"/><path d="M-14 -90 Q-24 -72 -22 -56 M14 -90 Q30 -86 42 -82"/><circle cx="44" cy="-82" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><path d="M-14 -113 q2 -12 14 -13 q12 0 14 13"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-4 -106 q4 4 8 0"/><path d="M-6 -96 l6 10 l6 -10 M0 -86 v40"/><path d="M-8 -105 q4 -3 8 0 q4 -3 8 0"/></g>
+<circle cx="196" cy="128" r="10" fill="#FFFFFF"/><path d="M203 135 l12 12" stroke-width="4"/>
+<g transform="translate(226 110) scale(1.4)"><path d="M-10 0 L10 0 M-6 0 l-8 10 M0 0 l-2 12 M6 0 l6 10 M10 0 l8 -2"/><ellipse cx="-4" cy="-2" rx="10" ry="3" fill="#FFFFFF"/><path d="M-2 -4 q-10 -14 -2 -16 q6 6 2 16 M2 -4 q10 -14 14 -8 q-6 8 -14 8" fill="#FFFFFF"/></g>
+<path d="M210 96 q4 -6 8 0 M240 96 q4 -6 8 0" stroke-dasharray="2 3"/>
+</svg>

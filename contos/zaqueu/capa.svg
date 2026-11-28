@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Zaqueu sentado no galho do sicômoro, olhando lá de cima</title>
+<circle cx="340" cy="50" r="16"/><path d="M340 24 v-7 M340 76 v7 M314 50 h-7 M366 50 h7 M322 32 l-5 -5 M358 32 l5 -5 M322 68 l-5 5 M358 68 l5 5"/>
+<g transform="translate(190 290) scale(1.5)"><path d="M-10 0 V-80 L-40 -110 M10 0 V-80 L40 -120 M0 -80 V-130"/><path d="M-90 -110 Q-90 -170 -20 -170 Q30 -190 70 -160 Q110 -150 100 -110 Q60 -90 0 -100 Q-50 -90 -90 -110 Z" fill="#FFFFFF"/></g>
+<g transform="translate(220 150) scale(0.85)"><path d="M-12 1 h8 M4 1 h8"/><path d="M-12 -96 L-28 -4 L28 -4 L12 -96 Z" fill="#FFFFFF"/><path d="M-18 -46 h36"/><path d="M-14 -90 Q-24 -72 -22 -56 M14 -90 Q34 -104 28 -126"/><circle cx="28" cy="-129" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><path d="M-13 -118 q-5 4 -2 12 M13 -118 q5 4 2 12"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-13 -110 Q-14 -86 0 -82 Q14 -86 13 -110 Q7 -104 0 -105 Q-7 -104 -13 -110 Z" fill="#FFFFFF"/></g>
+<path d="M0 290 Q200 290 400 290"/>
+</svg>

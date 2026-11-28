@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Helen com a mão debaixo da água da bomba, e Anne soletrando na outra mão</title>
+<circle cx="360" cy="36" r="16"/><path d="M360 10 v-7 M360 62 v7 M334 36 h-7 M386 36 h7 M342 18 l-5 -5 M378 18 l5 -5 M342 54 l-5 5 M378 54 l5 5"/>
+<g transform="translate(60 240) scale(1.2)"><path d="M0 0 V-42 M0 -24 l-10 -10 M0 -32 l9 -8"/><path d="M0 -42 C-33 -40 -36 -82 -13 -86 C-18 -112 20 -118 26 -94 C50 -96 54 -46 0 -42 Z" fill="#FFFFFF"/><path d="M-13 -70 q5 -4 10 0 M10 -82 q5 -4 10 0 M4 -57 q5 -4 10 0"/></g>
+<path d="M0 240 Q200 240 400 240"/>
+<path d="M190 240 V160 M182 160 h16 v-10 h-16 Z M190 170 H220 v10 M184 154 L150 130" fill="#FFFFFF"/><path d="M220 184 v6 M218 194 v8 M222 200 v8" stroke-dasharray="2 3"/>
+<path d="M180 240 h40 v-12 h-40 Z" fill="#FFFFFF"/>
+<g transform="translate(250 244) scale(1.1)"><path d="M-12 1 h8 M4 1 h8"/><path d="M-8 -66 L-20 -4 L20 -4 L8 -66 Z" fill="#FFFFFF"/><path d="M-10 -60 Q-20 -42 -18 -26 M10 -60 Q20 -42 18 -26"/><circle cx="0" cy="-90" r="12" fill="#FFFFFF"/><path d="M-12 -91 Q0 -108 12 -91 M10 -98 q12 2 10 18"/><circle cx="-4.615384615384615" cy="-90" r="1.6" fill="currentColor"/><circle cx="4.615384615384615" cy="-90" r="1.6" fill="currentColor"/><path d="M-4 -84 q4 4 8 0"/></g>
+<g transform="translate(320 244)"><path d="M-12 1 h8 M4 1 h8"/><path d="M-12 -96 L-24 -4 L24 -4 L12 -96 Z" fill="#FFFFFF"/><path d="M14 -90 Q24 -72 22 -56 M-14 -90 Q-30 -86 -42 -82"/><circle cx="-44" cy="-82" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><circle cx="0" cy="-131" r="6" fill="#FFFFFF"/><path d="M-14 -114 Q0 -134 14 -114"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-4 -106 q4 4 8 0"/><circle cx="-5.384615384615384" cy="-112" r="4"/><circle cx="5.384615384615384" cy="-112" r="4"/></g>
+</svg>

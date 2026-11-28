@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Moisés com o cajado levantado, e o mar aberto ao meio</title>
+<path d="M0 60 Q40 40 80 60 Q120 40 150 60 V290 H0 Z" fill="#FFFFFF"/><path d="M250 60 Q290 40 320 60 Q360 40 400 60 V290 H250 Z" fill="#FFFFFF"/>
+<path d="M10 90 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 M260 90 q20 -6 40 0 q20 6 40 0 q20 -6 40 0"/><path d="M10 140 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 M260 140 q20 -6 40 0 q20 6 40 0 q20 -6 40 0"/><path d="M10 190 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 M260 190 q20 -6 40 0 q20 6 40 0 q20 -6 40 0"/><path d="M10 240 q20 -6 40 0 q20 6 40 0 q20 -6 40 0 M260 240 q20 -6 40 0 q20 6 40 0 q20 -6 40 0"/>
+<path d="M150 290 H250"/>
+<g transform="translate(200 290) scale(1.5)"><path d="M-7 -26 L-8 0 M7 -26 L8 0"/><path d="M-12 1 h8 M4 1 h8"/><path d="M-12 -96 L-24 -26 L24 -26 L12 -96 Z" fill="#FFFFFF"/><path d="M-18 -46 h36"/><path d="M-14 -90 Q-24 -72 -22 -56 M14 -90 Q24 -72 22 -56"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><path d="M-13 -118 q-5 4 -2 12 M13 -118 q5 4 2 12"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-13 -110 Q-14 -86 0 -82 Q14 -86 13 -110 Q7 -104 0 -105 Q-7 -104 -13 -110 Z" fill="#FFFFFF"/></g>
+<path d="M242 290 V70"/>
+</svg>

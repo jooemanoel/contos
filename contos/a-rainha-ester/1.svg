@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Ester no palácio, de coroa, recebendo o recado de Mardoqueu</title>
+<path d="M40 240 V50 M100 240 V50 M300 240 V50 M360 240 V50 M30 50 H370 M30 40 H370"/>
+<path d="M0 240 Q200 240 400 240"/>
+<g transform="translate(170 244)"><path d="M-12 1 h8 M4 1 h8"/><path d="M-12 -96 L-24 -4 L24 -4 L12 -96 Z" fill="#FFFFFF"/><path d="M-14 -90 Q-24 -72 -22 -56 M14 -90 Q30 -86 42 -82"/><circle cx="44" cy="-82" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><path d="M-14 -112 Q-15 -128 0 -127 Q15 -128 14 -112 L16 -90 M-14 -112 L-16 -90 M-10 -121 q10 6 20 0"/><path d="M-12 -121 L-12 -136 L-7 -129 L0 -139 L7 -129 L12 -136 L12 -121 Z" fill="#FFFFFF"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-4 -106 q4 4 8 0"/></g>
+<path d="M196 152 h16 v12 h-16 Z M196 152 l8 6 l8 -6" fill="#FFFFFF"/>
+<g transform="translate(260 244)"><path d="M-7 -12 L-8 0 M7 -12 L8 0"/><path d="M-12 1 h8 M4 1 h8"/><path d="M-8 -66 L-20 -12 L20 -12 L8 -66 Z" fill="#FFFFFF"/><path d="M-14 -32 h28"/><path d="M10 -60 Q20 -42 18 -26 M-10 -60 Q-26 -56 -38 -52"/><circle cx="-40" cy="-52" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-90" r="12" fill="#FFFFFF"/><path d="M-12 -91 q2 -10 12 -11 q10 0 12 11"/><circle cx="-4.615384615384615" cy="-90" r="1.6" fill="currentColor"/><circle cx="4.615384615384615" cy="-90" r="1.6" fill="currentColor"/><path d="M-4 -84 q4 4 8 0"/></g>
+</svg>

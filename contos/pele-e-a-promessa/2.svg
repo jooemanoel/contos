@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Pelé jovem, com a camisa da seleção, comemorando com os braços para cima</title>
+<path d="M0 120 Q200 60 400 120"/>
+<circle cx="30" cy="83" r="7" fill="#FFFFFF"/><circle cx="60" cy="86" r="7" fill="#FFFFFF"/><circle cx="90" cy="89" r="7" fill="#FFFFFF"/><circle cx="120" cy="92" r="7" fill="#FFFFFF"/><circle cx="280" cy="92" r="7" fill="#FFFFFF"/><circle cx="310" cy="89" r="7" fill="#FFFFFF"/><circle cx="340" cy="86" r="7" fill="#FFFFFF"/><circle cx="370" cy="83" r="7" fill="#FFFFFF"/>
+<path d="M40 200 V140 H120 V200 M50 140 V200 M60 140 V200 M70 140 V200 M80 140 V200 M90 140 V200 M100 140 V200 M110 140 V200 M40 150 H120 M40 165 H120 M40 180 H120"/>
+<path d="M0 240 Q200 240 400 240"/>
+<g transform="translate(220 244) scale(1.1)"><path d="M-7 -46 L-8 0 M7 -46 L8 0 M-14 1 h8 M6 1 h8"/><path d="M-15 -48 h30 v14 h-30 Z" fill="#FFFFFF"/><path d="M-16 -96 L-18 -46 L18 -46 L16 -96 Z" fill="#FFFFFF"/><path d="M-14 -90 Q-26 -108 -24 -132 M14 -90 Q26 -108 24 -132"/><circle cx="-24" cy="-134" r="3.5" fill="#FFFFFF"/><circle cx="24" cy="-134" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><path d="M-14 -113 q2 -12 14 -13 q12 0 14 13"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-4 -106 q4 4 8 0"/><path d="M-10 -80 h20 M-14 -70 h28" /><circle cx="0" cy="-62" r="4"/></g>
+<circle cx="300" cy="232" r="9" fill="#FFFFFF"/><path d="M294.6 229.3 q5.3999999999999995 5.3999999999999995 10.799999999999999 0 M300 223 v6.3"/>
+</svg>

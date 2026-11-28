@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O astronauta descendo a escadinha do módulo lunar, com a Terra no céu escuro</title>
+<path d="M0 0 H400 V200 H0 Z" fill="#FFFFFF" stroke="none"/>
+<circle cx="320" cy="60" r="24" fill="#FFFFFF"/><path d="M304 52 q10 -6 14 4 q10 6 20 -4 M302 70 q14 4 26 -2"/>
+<path d="M40 24 L41.8 28.2 L46 30 L41.8 31.8 L40 36 L38.2 31.8 L34 30 L38.2 28.2 Z"/><path d="M100 66 L101.2 68.8 L104 70 L101.2 71.2 L100 74 L98.8 71.2 L96 70 L98.8 68.8 Z"/><path d="M180 24 L181.8 28.2 L186 30 L181.8 31.8 L180 36 L178.2 31.8 L174 30 L178.2 28.2 Z"/><path d="M250 96 L251.2 98.8 L254 100 L251.2 101.2 L250 104 L248.8 101.2 L246 100 L248.8 98.8 Z"/><path d="M380 134 L381.8 138.2 L386 140 L381.8 141.8 L380 146 L378.2 141.8 L374 140 L378.2 138.2 Z"/><path d="M60 126 L61.2 128.8 L64 130 L61.2 131.2 L60 134 L58.8 131.2 L56 130 L58.8 128.8 Z"/>
+<path d="M0 200 Q100 190 200 200 T400 196"/>
+<path d="M40 230 a10 4 0 1 0 20 0 a10 4 0 1 0 -20 0 M300 236 a14 5 0 1 0 28 0 a14 5 0 1 0 -28 0"/>
+<g transform="translate(150 210) scale(1.5)"><path d="M-40 0 L-30 -30 M40 0 L30 -30 M-20 0 L-16 -30 M20 0 L16 -30"/><path d="M-32 -30 h64 v-30 h-64 Z" fill="#FFFFFF"/><path d="M-24 -60 L-16 -90 H16 L24 -60 Z" fill="#FFFFFF"/><path d="M-6 -80 h12 v10 h-12 Z M-46 2 h12 M34 2 h12"/></g>
+<path d="M196 210 L210 150 M206 210 L220 150 M200 196 h10 M203 182 h10 M206 168 h10"/>
+<g transform="translate(250 216) scale(0.8)"><path d="M-16 -30 v30 h12 v-30 M4 -30 v30 h12 v-30" fill="#FFFFFF"/><path d="M-22 -80 h44 v52 h-44 Z" fill="#FFFFFF"/><path d="M-22 -72 l-12 30 M22 -72 l12 30"/><path d="M-26 -78 h-10 v34 h10" fill="#FFFFFF"/><circle cx="0" cy="-98" r="20" fill="#FFFFFF"/><path d="M-12 -104 h24 v14 h-24 Z" fill="#FFFFFF"/><path d="M-10 -60 h20 v10 h-20 Z"/></g>
+<path d="M276 220 l6 -2 M290 222 l6 -2"/>
+</svg>

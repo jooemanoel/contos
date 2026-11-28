@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O menino Samuel ouvindo, com a lamparina acesa no templo</title>
+<path d="M30 290 V70 M370 290 V70 M20 70 H380 M30 70 L200 24 L370 70"/>
+<circle cx="300" cy="130" r="26" stroke-dasharray="4 6"/><path d="M332.0 130.0 L344.0 130.0"/><path d="M322.6 152.6 L331.1 161.1"/><path d="M300.0 162.0 L300.0 174.0"/><path d="M277.4 152.6 L268.9 161.1"/><path d="M268.0 130.0 L256.0 130.0"/><path d="M277.4 107.4 L268.9 98.9"/><path d="M300.0 98.0 L300.0 86.0"/><path d="M322.6 107.4 L331.1 98.9"/>
+<path d="M0 282 Q200 282 400 282"/>
+<g transform="translate(170 286) scale(1.7)"><path d="M-7 -12 L-8 0 M7 -12 L8 0"/><path d="M-12 1 h8 M4 1 h8"/><path d="M-8 -66 L-20 -12 L20 -12 L8 -66 Z" fill="#FFFFFF"/><path d="M-14 -32 h28"/><path d="M-10 -60 L-24 -46 L-11 -30 M10 -60 L24 -46 L11 -30"/><circle cx="0" cy="-90" r="12" fill="#FFFFFF"/><path d="M-12 -91 q2 -10 12 -11 q10 0 12 11"/><circle cx="-4.615384615384615" cy="-90" r="1.6" fill="currentColor"/><circle cx="4.615384615384615" cy="-90" r="1.6" fill="currentColor"/><path d="M-4 -84 q4 4 8 0"/></g>
+<path d="M306 250 q14 10 28 0 l-6 -8 h-16 Z" fill="#FFFFFF"/><path d="M334 248 q8 -4 6 -10"/><path d="M318 242 q-4 -8 2 -14 q4 8 -2 14 Z" fill="#FFFFFF"/><path d="M320 220 v-6 M306 228 l-6 -4 M334 228 l6 -4"/><path d="M306 250 h28 v32 M320 250 v32"/>
+</svg>

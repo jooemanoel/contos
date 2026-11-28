@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O pai abrindo os braços na estrada para receber o filho</title>
+<circle cx="70" cy="60" r="16"/><path d="M70 34 v-7 M70 86 v7 M44 60 h-7 M96 60 h7 M52 42 l-5 -5 M88 42 l5 -5 M52 78 l-5 5 M88 78 l5 5"/>
+<g transform="translate(330 240) scale(0.9)"><path d="M-50 0 V-64 H50 V0 Z" fill="#FFFFFF"/><path d="M-62 -60 L0 -104 L62 -60 Z" fill="#FFFFFF"/><path d="M-12 0 V-36 H12 V0 M-38 -50 h18 v16 h-18 Z M20 -50 h18 v16 h-18 Z M-29 -50 v16 M29 -50 v16"/></g>
+<path d="M0 290 Q200 260 300 240" stroke-dasharray="6 8"/>
+<path d="M0 282 Q200 276 400 282"/>
+<g transform="translate(200 286) scale(1.5)"><path d="M-12 1 h8 M4 1 h8"/><path d="M-12 -96 L-28 -4 L28 -4 L12 -96 Z" fill="#FFFFFF"/><path d="M-18 -46 h36"/><path d="M-14 -90 L-38 -110 M14 -90 L38 -110"/><circle cx="-40" cy="-111" r="3.5" fill="#FFFFFF"/><circle cx="40" cy="-111" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><path d="M-13 -118 q-5 4 -2 12 M13 -118 q5 4 2 12"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-13 -110 Q-14 -86 0 -82 Q14 -86 13 -110 Q7 -104 0 -105 Q-7 -104 -13 -110 Z" fill="#FFFFFF"/></g>
+<g transform="translate(60 282) scale(0.7)"><path d="M-7 -26 L-8 0 M7 -26 L8 0"/><path d="M-12 1 h8 M4 1 h8"/><path d="M-12 -96 L-24 -26 L24 -26 L12 -96 Z" fill="#FFFFFF"/><path d="M-18 -46 h36"/><path d="M-14 -90 Q-24 -72 -22 -56 M14 -90 Q24 -72 22 -56"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><path d="M-14 -113 q2 -12 14 -13 q12 0 14 13"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-4 -106 q4 4 8 0"/></g>
+</svg>

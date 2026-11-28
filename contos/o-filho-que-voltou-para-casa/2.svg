@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O pai correndo pela estrada e abraçando o filho que voltou</title>
+<circle cx="340" cy="40" r="16"/><path d="M340 14 v-7 M340 66 v7 M314 40 h-7 M366 40 h7 M322 22 l-5 -5 M358 22 l5 -5 M322 58 l-5 5 M358 58 l5 5"/>
+<g transform="translate(340 200) scale(0.6)"><path d="M-50 0 V-64 H50 V0 Z" fill="#FFFFFF"/><path d="M-62 -60 L0 -104 L62 -60 Z" fill="#FFFFFF"/><path d="M-12 0 V-36 H12 V0 M-38 -50 h18 v16 h-18 Z M20 -50 h18 v16 h-18 Z M-29 -50 v16 M29 -50 v16"/></g>
+<path d="M0 240 Q150 220 310 200" stroke-dasharray="6 8"/>
+<path d="M0 240 Q200 234 400 240"/>
+<g transform="translate(170 244)"><path d="M-12 1 h8 M4 1 h8"/><path d="M-12 -96 L-28 -4 L28 -4 L12 -96 Z" fill="#FFFFFF"/><path d="M-18 -46 h36"/><path d="M-14 -90 Q-24 -72 -22 -56 M14 -90 Q24 -72 22 -56"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><path d="M-13 -118 q-5 4 -2 12 M13 -118 q5 4 2 12"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-13 -110 Q-14 -86 0 -82 Q14 -86 13 -110 Q7 -104 0 -105 Q-7 -104 -13 -110 Z" fill="#FFFFFF"/></g><g transform="translate(210 244)"><path d="M-7 -26 L-8 0 M7 -26 L8 0"/><path d="M-12 1 h8 M4 1 h8"/><path d="M-12 -96 L-24 -26 L24 -26 L12 -96 Z" fill="#FFFFFF"/><path d="M-18 -46 h36"/><path d="M-14 -90 Q-24 -72 -22 -56 M14 -90 Q24 -72 22 -56"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><path d="M-14 -113 q2 -12 14 -13 q12 0 14 13"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-4 -106 q4 4 8 0"/></g>
+<path d="M190 70 q-4 -8 2 -10 q4 -2 4 4 q0 -6 4 -4 q6 2 2 10 l-6 6 Z" fill="#FFFFFF"/>
+</svg>

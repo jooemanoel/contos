@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Um sacerdote tocando a trombeta diante das muralhas de Jericó</title>
+<circle cx="60" cy="40" r="16"/><path d="M60 14 v-7 M60 66 v7 M34 40 h-7 M86 40 h7 M42 22 l-5 -5 M78 22 l5 -5 M42 58 l-5 5 M78 58 l5 5"/>
+<path d="M120 220 V70 H380 V220 Z" fill="#FFFFFF"/><path d="M120 202 H380 M120 184 H380 M120 166 H380 M120 148 H380 M120 130 H380 M120 112 H380 M120 94 H380 M120 76 H380 "/><path d="M120 70 v-10 h14 v10 h14 v-10 h14 v10 h14 v-10 h14 v10 h14 v-10 h14 v10 h14 v-10 h14 v10 h14 v-10 h14 v10 h14 v-10 h14 v10 h64"/>
+<path d="M0 282 Q200 282 400 282"/>
+<g transform="translate(100 286) scale(1.5)"><path d="M-7 -26 L-8 0 M7 -26 L8 0"/><path d="M-12 1 h8 M4 1 h8"/><path d="M-12 -96 L-24 -26 L24 -26 L12 -96 Z" fill="#FFFFFF"/><path d="M-18 -46 h36"/><path d="M-14 -90 Q-24 -72 -22 -56 M14 -90 Q30 -86 42 -82"/><circle cx="44" cy="-82" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><path d="M-16 -114 Q-14 -138 0 -136 Q14 -138 16 -114 Z" fill="#FFFFFF"/><path d="M-12 -120 q14 -8 24 0"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-13 -110 Q-14 -86 0 -82 Q14 -86 13 -110 Q7 -104 0 -105 Q-7 -104 -13 -110 Z" fill="#FFFFFF"/><path d="M44 -82 q16 -4 24 -18" stroke-width="4"/></g>
+<path d="M220 100 l12 -8 M226 116 h16 M220 130 l12 8"/>
+</svg>
