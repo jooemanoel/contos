@@ -4,7 +4,7 @@ categoria: ficcao
 idade: 3+
 resumo: Faísca é um dragão enorme e muito corajoso, mas morre de medo do escuro. Uma vaga-lume vai ajudá-lo.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - História original, pensada para a hora de dormir. Termina com o dragão dormindo tranquilo.
 ---

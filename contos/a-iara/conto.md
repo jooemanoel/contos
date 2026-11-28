@@ -4,7 +4,7 @@ categoria: folclore
 idade: 5+
 resumo: Uma menina ribeirinha escuta o canto da Iara e aprende por que o rio precisa ser cuidado.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Lenda tradicional da Amazônia. Elementos da tradição — a Iara (ou Uiara) é a mãe-d'água, metade mulher e metade peixe, de cabelos longos, que canta à beira do rio e encanta quem ouve, e vive no fundo das águas.
   - Na lenda, ela atrai pescadores para o fundo do rio e eles não voltam. Aqui esse perigo aparece só como um aviso da avó e da própria Iara ("quem me segue não volta para casa"), e a história vira um encontro de cuidado com o rio.

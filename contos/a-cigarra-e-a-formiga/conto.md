@@ -4,7 +4,7 @@ categoria: fabulas
 idade: 3+
 resumo: Enquanto a formiga trabalha no verão, a cigarra só canta. Quando chega o inverno, as duas descobrem que precisam uma da outra.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fábula de Esopo e La Fontaine, de domínio público, recontada com palavras próprias.
   - No final antigo, a formiga deixa a cigarra do lado de fora no frio. Aqui ela acolhe a cigarra, que paga com música e, no verão seguinte, ajuda no trabalho. É um final conhecido no Brasil, mas escrito do zero.

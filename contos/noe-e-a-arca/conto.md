@@ -4,7 +4,7 @@ categoria: biblicas
 idade: 3+
 resumo: Noé constrói um barco enorme e leva os bichos, de dois em dois, para dentro dele.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Recontado de Gênesis 6 a 9, com palavras próprias.
   - A maldade das pessoas aparece de forma leve ("tinham esquecido de ser bons"), e a morte de quem ficou fora da arca não é mencionada.

@@ -4,7 +4,7 @@ categoria: fadas
 idade: 5+
 resumo: Dois irmãos se perdem na floresta, encontram uma casa feita de doces e precisam ser espertos para voltar para casa.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Conto dos irmãos Grimm, de domínio público, recontado com palavras próprias.
   - Mudanças importantes — na versão original, os pais abandonam as crianças na floresta por causa da fome; aqui elas se perdem sozinhas enquanto o pai corta lenha. A bruxa não é empurrada para dentro do forno; Maria a tranca na despensa, e as crianças fogem.

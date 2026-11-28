@@ -4,7 +4,7 @@ categoria: historicas
 idade: 6+
 resumo: O explorador que levou o telégrafo pelo meio da mata e fez amizade com os povos indígenas, sem nunca atacar ninguém.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — Cândido Mariano da Silva Rondon nasceu em 1865 em Mato Grosso, ficou órfão muito cedo e foi criado pelo avô e depois por um tio; tinha avós indígenas (Bororo e Terena); foi militar e engenheiro; chefiou a comissão que levou as linhas de telégrafo de Mato Grosso até a Amazônia (1907 a 1915); mapeou rios e serras; ordenou aos seus homens "Morrer, se preciso for; matar, nunca"; criou em 1910 o Serviço de Proteção aos Índios; o estado de Rondônia tem esse nome por causa dele.
   - Simplificações — o episódio das flechas (em 1907, uma flecha dos Nambikwara acertou a bandoleira de couro dele, e ele mandou não revidar) foi contado sem nomear o povo e sem dizer onde a flecha bateu. Os presentes deixados pendurados nas árvores são um costume das expedições dele.

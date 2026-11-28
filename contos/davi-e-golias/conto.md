@@ -4,7 +4,7 @@ categoria: biblicas
 idade: 4+
 resumo: Um menino pastor enfrenta um gigante com uma funda, cinco pedrinhas e muita coragem.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Recontado de 1 Samuel 17, com palavras próprias.
   - Simplificações — os irmãos aparecem só como "os irmãos mais velhos"; não se fala da espada nem da cabeça de Golias. Ele cai e o exército filisteu foge.

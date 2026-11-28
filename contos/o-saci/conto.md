@@ -4,7 +4,7 @@ categoria: folclore
 idade: 4+
 resumo: Um menino descobre quem anda escondendo as coisas no sítio da avó e faz um trato com o Saci.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Lenda tradicional do folclore brasileiro. Elementos da tradição — uma perna só, gorro vermelho mágico, cachimbo, aparece num redemoinho, dá nó na crina dos cavalos, esconde objetos, azeda o leite, foge da água corrente, pode ser preso numa garrafa com peneira ou rosário. A ideia de deixar fumo/presente para o Saci também é tradicional.
   - Personagens (o menino Tonico e a avó) e a história do trato são inventados. Não há nada do Saci do Sítio do Picapau Amarelo.

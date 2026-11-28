@@ -4,7 +4,7 @@ categoria: ficcao
 idade: 3+
 resumo: Nina, uma nuvem pequenininha, tenta de tudo para aprender a chover e descobre que só precisava de tempo e de amigos.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - História original.
   - Traz uma ideia simples do ciclo da água (a nuvem cresce com o vapor que sobe do mar, dos rios e das plantas) sem usar essas palavras.

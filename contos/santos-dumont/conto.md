@@ -4,7 +4,7 @@ categoria: historicas
 idade: 5+
 resumo: O menino que sonhava em voar cresceu e fez um avião subir pelo ar diante de todo mundo.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — nasceu em 1873 em Minas Gerais, numa família que plantava café; lia Júlio Verne; foi para Paris; voou de balão, fez dirigíveis e contornou a Torre Eiffel em 1901 (prêmio Deutsch, que dividiu entre os ajudantes e os pobres de Paris); em 23 de outubro de 1906 o 14-bis voou cerca de 60 metros no campo de Bagatelle, diante de muitas pessoas; depois criou o Demoiselle e deixou o desenho livre para quem quisesse copiar.
   - A brincadeira "Passarinho voa?" (em francês, "Pigeon vole") é contada pelo próprio Santos Dumont no livro de memórias "Os meus balões"; os diálogos são livres, assim como as falas das pessoas no campo.

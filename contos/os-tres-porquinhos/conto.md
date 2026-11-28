@@ -4,7 +4,7 @@ categoria: fadas
 idade: 3+
 resumo: Três irmãos constroem suas casas, cada um do seu jeito, e um lobo muito soprador vem visitar.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Conto popular inglês, de domínio público, recontado com palavras próprias.
   - Na versão antiga, o lobo come os dois primeiros porquinhos e acaba cozido na panela. Aqui os porquinhos fogem para a casa do irmão, e o lobo cai na água morna da panela e sai correndo para nunca mais voltar.

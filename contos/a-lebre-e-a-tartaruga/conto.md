@@ -4,7 +4,7 @@ categoria: fabulas
 idade: 3+
 resumo: A lebre mais rápida da floresta aposta corrida com a tartaruga, a mais devagar de todas.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fábula de Esopo, de domínio público, recontada com palavras próprias.
   - A coruja juíza e os outros bichos foram acrescentados para dar vida à corrida.
