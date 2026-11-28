@@ -4,7 +4,7 @@ categoria: biblicas
 idade: 4+
 resumo: Um filho pede a sua parte da herança, gasta tudo longe de casa e volta envergonhado. O pai corre para abraçá-lo.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Parábola do filho pródigo, contada por Jesus em Lucas 15:11-32, recontada com palavras próprias.
   - As "festas" do filho mais novo aparecem só como "gastou tudo com bobagens".

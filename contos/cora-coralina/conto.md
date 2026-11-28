@@ -4,7 +4,7 @@ categoria: historicas
 idade: 5+
 resumo: Na cidade de Goiás, uma senhora fazia doces e escrevia poemas escondida. Ela publicou o primeiro livro aos 75 anos.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — Ana Lins dos Guimarães Peixoto Bretas nasceu em 1889 na cidade de Goiás (GO); escrevia desde jovem e adotou o nome Cora Coralina; viveu muitos anos em São Paulo; voltou para Goiás em 1956 e morou na Casa Velha da Ponte, sobre o rio Vermelho; fazia e vendia doces cristalizados; publicou o primeiro livro, "Poemas dos Becos de Goiás e Estórias Mais", em 1965, aos 75 anos; Carlos Drummond de Andrade elogiou a poesia dela em 1980, e ela ficou conhecida no Brasil inteiro.
   - Diálogos inventados.

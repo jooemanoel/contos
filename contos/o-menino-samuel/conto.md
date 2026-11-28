@@ -4,7 +4,7 @@ categoria: biblicas
 idade: 3+
 resumo: Samuel ouve alguém chamar o seu nome no meio da noite e corre três vezes até o sacerdote Eli. Na quarta vez, ele descobre quem é.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Recontado de 1 Samuel 1 a 3, com palavras próprias.
   - O conteúdo da mensagem de Deus (o castigo da família de Eli) foi omitido; fica só o chamado.

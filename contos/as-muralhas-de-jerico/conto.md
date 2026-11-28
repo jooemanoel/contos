@@ -4,7 +4,7 @@ categoria: biblicas
 idade: 4+
 resumo: Em vez de espadas, Josué e o povo marcham em volta da cidade tocando trombetas, e as muralhas caem.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Recontado de Josué 6, com palavras próprias.
   - A história termina quando as muralhas caem; a tomada da cidade (versículos 21 em diante) foi omitida. Raabe foi deixada de fora para simplificar.

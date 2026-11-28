@@ -4,7 +4,7 @@ categoria: biblicas
 idade: 3+
 resumo: Maria e José viajam até Belém, não encontram lugar para ficar, e o bebê Jesus nasce numa estrebaria, entre os animais.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Recontado de Lucas 2:1-20 e Mateus 2:1-11, com palavras próprias.
   - O anjo Gabriel e o anjo dos pastores aparecem só como "um anjo" e no desenho como luz. O bebê aparece enrolado em panos, de longe, sem rosto detalhado.

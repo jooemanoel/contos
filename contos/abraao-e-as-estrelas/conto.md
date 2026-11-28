@@ -4,7 +4,7 @@ categoria: biblicas
 idade: 4+
 resumo: Deus promete a Abraão uma família tão grande quanto as estrelas do céu, e ele espera com fé até o nascimento de Isaque.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Recontado de Gênesis 12, 15, 18 e 21, com palavras próprias e bem resumido.
   - Ficou de fora o episódio do sacrifício de Isaque (Gênesis 22). Os três visitantes de Gênesis 18 aparecem como "três viajantes".

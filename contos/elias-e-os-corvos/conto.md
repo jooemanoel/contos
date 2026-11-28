@@ -4,7 +4,7 @@ categoria: biblicas
 idade: 3+
 resumo: Na seca, o profeta Elias se esconde perto de um riacho, e Deus manda corvos levarem pão e carne para ele todos os dias.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Recontado de 1 Reis 17:1-16, com palavras próprias.
   - Inclui a viúva de Sarepta e a farinha que não acaba. A ressurreição do filho dela (versículos 17 a 24) foi omitida.

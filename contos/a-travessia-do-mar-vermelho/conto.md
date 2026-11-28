@@ -4,7 +4,7 @@ categoria: biblicas
 idade: 4+
 resumo: O povo hebreu foge do Egito, fica encurralado na beira do mar, e Deus abre um caminho no meio das águas.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Recontado de Êxodo 12 a 15, com palavras próprias e bem resumido (sem as dez pragas, só mencionadas como "muitos sinais").
   - O afogamento do exército do faraó foi suavizado: as águas voltam, os carros ficam atolados e os soldados voltam para trás.

@@ -4,7 +4,7 @@ categoria: historicas
 idade: 5+
 resumo: Galileu constrói uma luneta, aponta para o céu e descobre montanhas na Lua e quatro luazinhas girando em volta de Júpiter.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — Galileu Galilei nasceu em 1564 em Pisa, na Itália; estudou o balanço de um lustre na catedral de Pisa (história tradicional, talvez não exata); em 1609, ao saber de uma luneta inventada na Holanda, construiu a sua, melhorada; observou montanhas e crateras na Lua, muitas estrelas na Via Láctea e, em janeiro de 1610, as quatro maiores luas de Júpiter; publicou tudo no livro "O Mensageiro das Estrelas"; as descobertas ajudaram a mostrar que a Terra gira em torno do Sol.
   - O julgamento pela Inquisição foi resumido em "nem todos gostaram das ideias dele".

@@ -4,7 +4,7 @@ categoria: biblicas
 idade: 3+
 resumo: No começo não havia nada. Em seis dias, Deus fez a luz, o céu, o mar, as plantas, os bichos e as pessoas. E no sétimo, descansou.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Recontado de Gênesis 1 e 2:1-3, com palavras próprias.
   - Deus não é desenhado; as ilustrações mostram só o que foi criado.

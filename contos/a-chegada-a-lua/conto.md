@@ -4,7 +4,7 @@ categoria: historicas
 idade: 4+
 resumo: Em 1969, três astronautas viajaram até a Lua, e o mundo inteiro parou na frente da TV para ver o primeiro passo.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — a missão Apollo 11 foi lançada em 16 de julho de 1969 pelo foguete Saturno V, na Flórida (EUA), com Neil Armstrong, Buzz Aldrin e Michael Collins; a viagem levou cerca de 4 dias; em 20 de julho o módulo lunar Eagle (Águia) pousou no Mar da Tranquilidade, enquanto Collins ficava em órbita no Columbia; Armstrong desceu primeiro e disse "um pequeno passo para o homem, um salto gigante para a humanidade"; eles colheram pedras, fincaram uma bandeira e deixaram uma placa; as pegadas continuam lá porque não há vento na Lua; voltaram e caíram no oceano Pacífico em 24 de julho; a transmissão foi vista por centenas de milhões de pessoas, inclusive no Brasil.
 ---

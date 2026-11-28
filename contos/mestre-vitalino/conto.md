@@ -4,7 +4,7 @@ categoria: historicas
 idade: 3+
 resumo: Com as sobras do barro das panelas da mãe, um menino de Caruaru inventou bonequinhos que contam a vida do sertão.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — Vitalino Pereira dos Santos nasceu em 1909 perto de Caruaru (PE); a mãe fazia panelas de barro para vender; desde os 6 anos ele modelava bichinhos com as sobras de barro; vendia os bonecos na feira de Caruaru; criou figuras da vida do Nordeste (vaqueiros, bandas de pífano, casamentos, retirantes, médicos e dentistas); morou no Alto do Moura, que virou um centro de arte em barro; as obras dele estão em museus do Brasil e de outros países; morreu em 1963.
   - Diálogos inventados.

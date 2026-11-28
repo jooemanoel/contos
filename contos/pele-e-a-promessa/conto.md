@@ -4,7 +4,7 @@ categoria: historicas
 idade: 4+
 resumo: Um menino que jogava bola de meia nas ruas de Bauru promete ao pai que vai ganhar uma Copa do Mundo. E cumpre.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — Edson Arantes do Nascimento, o Pelé, nasceu em 1940 em Três Corações (MG) e cresceu em Bauru (SP); o pai, Dondinho, era jogador de futebol; Pelé jogava com bola feita de meia e trabalhou como engraxate; em 1950, depois da derrota do Brasil na final da Copa, no Maracanã, viu o pai chorar e prometeu que ganharia uma Copa para ele; aos 15 anos foi para o Santos; em 1958, na Suécia, com 17 anos, foi campeão do mundo e marcou dois gols na final; ganhou três Copas (1958, 1962, 1970) e fez mais de mil gols.
   - A promessa é contada pelo próprio Pelé; o diálogo exato é livre.

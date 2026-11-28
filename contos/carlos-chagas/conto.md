@@ -4,7 +4,7 @@ categoria: historicas
 idade: 6+
 resumo: Um médico mineiro investiga um inseto que mora nas paredes das casas de barro e desvenda, sozinho, uma doença inteira.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — Carlos Ribeiro Justiniano Chagas nasceu em 1879 em Oliveira (MG); trabalhou com Oswaldo Cruz; em 1907 foi mandado a Lassance (MG) para combater a malária entre os trabalhadores da estrada de ferro; lá conheceu o barbeiro, inseto que vive nas frestas das casas de pau a pique e pica à noite, no rosto; encontrou no inseto um parasita que chamou de Trypanosoma cruzi, em homenagem a Oswaldo Cruz; em 1909 identificou a doença numa menina de 2 anos, Berenice; é o único cientista a descobrir sozinho o transmissor, o parasita e a doença. Berenice viveu até os anos 1980.
   - Diálogos inventados.

@@ -4,7 +4,7 @@ categoria: biblicas
 idade: 3+
 resumo: Uma multidão está com fome, e um menino oferece o seu lanche: cinco pães e dois peixinhos. E todos comem até sobrar.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Recontado de João 6:1-14 (com detalhes de Mateus 14 e Marcos 6), contado do ponto de vista do menino. O nome dele (Tiago) e a mãe preparando o lanche foram inventados.
   - Jesus aparece falando, mas não é desenhado: as ilustrações mostram o menino, a multidão e os cestos.

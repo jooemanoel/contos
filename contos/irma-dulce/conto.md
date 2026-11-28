@@ -4,7 +4,7 @@ categoria: historicas
 idade: 4+
 resumo: Uma freira pequenina de Salvador não tinha onde abrigar os doentes pobres, até pedir emprestado o galinheiro do convento.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — Maria Rita de Souza Brito Lopes Pontes nasceu em 1914 em Salvador (BA); desde mocinha cuidava de pobres e doentes na porta de casa; tornou-se freira com o nome de Irmã Dulce; abrigou doentes em casas abandonadas e foi expulsa de vários lugares; em 1949 pediu à superiora para usar o galinheiro do convento Santo Antônio e ali acomodou cerca de 70 doentes; o galinheiro deu origem ao Hospital Santo Antônio e às Obras Sociais Irmã Dulce; ficou conhecida como "o anjo bom da Bahia"; foi declarada santa pela Igreja Católica em 2019 (Santa Dulce dos Pobres).
   - Diálogos inventados.

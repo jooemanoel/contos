@@ -4,7 +4,7 @@ categoria: historicas
 idade: 5+
 resumo: Uma menina que não enxergava nem ouvia descobre, com a ajuda da professora Anne, que as coisas têm nome.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — Helen Keller nasceu em 1880 no Alabama (Estados Unidos); com 1 ano e meio uma doença a deixou cega e surda; em março de 1887 chegou a professora Anne Sullivan, que soletrava palavras na mão dela com o alfabeto manual; a cena da bomba d'água, quando Helen entendeu a palavra "água", aconteceu em abril de 1887; Helen aprendeu a ler em braile, a escrever e a falar; formou-se na faculdade (1904), a primeira pessoa surdocega a conseguir isso; escreveu livros e viajou o mundo defendendo pessoas com deficiência; visitou o Brasil em 1953.
   - Diálogos inventados (Helen não falava na infância).

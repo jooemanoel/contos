@@ -4,7 +4,7 @@ categoria: historicas
 idade: 4+
 resumo: Um menino cego de quinze anos inventa um jeito de ler com a ponta dos dedos, usando só seis pontinhos.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — Louis Braille nasceu em 1809 em Coupvray, na França; o pai fazia selas e arreios; aos 3 anos se feriu num olho com uma ferramenta da oficina e, por causa de uma infecção, ficou cego dos dois olhos por volta dos 5 anos; aos 10 foi estudar no Instituto Real para Jovens Cegos, em Paris, onde os livros tinham letras grandes em relevo, pesados e difíceis de ler; conheceu a "escrita noturna" de Charles Barbier, um código militar de pontos; aos 15 anos (1824) criou o sistema de 6 pontos; o braile foi adotado oficialmente na França em 1854, depois da morte dele.
   - O acidente é contado de forma suave.

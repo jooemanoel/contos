@@ -4,7 +4,7 @@ categoria: biblicas
 idade: 3+
 resumo: Zaqueu era rico, baixinho e não tinha amigos. Para ver Jesus passar, ele sobe numa árvore, e a vida dele muda.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Recontado de Lucas 19:1-10, com palavras próprias.
   - Jesus aparece falando, mas não é desenhado.

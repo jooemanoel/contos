@@ -4,7 +4,7 @@ categoria: biblicas
 idade: 5+
 resumo: Rute podia voltar para a sua terra, mas decide ficar com a sogra, Noemi, e a bondade dela muda a vida das duas.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Recontado do livro de Rute, com palavras próprias e bem resumido.
   - As mortes do marido e dos filhos de Noemi são ditas de forma breve ("ficaram viúvas"). A cena da eira (capítulo 3) foi omitida; Boaz e Rute se conhecem no campo e depois se casam.

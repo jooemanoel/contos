@@ -4,7 +4,7 @@ categoria: historicas
 idade: 6+
 resumo: Vendido como escravo quando tinha dez anos, Luiz Gama aprendeu a ler sozinho, virou advogado e libertou centenas de pessoas.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — Luiz Gonzaga Pinto da Gama nasceu livre em 1830, em Salvador (BA); a mãe era a africana Luísa Mahin (que, segundo ele, participou de revoltas contra a escravidão); o pai, um fidalgo português, o vendeu ilegalmente como escravo em 1840, quando ele tinha 10 anos; foi levado ao Rio e depois a São Paulo; aos 17 anos aprendeu a ler com um estudante; conseguiu provar que tinha nascido livre; trabalhou como escrivão, estudou leis sozinho e, sem diploma, atuou como advogado (rábula); libertou mais de 500 pessoas escravizadas na Justiça; também era poeta e jornalista; morreu em 1882, antes da abolição; em 2015 a OAB o reconheceu como advogado.
   - A escravidão é tratada com seriedade, mas sem descrever violência. Indicado para 6+; vale ler antes.

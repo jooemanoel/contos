@@ -4,7 +4,7 @@ categoria: historicas
 idade: 5+
 resumo: Numa época em que mulher não podia ser musicista, Chiquinha regeu orquestras e compôs a primeira marchinha de carnaval.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — Francisca Edwiges Neves Gonzaga nasceu em 1847 no Rio de Janeiro; aprendeu piano cedo; tocava em festas e lojas de música e dava aulas para se sustentar; foi a primeira mulher a reger uma orquestra no Brasil; compôs centenas de músicas; em 1899 compôs "Ó Abre Alas" para o cordão Rosa de Ouro, considerada a primeira marchinha de carnaval; lutou pela abolição e vendeu partituras para comprar a liberdade de um músico escravizado, José Flauta.
   - O casamento desfeito e a separação da família foram resumidos em "a família não aceitava".

@@ -4,7 +4,7 @@ categoria: historicas
 idade: 5+
 resumo: Um médico jovem e teimoso limpa o Rio de Janeiro dos mosquitos e das doenças, mesmo quando muita gente ri dele.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — Oswaldo Gonçalves Cruz nasceu em 1872 em São Luiz do Paraitinga (SP); estudou no Instituto Pasteur, em Paris; em 1903 assumiu a Saúde Pública do Rio de Janeiro, então capital; combateu a febre amarela com as brigadas "mata-mosquitos", que eliminavam água parada; contra a peste bubônica, o governo pagava por rato capturado; a febre amarela foi controlada no Rio por volta de 1907; o instituto de Manguinhos virou a Fundação Oswaldo Cruz (Fiocruz).
   - A Revolta da Vacina (1904) foi citada de forma leve ("muita gente teve medo e houve confusão nas ruas").

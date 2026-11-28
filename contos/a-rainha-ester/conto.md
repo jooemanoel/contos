@@ -4,7 +4,7 @@ categoria: biblicas
 idade: 6+
 resumo: Uma jovem judia vira rainha da Pérsia e arrisca a própria vida para salvar o seu povo de um plano malvado.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Recontado do livro de Ester, com palavras próprias e bem resumido.
   - O plano de Hamã é dito como "acabar com o povo judeu", sem detalhes. O destino de Hamã (enforcado) e a batalha do capítulo 9 foram omitidos; Hamã perde o cargo e vai embora do palácio.
