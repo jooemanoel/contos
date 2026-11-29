@@ -1,14 +1,32 @@
 // Mais peças para os geradores: pessoas genéricas, cenários e objetos.
-// Pessoas: pés em (0,0), de frente. Adulto ~126 de altura, criança ~102.
+// Pessoas: pés em (0,0), de frente. Adulto ~126 de altura, criança ~90.
+// A cabeça encosta no corpo (base da cabeça na altura do ombro) e o cabelo fica em volta da cabeça.
 const comum = require("./comum");
 const { B, C, g } = comum;
 
-// cabelo: curto | espetado | comprido | coque | trancas | careca | cacheado | veu | turbante | rabo
+// Pontos em volta da cabeça, de um lado ao outro por cima (ângulos em graus, 180 = esquerda, 0 = direita).
+const emVolta = (raio, cy, de, ate, n) =>
+  Array.from({ length: n }, (_, i) => {
+    const a = ((de + ((ate - de) * i) / (n - 1)) * Math.PI) / 180;
+    return [+(raio * Math.cos(a)).toFixed(1), +(cy - raio * Math.sin(a)).toFixed(1)];
+  });
+// Nuvem de cachos: arcos redondos em volta da cabeça, sem passar muito do raio.
+function cachos(r, cy, folga, de, ate, n) {
+  const pts = emVolta(r + folga * 0.4, cy, de, ate, n);
+  const corda = Math.hypot(pts[1][0] - pts[0][0], pts[1][1] - pts[0][1]);
+  const rb = (corda / 2 + folga * 0.15).toFixed(1);
+  return `M${pts[0][0]} ${pts[0][1]}` + pts.slice(1).map(([x, y]) => ` A${rb} ${rb} 0 0 1 ${x} ${y}`).join("");
+}
+
+// cabelo: curto | espetado | comprido | coque | trancas | careca | cacheado | crespo | veu | turbante | rabo
 function cabeloDe(tipo, r, cy) {
   const t = cy - r;
   switch (tipo) {
     case "espetado":
-      return `<path d="M${-r} ${cy - 2} l2 -8 l4 4 l3 -7 l3 6 l4 -7 l2 7 l4 -3 l1 8"/>`;
+      {
+      const pts = emVolta(r, cy, 175, 5, 11).map(([x, y], i) => (i % 2 ? [+(x * 1.35).toFixed(1), +(cy + (y - cy) * 1.35).toFixed(1)] : [x, y]));
+      return `<path d="M${pts.map((q) => q.join(" ")).join(" L")}"/>`;
+    }
     case "comprido":
       return `<path d="M${-r} ${cy} Q${-r - 1} ${t - 2} 0 ${t - 1} Q${r + 1} ${t - 2} ${r} ${cy} L${r + 2} ${cy + r + 8} M${-r} ${cy} L${-r - 2} ${cy + r + 8} M${-r + 4} ${cy - r + 5} q${r - 4} 6 ${2 * r - 8} 0"/>`;
     case "rabo":
@@ -16,11 +34,13 @@ function cabeloDe(tipo, r, cy) {
     case "coque":
       return `<circle cx="0" cy="${t - 5}" r="6" ${B}/><path d="M${-r} ${cy - 2} Q0 ${t - 8} ${r} ${cy - 2}"/>`;
     case "trancas":
-      return `<path d="M${-r} ${cy - 2} Q${-r + 2} ${t - 2} 0 ${t - 1} Q${r - 2} ${t - 2} ${r} ${cy - 2} M${-r} ${cy - 2} q-8 10 -6 22 M${r} ${cy - 2} q8 10 6 22"/><circle cx="${-r - 6}" cy="${cy + 20}" r="2.5" ${B}/><circle cx="${r + 6}" cy="${cy + 20}" r="2.5" ${B}/>`;
+      return `<path d="M${-r} ${cy - 2} Q${-r + 2} ${t - 2} 0 ${t - 1} Q${r - 2} ${t - 2} ${r} ${cy - 2} M${-r} ${cy - 2} q-5 ${r * 0.6} -3 ${r + 2} M${r} ${cy - 2} q5 ${r * 0.6} 3 ${r + 2}"/><circle cx="${-r - 3}" cy="${cy + r + 2}" r="2.5" ${B}/><circle cx="${r + 3}" cy="${cy + r + 2}" r="2.5" ${B}/>`;
     case "careca":
       return `<path d="M${-r + 1} ${cy - 6} q-5 4 -2 12 M${r - 1} ${cy - 6} q5 4 2 12"/>`;
     case "cacheado":
-      return `<path d="M${-r} ${cy - 2} q-4 -6 2 -10 q-2 -8 6 -9 q2 -7 10 -5 q6 -6 12 0 q8 0 6 8 q6 3 2 10"/>`;
+      return `<path d="${cachos(r, cy, 4, 200, -20, 8)}"/>`;
+    case "crespo":
+      return ""; // desenhado atrás da cabeça (ver crespoAtras)
     case "veu":
       return `<path d="M${-r - 3} ${cy + r + 10} Q${-r - 6} ${t - 6} 0 ${t - 4} Q${r + 6} ${t - 6} ${r + 3} ${cy + r + 10}" ${B}/>`;
     case "turbante":
@@ -53,8 +73,11 @@ function chapeuDe(tipo, r, cy) {
   }
 }
 
+// Cabelo crespo, grande e redondo, atrás da cabeça.
+const crespoAtras = (r, cy) => `<path d="${cachos(r + 4, cy - 2, 8, 220, -40, 10)} Z" ${B}/>`;
+
 function medidas(crianca) {
-  return crianca ? { r: 12, cy: -90, ombro: -66, cintura: -32, larg: 12 } : { r: 14, cy: -112, ombro: -96, cintura: -46, larg: 16 };
+  return crianca ? { r: 12, cy: -78, ombro: -66, cintura: -32, larg: 12 } : { r: 14, cy: -112, ombro: -96, cintura: -46, larg: 16 };
 }
 
 // Braços: baixo | acenando | abertos | frente | frenteEsq | cima | cintura
@@ -110,9 +133,10 @@ function pessoa({ cabelo = "curto", chapeu = "", roupa = "calca", barba = false,
   const barbaSvg = barba
     ? `<path d="M${-r + 1} ${cy + 2} Q${-r} ${cy + r + 12} 0 ${cy + r + 16} Q${r} ${cy + r + 12} ${r - 1} ${cy + 2} Q${r / 2} ${cy + 8} 0 ${cy + 7} Q${-r / 2} ${cy + 8} ${-r + 1} ${cy + 2} Z" ${B}/>`
     : "";
-  const atras = cabelo === "veu" ? cabeloDe("veu", r, cy) : chapeu === "capuz" ? chapeuDe("capuz", r, cy) : "";
+  const atras = (cabelo === "veu" ? cabeloDe("veu", r, cy) : cabelo === "crespo" ? crespoAtras(r, cy) : "") + (chapeu === "capuz" ? chapeuDe("capuz", r, cy) : "");
   const frente = (cabelo !== "veu" ? cabeloDe(cabelo, r, cy) : "") + (chapeu !== "capuz" ? chapeuDe(chapeu, r, cy) : "");
-  return `${corpo}${bracos(braco, crianca)}${atras}<circle cx="0" cy="${cy}" r="${r}" ${B}/>${frente}${rosto}${barbaSvg}${extra}`;
+  const armas = typeof braco === "string" && braco.trimStart().startsWith("<") ? braco : bracos(braco, crianca); // aceita um traçado próprio de braços
+  return `${corpo}${armas}${atras}<circle cx="0" cy="${cy}" r="${r}" ${B}/>${frente}${rosto}${barbaSvg}${extra}`;
 }
 
 const chao = (y = 230, curva = 8) => `<path d="M0 ${y} Q200 ${y - curva} 400 ${y}"/>`;
@@ -153,4 +177,4 @@ const ovelha = comum.ovelha;
 const lobo = `<path d="M-20 -18 v18 M-10 -18 v18 M10 -18 v18 M20 -18 v18"/><path d="M-26 -28 Q-46 -26 -50 -10 Q-38 -16 -26 -20" ${B}/><ellipse cx="0" cy="-28" rx="28" ry="13" ${B}/><path d="M20 -36 L22 -58 L32 -46 L40 -58 L44 -38 L66 -30 L44 -22 Q26 -20 20 -36 Z" ${B}/><circle cx="36" cy="-36" r="1.6" ${C}/><circle cx="65" cy="-30" r="2" ${C}/><path d="M48 -24 l3 4 l3 -4"/>`;
 const corvo = `<path d="M-2 0 v-4 M3 0 v-4"/><path d="M-12 -12 l-14 -2 l6 8 Z" ${B}/><ellipse cx="0" cy="-12" rx="14" ry="9" ${B}/><circle cx="12" cy="-22" r="7" ${B}/><path d="M18 -24 l10 2 l-10 4 Z" ${B}/><circle cx="13" cy="-24" r="1.3" ${C}/><path d="M-8 -14 q8 -8 16 -2"/>`;
 
-module.exports = { ...comum, pessoa, bracos, chao, casinha, castelo, estrela, estrelas, lua, agua, aguaCheia, flor, pinheiro, palmeira, mata, montanhas, leao, rato, raposa, passaroPousado, galinha, galo, pato, peixe, cachorro, gato, burro, elefantinho, vaca, boi, ovelha, lobo, corvo };
+module.exports = { ...comum, cabeloDe, pessoa, bracos, chao, casinha, castelo, estrela, estrelas, lua, agua, aguaCheia, flor, pinheiro, palmeira, mata, montanhas, leao, rato, raposa, passaroPousado, galinha, galo, pato, peixe, cachorro, gato, burro, elefantinho, vaca, boi, ovelha, lobo, corvo };

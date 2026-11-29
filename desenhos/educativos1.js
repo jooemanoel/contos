@@ -103,7 +103,7 @@ const balao = (x, y) => `<ellipse cx="${x}" cy="${y}" rx="14" ry="17" ${B}/><pat
 const miguel = (braco = "rodas") => {
   const corpo = `<path d="M-6 -36 L-4 -70 L14 -70 L16 -36 Z" ${B}/>`;
   const pernas = `<path d="M0 -38 H30 V-6 M14 -38 H34 V-8"/><path d="M28 -6 h10 M32 -8 h10"/>`;
-  const cabeca = `<circle cx="6" cy="-84" r="12" ${B}/><path d="M-6 -86 q-4 -6 2 -10 q-2 -8 6 -9 q2 -7 10 -5 q6 -6 12 0 q4 4 0 10"/><circle cx="11" cy="-85" r="3.6"/><circle cx="12" cy="-85" r="1.4" ${C}/><path d="M8 -78 q4 3 7 0"/>`;
+  const cabeca = `<circle cx="6" cy="-84" r="12" ${B}/>${g(6, 0, p.cabeloDe("cacheado", 12, -84))}<circle cx="11" cy="-85" r="3.6"/><circle cx="12" cy="-85" r="1.4" ${C}/><path d="M8 -78 q4 3 7 0"/>`;
   const bracos = braco === "cima" ? `<path d="M12 -66 Q24 -76 26 -96"/><circle cx="26" cy="-99" r="3.5" ${B}/>` : `<path d="M10 -66 Q16 -50 6 -34"/><circle cx="6" cy="-32" r="3.5" ${B}/>`;
   const cadeira = `<path d="M-14 -80 V-36 H34 M-14 -80 h-8 M30 -36 V-10"/><circle cx="0" cy="-26" r="26" ${B}/><circle cx="0" cy="-26" r="20"/><circle cx="0" cy="-26" r="3" ${C}/><circle cx="34" cy="-6" r="6" ${B}/>`;
   return `${cadeira}${pernas}${corpo}${bracos}${cabeca}`;
@@ -231,7 +231,7 @@ const V = pasta("como-funciona-o-ventilador");
 svg(V + "capa.svg", "Um ventilador soprando vento, e Caio de olhos fechados na frente dele", `
 ${ventilador(120, 280, 1.6)}
 <path d="M220 110 q30 -10 60 0 q30 10 60 0 M230 150 q30 -10 60 0 q30 10 60 0 M220 190 q30 -10 60 0"/>
-${g(320, 286, caio("cima").replace(/<circle cx="-4.6\d*" cy="-90" r="1.6"[^>]*\/><circle cx="4.6\d*" cy="-90" r="1.6"[^>]*\/>/, '<path d="M-7 -90 h4 M3 -90 h4"/>'), "scale(1.6)")}
+${g(320, 286, caio("cima").replace(/<circle cx="-4.6\d*" cy="-78" r="1.6"[^>]*\/><circle cx="4.6\d*" cy="-78" r="1.6"[^>]*\/>/, '<path d="M-7 -78 h4 M3 -78 h4"/>'), "scale(1.6)")}
 <path d="M0 286 H400"/>
 `, 300);
 svg(V + "1.svg", "A tia Rosa mostrando para Caio o motor aberto, com a bobina de fio enrolado", `

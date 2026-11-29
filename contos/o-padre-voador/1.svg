@@ -5,6 +5,6 @@
 <g transform="translate(140 230)"><path d="M-24 0 l48 -12 M-24 -12 l48 12"/><path d="M-14 -8 Q-16 -30 0 -40 Q4 -26 10 -32 Q18 -18 12 -8 Z" fill="#FFFFFF"/></g>
 <path d="M136 180 q-10 -20 4 -36 q12 -16 0 -34 M148 176 q10 -20 -2 -40 q-8 -16 4 -36"/>
 <path d="M130 90 l-3 -3 M156 76 l3 -4 M140 60 l-2 -4"/>
-<g transform="translate(250 236)"><path d="M-12 1 h8 M4 1 h8"/><path d="M-12 -96 L-28 -4 L28 -4 L12 -96 Z" fill="#FFFFFF"/><path d="M-18 -46 h36"/><path d="M-14 -90 Q-24 -72 -22 -56 M14 -90 Q24 -72 22 -56"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><path d="M-14 -113 q2 -12 14 -13 q12 0 14 13"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-4 -106 q4 4 8 0"/><path d="M-3 -96 h6 v6 h-6 Z" fill="#FFFFFF"/></g>
+<g transform="translate(250 236)"><path d="M-12 1 h8 M4 1 h8"/><path d="M-12 -96 L-28 -4 L28 -4 L12 -96 Z" fill="#FFFFFF"/><path d="M-18 -46 h36"/><path d="M-14 -90 Q-26 -70 -24 -56 M14 -90 Q22 -110 10 -118"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><path d="M-14 -113 q2 -12 14 -13 q12 0 14 13"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-4 -106 q4 4 8 0"/><path d="M-3 -96 h6 v6 h-6 Z" fill="#FFFFFF"/></g>
 <circle cx="276" cy="80" r="12"/><path d="M270 92 v6 h12 v-6 M276 62 v-8 M256 70 l-6 -6 M296 70 l6 -6"/>
 </svg>

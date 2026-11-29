@@ -17,13 +17,11 @@ const joana = (braco = "baixo", extra = "") => pessoa({ crianca: true, cabelo: "
 const clara = (braco = "baixo", extra = "") => pessoa({ cabelo: "coque", roupa: "vestido", braco, extra });
 const andres = (braco = "baixo", extra = "") => pessoa({ crianca: true, cabelo: "curto", roupa: "calca", braco, extra: `<path d="M-14 -64 h-6 v26 h6" ${B}/>${extra}` });
 // Kiara: cabelo crespo, grande e redondo (ou preso num coque pequeno).
-const kiara = (braco = "baixo", solto = true) =>
-  (solto ? `<path d="M-24 -92 q-6 -14 6 -22 q2 -14 18 -14 q16 0 18 14 q12 8 6 22 q6 14 -8 20 q-16 6 -32 0 q-14 -6 -8 -20 Z" ${B}/>` : "") +
-  pessoa({ crianca: true, cabelo: solto ? "nenhum" : "coque", roupa: "vestido", braco });
+const kiara = (braco = "baixo", solto = true) => pessoa({ crianca: true, cabelo: solto ? "crespo" : "coque", roupa: "vestido", braco });
 const miguel = (braco = "rodas") => {
   const corpo = `<path d="M-6 -36 L-4 -70 L14 -70 L16 -36 Z" ${B}/>`;
   const pernas = `<path d="M0 -38 H30 V-6 M14 -38 H34 V-8"/><path d="M28 -6 h10 M32 -8 h10"/>`;
-  const cabeca = `<circle cx="6" cy="-84" r="12" ${B}/><path d="M-6 -86 q-4 -6 2 -10 q-2 -8 6 -9 q2 -7 10 -5 q6 -6 12 0 q4 4 0 10"/><circle cx="11" cy="-85" r="3.6"/><circle cx="12" cy="-85" r="1.4" ${C}/><path d="M8 -78 q4 3 7 0"/>`;
+  const cabeca = `<circle cx="6" cy="-84" r="12" ${B}/>${g(6, 0, p.cabeloDe("cacheado", 12, -84))}<circle cx="11" cy="-85" r="3.6"/><circle cx="12" cy="-85" r="1.4" ${C}/><path d="M8 -78 q4 3 7 0"/>`;
   const bracos = braco === "cima" ? `<path d="M12 -66 Q24 -76 26 -96"/><circle cx="26" cy="-99" r="3.5" ${B}/>` : `<path d="M10 -66 Q16 -50 6 -34"/><circle cx="6" cy="-32" r="3.5" ${B}/>`;
   const cadeira = `<path d="M-14 -80 V-36 H34 M-14 -80 h-8 M30 -36 V-10"/><circle cx="0" cy="-26" r="26" ${B}/><circle cx="0" cy="-26" r="20"/><circle cx="0" cy="-26" r="3" ${C}/><circle cx="34" cy="-6" r="6" ${B}/>`;
   return `${cadeira}${pernas}${corpo}${bracos}${cabeca}`;

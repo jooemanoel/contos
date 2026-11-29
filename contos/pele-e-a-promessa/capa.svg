@@ -2,7 +2,7 @@
   <title>O menino Pelé chutando uma bola feita de meia</title>
 <circle cx="320" cy="60" r="16"/><path d="M320 34 v-7 M320 86 v7 M294 60 h-7 M346 60 h7 M302 42 l-5 -5 M338 42 l5 -5 M302 78 l-5 5 M338 78 l5 5"/>
 <path d="M0 282 Q200 276 400 282"/>
-<g transform="translate(170 286) scale(1.8)"><path d="M-7 -32 L-8 0 M7 -32 L8 0 M-14 1 h8 M6 1 h8"/><path d="M-11 -34 h22 v14 h-22 Z" fill="#FFFFFF"/><path d="M-12 -66 L-14 -32 L14 -32 L12 -66 Z" fill="#FFFFFF"/><path d="M-10 -60 L-34 -80 M10 -60 L34 -80"/><circle cx="-36" cy="-81" r="3.5" fill="#FFFFFF"/><circle cx="36" cy="-81" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-90" r="12" fill="#FFFFFF"/><path d="M-12 -91 q2 -10 12 -11 q10 0 12 11"/><circle cx="-4.615384615384615" cy="-90" r="1.6" fill="currentColor"/><circle cx="4.615384615384615" cy="-90" r="1.6" fill="currentColor"/><path d="M-4 -84 q4 4 8 0"/></g>
+<g transform="translate(170 286) scale(1.8)"><path d="M-7 -32 L-8 0 M7 -32 L8 0 M-14 1 h8 M6 1 h8"/><path d="M-11 -34 h22 v14 h-22 Z" fill="#FFFFFF"/><path d="M-12 -66 L-14 -32 L14 -32 L12 -66 Z" fill="#FFFFFF"/><path d="M-10 -60 L-34 -80 M10 -60 L34 -80"/><circle cx="-36" cy="-81" r="3.5" fill="#FFFFFF"/><circle cx="36" cy="-81" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-78" r="12" fill="#FFFFFF"/><path d="M-12 -79 q2 -10 12 -11 q10 0 12 11"/><circle cx="-4.615384615384615" cy="-78" r="1.6" fill="currentColor"/><circle cx="4.615384615384615" cy="-78" r="1.6" fill="currentColor"/><path d="M-4 -72 q4 4 8 0"/></g>
 <circle cx="270" cy="250" r="16" fill="#FFFFFF"/><path d="M260.4 245.2 q9.6 9.6 19.2 0 M270 234 v11.2"/><path d="M262 236 q-4 -10 2 -16 M276 236 q6 -10 0 -16"/>
 <path d="M290 240 h20 M292 254 h22 M290 268 h16"/>
 </svg>

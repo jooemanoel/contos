@@ -83,8 +83,8 @@ ${g(170, 236, pessoa({ cabelo: "cacheado", roupa: "calca", braco: "frente" }))}
 `);
 svg(LG + "2.svg", "Luiz Gama falando no tribunal, de pé, com firmeza, e uma família livre ao lado", `
 <path d="M20 240 V40 M380 240 V40 M10 40 H390"/>
-<path d="M260 160 H380 V170 H260 Z M270 170 V240 M370 170 V240" ${B}/>
-${g(320, 158, pessoa({ cabelo: "careca", barba: true, roupa: "manto", braco: "baixo", sorriso: false }), "scale(0.8)")}
+${g(320, 236, pessoa({ cabelo: "careca", barba: true, roupa: "manto", braco: "baixo", sorriso: false }), "scale(0.9)")}
+<path d="M260 170 H380 V240 H260 Z" ${B}/><path d="M255 160 H385 V170 H255 Z" ${B}/>
 ${chao(240, 0)}
 ${g(170, 244, luiz("acenando"))}
 ${g(60, 244, pessoa({ cabelo: "coque", roupa: "vestido", braco: "frente" }), "scale(0.9)")}${g(100, 244, pessoa({ crianca: true, cabelo: "trancas", roupa: "vestido", braco: "frenteEsq" }), "scale(0.9)")}
@@ -233,7 +233,7 @@ svg(MV + "capa.svg", "Mestre Vitalino de chapéu, segurando um bonequinho de vaq
 ${sol(70, 60)}
 ${chao(282, 0)}
 ${g(180, 286, vitalino(`<path d="M-14 -90 Q-26 -70 -24 -56 M14 -90 Q30 -96 40 -100"/>`), "scale(1.6)")}
-${bonequinho(252, 136, 0.5)}
+${bonequinho(250, 160, 0.5)}
 ${panela(330, 282, 1.2)}${g(320, 230, boi, "scale(0.4)")}
 `, 300);
 
