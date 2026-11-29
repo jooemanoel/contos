@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>A Terra, metade clara virada para o Sol e metade escura, com a Lua e as estrelas</title>
+<circle cx="60" cy="150" r="34"/><path d="M60 106 v-7 M60 194 v7 M16 150 h-7 M104 150 h7 M24 114 l-5 -5 M96 114 l5 -5 M24 186 l-5 5 M96 186 l5 5"/>
+<path d="M112 120 L170 110 M112 150 h60 M112 180 L170 190" stroke-dasharray="4 6"/>
+<circle cx="260" cy="150" r="80" fill="#FFFFFF"/>
+<path d="M220 100 q20 -10 30 10 q-10 20 -30 10 Z M270 160 q30 -6 30 20 q-20 24 -36 6 Z M210 170 q10 10 0 24 q-14 -6 0 -24 Z"/>
+<g transform="translate(260 150) rotate(0)"><path d="M0 -80 A80 80 0 0 1 0 80 Z" fill="currentColor" fill-opacity="0.3" stroke="none"/></g>
+<path d="M370 34 L371.8 38.2 L376 40 L371.8 41.8 L370 46 L368.2 41.8 L364 40 L368.2 38.2 Z"/><path d="M380 246 L381.2 248.8 L384 250 L381.2 251.2 L380 254 L378.8 251.2 L376 250 L378.8 248.8 Z"/><path d="M330 24 L331.8 28.2 L336 30 L331.8 31.8 L330 36 L328.2 31.8 L324 30 L328.2 28.2 Z"/>
+</svg>

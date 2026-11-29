@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O contorno de um corpo com o caminho da comida desenhado dentro, e uma maçã mordida</title>
+<g transform="translate(150 240) scale(1.1)"><circle cx="0" cy="-150" r="28" fill="#FFFFFF"/><path d="M-8 -138 q8 6 16 0"/><circle cx="-9" cy="-156" r="2" fill="currentColor"/><circle cx="9" cy="-156" r="2" fill="currentColor"/><path d="M-12 -122 Q-50 -116 -52 -90 L-50 30 H50 L52 -90 Q50 -116 12 -122 Z" fill="#FFFFFF"/><g transform="translate(0 0)"><path d="M0 -136 V-96" stroke-width="4"/><path d="M0 -96 Q-4 -84 4 -78 Q22 -70 26 -84 Q28 -100 14 -100 Q4 -100 0 -96" fill="#FFFFFF"/><path d="M18 -76 q-30 4 -24 14 q10 6 26 2 q10 8 -2 14 q-20 4 -30 -2 q-10 8 4 14 q18 4 28 -2 q8 10 -6 14 q-16 4 -22 -2"/><path d="M-26 -70 V-26 H24 V-70" stroke-width="3.5"/></g></g>
+<g transform="translate(300 150) scale(2.6)"><path d="M0 -14 Q-16 -24 -18 -6 Q-18 12 -6 14 Q0 12 6 14 Q18 12 18 -6 Q16 -24 0 -14 Z" fill="#FFFFFF"/><path d="M0 -14 q0 -8 4 -12"/><path d="M4 -22 q8 -6 12 0 q-6 4 -12 0 Z" fill="#FFFFFF"/></g>
+<path d="M318 130 q-6 10 0 20 q-6 10 0 18" fill="#FFFFFF"/>
+</svg>

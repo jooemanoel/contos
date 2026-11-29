@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Um morcego voando à noite, com ondinhas de som batendo num mosquito, e a lua no céu</title>
+<path d="M60 26 A24 24 0 1 0 60 74 A18 24 0 1 1 60 26 Z" fill="#FFFFFF"/><path d="M140 24 L141.8 28.2 L146 30 L141.8 31.8 L140 36 L138.2 31.8 L134 30 L138.2 28.2 Z"/><path d="M360 36 L361.2 38.8 L364 40 L361.2 41.2 L360 44 L358.8 41.2 L356 40 L358.8 38.8 Z"/><path d="M300 194 L301.8 198.2 L306 200 L301.8 201.8 L300 206 L298.2 201.8 L294 200 L298.2 198.2 Z"/>
+<g transform="translate(140 140) scale(2)"><path d="M0 0 Q-10 -16 -24 -14 Q-36 -20 -46 -10 Q-38 -8 -36 0 Q-28 -6 -22 2 Q-14 -4 -6 6 Z M0 0 Q10 -16 24 -14 Q36 -20 46 -10 Q38 -8 36 0 Q28 -6 22 2 Q14 -4 6 6 Z" fill="#FFFFFF"/><ellipse cx="0" cy="2" rx="6" ry="8" fill="#FFFFFF"/><path d="M-4 -6 l-2 -6 l4 2 M4 -6 l2 -6 l-4 2"/><circle cx="-2" cy="-2" r="1" fill="currentColor"/><circle cx="2" cy="-2" r="1" fill="currentColor"/></g>
+<g transform="translate(232 136) rotate(-10)"><path d="M6 -6 q4 6 0 12 M14 -10 q6 10 0 20 M22 -14 q8 14 0 28" stroke-width="1.6"/></g>
+<g transform="translate(310 122) scale(1.8)"><path d="M-6 0 L6 0 M-4 0 l-4 6 M0 0 l-1 7 M4 0 l4 6"/><path d="M-1 -2 q-6 -8 -1 -10 q4 4 1 10 M1 -2 q6 -8 9 -5 q-4 5 -9 5" fill="#FFFFFF"/></g>
+<path d="M290 110 q-12 -8 -24 0" stroke-width="1.6"/>
+<path d="M0 240 Q120 220 240 236 Q330 248 400 230"/>
+</svg>

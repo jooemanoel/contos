@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Kiara sentada sozinha atrás da árvore do pátio, triste, e Joana chegando perto</title>
+<g transform="translate(200 240) scale(1.6)"><path d="M0 0 V-42 M0 -24 l-10 -10 M0 -32 l9 -8"/><path d="M0 -42 C-33 -40 -36 -82 -13 -86 C-18 -112 20 -118 26 -94 C50 -96 54 -46 0 -42 Z" fill="#FFFFFF"/><path d="M-13 -70 q5 -4 10 0 M10 -82 q5 -4 10 0 M4 -57 q5 -4 10 0"/></g>
+<g transform="translate(250 242) translate(0 0) scale(0.9)"><path d="M-14 0 h28 v-30 h-28 Z" fill="#FFFFFF"/><path d="M-12 1 h8 M4 1 h8"/><path d="M-8 -66 L-20 -4 L20 -4 L8 -66 Z" fill="#FFFFFF"/><path d="M-10 -60 Q-20 -42 -18 -26 M10 -60 Q20 -42 18 -26"/><circle cx="0" cy="-90" r="12" fill="#FFFFFF"/><circle cx="0" cy="-107" r="6" fill="#FFFFFF"/><path d="M-12 -92 Q0 -110 12 -92"/><circle cx="-4.615384615384615" cy="-90" r="1.6" fill="currentColor"/><circle cx="4.615384615384615" cy="-90" r="1.6" fill="currentColor"/><path d="M-3 -83 h6"/></g>
+<path d="M246 160 v6" stroke-width="1.5"/>
+<g transform="translate(110 242)"><path d="M-12 1 h8 M4 1 h8"/><path d="M-8 -66 L-20 -4 L20 -4 L8 -66 Z" fill="#FFFFFF"/><path d="M-10 -60 Q-20 -42 -18 -26 M10 -60 Q26 -56 38 -52"/><circle cx="40" cy="-52" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-90" r="12" fill="#FFFFFF"/><path d="M-12 -90 Q-13 -104 0 -103 Q13 -104 12 -90 L14 -70 M-12 -90 L-14 -70 M-8 -97 q8 6 16 0"/><circle cx="-4.615384615384615" cy="-90" r="1.6" fill="currentColor"/><circle cx="4.615384615384615" cy="-90" r="1.6" fill="currentColor"/><path d="M-4 -84 q4 4 8 0"/></g>
+<path d="M0 240 H400"/>
+</svg>

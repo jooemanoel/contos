@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>A viagem da água: a casa, o cano embaixo da rua, a estação de tratamento e o rio limpo com um peixe</title>
+<g transform="translate(50 140) scale(0.8)"><path d="M-50 0 V-64 H50 V0 Z" fill="#FFFFFF"/><path d="M-62 -60 L0 -104 L62 -60 Z" fill="#FFFFFF"/><path d="M-12 0 V-36 H12 V0 M-38 -50 h18 v16 h-18 Z M20 -50 h18 v16 h-18 Z M-29 -50 v16 M29 -50 v16"/></g>
+<path d="M0 140 H400"/>
+<path d="M60 140 V180 H190 V170" stroke-width="3"/>
+<path d="M90 180 h20 l-6 -4 M110 180 l-6 4"/>
+<path d="M170 170 v-24 h50 v24 Z" fill="#FFFFFF"/><path d="M174 154 q12.5 -4 21 0 q12.5 4 21 0"/><path d="M230 170 v-24 h50 v24 Z" fill="#FFFFFF"/><path d="M234 154 q12.5 -4 21 0 q12.5 4 21 0"/>
+<path d="M290 160 h10 M300 160 V200 H330" stroke-width="3"/>
+<circle cx="245" cy="150" r="2"/><circle cx="252" cy="154" r="2"/><circle cx="240" cy="157" r="2"/>
+<path d="M320 210 q20 -8 40 0 q20 8 40 0 M320 230 q20 -8 40 0 q20 8 40 0"/>
+<g transform="translate(360 222)"><path d="M-16 0 Q0 -12 16 0 Q0 12 -16 0 Z M-16 0 l-8 -7 v14 Z" fill="#FFFFFF"/><circle cx="8" cy="-2" r="1.3" fill="currentColor"/></g>
+<circle cx="360" cy="50" r="16"/><path d="M360 24 v-7 M360 76 v7 M334 50 h-7 M386 50 h7 M342 32 l-5 -5 M378 32 l5 -5 M342 68 l-5 5 M378 68 l5 5"/>
+</svg>

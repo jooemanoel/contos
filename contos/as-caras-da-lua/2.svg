@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>As quatro caras da Lua em fila: nova, crescente, cheia e minguante</title>
+<circle cx="60" cy="120" r="36" fill="#FFFFFF"/><circle cx="60" cy="120" r="36" fill="currentColor" fill-opacity="0.3" stroke="none"/>
+<circle cx="153" cy="120" r="36" fill="#FFFFFF"/><g transform="translate(153 120) rotate(180)"><path d="M0 -36 A36 36 0 0 0 0 36 Z" fill="currentColor" fill-opacity="0.3" stroke="none"/></g>
+<circle cx="246" cy="120" r="36" fill="#FFFFFF"/>
+<circle cx="340" cy="120" r="36" fill="#FFFFFF"/><g transform="translate(340 120) rotate(0)"><path d="M0 -36 A36 36 0 0 0 0 36 Z" fill="currentColor" fill-opacity="0.3" stroke="none"/></g>
+<path d="M60 186 Q200 230 340 186 l-8 -2 M340 186 l-2 8"/>
+<path d="M30 34 L31.8 38.2 L36 40 L31.8 41.8 L30 46 L28.2 41.8 L24 40 L28.2 38.2 Z"/><path d="M200 26 L201.2 28.8 L204 30 L201.2 31.2 L200 34 L198.8 31.2 L196 30 L198.8 28.8 Z"/><path d="M380 44 L381.8 48.2 L386 50 L381.8 51.8 L380 56 L378.2 51.8 L374 50 L378.2 48.2 Z"/><path d="M110 216 L111.2 218.8 L114 220 L111.2 221.2 L110 224 L108.8 221.2 L106 220 L108.8 218.8 Z"/><path d="M300 224 L301.8 228.2 L306 230 L301.8 231.8 L300 236 L298.2 231.8 L294 230 L298.2 228.2 Z"/>
+</svg>
