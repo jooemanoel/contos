@@ -4,7 +4,7 @@ categoria: convivencia
 idade: 5+
 resumo: Ana passa todo dia por um senhor que mora na praça. Com a mãe, ela aprende que ele tem nome, tem história e merece respeito.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Tema — pessoas em situação de rua. O conto mostra que há muitos motivos para alguém ir morar na rua, que essa pessoa tem nome e história, que respeito começa no cumprimento e no olhar, que se pergunta antes de ajudar, e que existem lugares que acolhem (abrigo, refeitório). Sem discurso político e sem tom de pena.
   - Segurança — a criança só se aproxima de desconhecidos junto com um adulto da família (dito no texto).

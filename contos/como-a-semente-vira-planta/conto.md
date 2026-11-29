@@ -4,7 +4,7 @@ categoria: ciencia
 idade: 4+
 resumo: Caio planta um feijão no algodão e acompanha, dia após dia, a raiz, o caule e as primeiras folhas.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — dentro da semente há uma plantinha bebê (embrião) e uma reserva de comida; para germinar, o feijão precisa de água, ar e calor, não de luz; primeiro sai a raiz, que cresce para baixo; depois o caule sobe e as duas metades da semente (cotilédones) saem do chão e murcham conforme a comida acaba; as folhas usam a luz do sol, a água e o ar para fazer a comida da planta (fotossíntese). Os dias citados são aproximados.
   - A experiência do feijão no algodão é a clássica das escolas.

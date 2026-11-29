@@ -4,7 +4,7 @@ categoria: ciencia
 idade: 5+
 resumo: Num dia de calor, o ventilador de Caio para de girar. A tia Rosa abre o aparelho e mostra o ímã, a bobina e o segredo do vento.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Explicação simplificada — a corrente elétrica passa pelo fio enrolado (bobina) e o transforma num ímã (eletroímã); a força magnética empurra e puxa a parte de dentro do motor (rotor), que gira junto com o eixo; as pás são inclinadas e empurram o ar para a frente. Os ventiladores de casa costumam ter motor de indução, em que o rotor não é um ímã permanente; a história fala só em "ímãs empurrando e puxando", o que vale como ideia geral.
   - O ventilador não deixa o ar mais frio: o vento ajuda o suor a secar, e é isso que refresca a pele. Por isso um ventilador ligado num quarto vazio não esfria o quarto.

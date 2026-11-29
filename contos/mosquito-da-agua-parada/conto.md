@@ -4,7 +4,7 @@ categoria: animais
 idade: 5+
 resumo: Lia encontra bichinhos se mexendo na água do pratinho de planta. O vô Bento explica o que são e como acabar com o mosquito da dengue.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados (Ministério da Saúde e Fiocruz) — o Aedes aegypti é preto com listras brancas nas patas e pica principalmente de dia; só a fêmea pica, porque precisa de sangue para os ovos; ela põe os ovos nas paredes de recipientes, pertinho da água parada e limpa; dos ovos saem larvas, que se mexem na água; em cerca de 7 a 10 dias viram mosquitos; os ovos aguentam meses no seco; transmite dengue, zika e chikungunya; prevenção — tirar a água parada pelo menos uma vez por semana (pratinhos com areia, garrafas de boca para baixo, pneus cobertos, caixa-d'água tampada, calhas limpas), esfregar as bordas dos potes.
   - Sintomas citados de forma simples (febre alta, dor no corpo e atrás dos olhos → avisar um adulto e ir ao médico).

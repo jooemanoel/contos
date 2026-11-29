@@ -4,7 +4,7 @@ categoria: convivencia
 idade: 3+
 resumo: Bia ouve da avó que existem palavras mágicas. Num passeio pela cidade, ela testa cada uma e descobre o que elas fazem.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Tema — boas maneiras do dia a dia: bom dia, por favor, obrigado, com licença, desculpa. A "mágica" é o efeito nas pessoas, não um feitiço.
   - Bia e a vó Cida são personagens inventadas.

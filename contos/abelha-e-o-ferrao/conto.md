@@ -4,7 +4,7 @@ categoria: animais
 idade: 5+
 resumo: Uma abelha pousa no braço de Lia. O vô Bento ensina a ficar calma e conta como as abelhas fazem mel e ajudam as plantas.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — na colmeia da abelha-europeia (Apis mellifera, a abelha do mel mais comum no Brasil) há uma rainha, muitas operárias e alguns zangões; só as fêmeas têm ferrão; o ferrão da operária tem farpas e fica preso na pele, e a abelha morre depois de picar uma pessoa; as abelhas levam o pólen de flor em flor (polinização), e é assim que muitas plantas dão frutos; o mel é feito do néctar das flores; as abelhas avisam as outras onde estão as flores com uma "dança"; no Brasil há abelhas nativas sem ferrão, como a jataí.
   - Cuidados — ficar parado e calmo, não abanar as mãos, não mexer em colmeias; se picar, um adulto tira o ferrão raspando com a unha ou um cartão (sem apertar), lava e põe gelo; inchaço no rosto, falta de ar ou muitas picadas são emergência (192).

@@ -4,7 +4,7 @@ categoria: animais
 idade: 5+
 resumo: Lia quase calça a bota do avô com um escorpião dentro. O vô Bento explica que bicho é esse e como se proteger dele.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados (Instituto Butantan e Ministério da Saúde) — o escorpião é um aracnídeo, parente das aranhas, com 8 patas, 2 pinças e uma cauda com o ferrão na ponta; no Brasil, o mais perigoso é o escorpião-amarelo (Tityus serrulatus); sai à noite, se esconde em lugares escuros e úmidos (entulho, tijolos, ralos, calçados) e come baratas e outros insetos; a mãe carrega os filhotes nas costas; brilha sob luz ultravioleta.
   - Cuidados — sacudir calçados e roupas, não pôr a mão em buracos e entulho, manter o quintal limpo e os ralos fechados. Picada — lavar com água e sabão e ir logo ao serviço de saúde; criança picada é sempre urgência. Não amarrar, não cortar, não chupar o local. Telefone do SAMU, 192.

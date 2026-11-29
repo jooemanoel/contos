@@ -4,7 +4,7 @@ categoria: ciencia
 idade: 5+
 resumo: Caio quer saber quem enche as nuvens de água. Com uma panela e uma tampa gelada, a tia Rosa mostra a viagem da água do chão até o céu e de volta.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Ciclo da água simplificado — o calor do sol faz a água de rios, mares, poças e plantas evaporar (vira vapor, invisível); o vapor sobe, esfria lá no alto e condensa em gotinhas minúsculas, que formam as nuvens; as gotinhas se juntam, ficam pesadas e caem como chuva; a água volta para os rios, a terra e o mar.
   - A experiência da panela com tampa gelada mostra a condensação; quem mexe no fogão e na água quente é a tia (adulto). O copo gelado "suando" é a mesma ideia.

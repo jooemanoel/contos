@@ -4,7 +4,7 @@ categoria: convivencia
 idade: 4+
 resumo: Miguel chega à turma numa cadeira de rodas. Pedro e os colegas aprendem a perguntar, a brincar junto e a enxergar a escada de outro jeito.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Tema — deficiência e acessibilidade. O conto mostra que perguntar com respeito é melhor do que ficar encarando, que se pergunta antes de ajudar ou empurrar a cadeira (ela é parte do espaço da pessoa), que as brincadeiras podem ser adaptadas e que a falta de rampa é um problema do lugar, não da pessoa.
   - Miguel tem uma condição de nascença nas pernas, sem nome técnico no texto. Pedro e a professora Clara são os mesmos de "O lanche dividido". Diálogos inventados.

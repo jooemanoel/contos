@@ -4,7 +4,7 @@ categoria: convivencia
 idade: 4+
 resumo: Pedro percebe que a colega Joana nunca traz lanche. Ele descobre um jeito de ajudar sem deixar a amiga com vergonha.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Tema — desigualdade na escola. O conto mostra que algumas famílias passam por dificuldades sem culpa da criança, que ajudar se faz com discrição (sem expor o colega) e que quem resolve o problema maior são os adultos (a professora e a escola conversam com a família). Sem discurso político.
   - Pedro, Joana e a professora Clara são personagens inventados, que aparecem nos contos de "Convivência".

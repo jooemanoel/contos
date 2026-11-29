@@ -4,7 +4,7 @@ categoria: ciencia
 idade: 5+
 resumo: Depois da chuva, Caio vê um arco-íris e quer saber de onde vêm as cores. A tia Rosa faz um arco-íris com a mangueira do quintal.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Explicação simplificada — a luz do sol parece branca, mas é a mistura de muitas cores; ao entrar e sair das gotas de chuva, a luz se curva (refração) e as cores se separam; para ver o arco-íris, o sol precisa estar atrás da pessoa e as gotas na frente; a ordem é vermelho, laranja, amarelo, verde, azul, anil e violeta (as 7 cores da tradição); cada pessoa vê o seu próprio arco-íris, e não dá para chegar ao "pé" dele.
   - Experiência com a mangueira em jato fino, de costas para o sol. Cuidado mostrado — nunca olhar direto para o sol.

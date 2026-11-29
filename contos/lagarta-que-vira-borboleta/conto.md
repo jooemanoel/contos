@@ -4,7 +4,7 @@ categoria: animais
 idade: 5+
 resumo: Lia acompanha uma lagarta no pé de couve até ela virar borboleta. No caminho, aprende por que não se deve tocar nas lagartas peludas.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — a borboleta põe os ovos nas folhas da planta que a lagarta vai comer; a lagarta come muito, cresce e troca de pele várias vezes; depois vira crisálida (pupa) e, dentro dela, se transforma (metamorfose); a borboleta sai, espera as asas secarem e voa; borboletas tomam néctar com uma língua enrolada (probóscide). O tempo varia com a espécie; "umas duas semanas" na crisálida vale para muitas borboletas comuns.
   - Taturanas (lagartas com pelos ou espinhos, como a lagarta-de-fogo) queimam a pele; muitas viram mariposas; a Lonomia, que vive em troncos e pode causar sangramentos, é perigosa. Cuidados — não encostar em lagartas peludas, olhar o tronco antes de se apoiar; se encostar, lavar com água fria, avisar um adulto e procurar o posto de saúde.
