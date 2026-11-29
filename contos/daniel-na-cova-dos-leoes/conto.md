@@ -69,3 +69,20 @@ Os homens invejosos ficaram envergonhados. E o rei Dario escreveu uma nova mensa
 — Todos devem respeitar o Deus de Daniel, porque ele é o Deus vivo, que salva e faz maravilhas.
 
 E Daniel continuou trabalhando para o rei, sendo sábio, honesto e orando três vezes por dia, como sempre.
+
+## Perguntas
+
+P: Quantas vezes por dia Daniel orava?
+R: Três vezes.
+
+P: O que dizia a lei que os invejosos convenceram o rei a assinar?
+R: Que por trinta dias ninguém podia pedir nada a nenhum deus, só ao rei.
+
+P: Para onde Daniel foi levado?
+R: Para a cova dos leões.
+
+P: O que Deus fez para proteger Daniel?
+R: Mandou um anjo, que fechou a boca dos leões.
+
+P: Como Daniel saiu da cova?
+R: Sem nenhum arranhão.

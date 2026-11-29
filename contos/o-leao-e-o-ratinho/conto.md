@@ -67,3 +67,20 @@ O leão olhou para o ratinho, que estava com os dentinhos cansados, mas sorrindo
 Daquele dia em diante, o leão e o ratinho viraram grandes amigos. E o leão nunca mais deu risada de ninguém por ser pequeno.
 
 Porque um favor sempre volta. E ninguém é pequeno demais para ajudar.
+
+## Perguntas
+
+P: Por que o leão acordou bravo?
+R: O ratinho subiu no nariz dele.
+
+P: O que o ratinho prometeu?
+R: Que um dia ia ajudar o leão.
+
+P: Em que o leão ficou preso?
+R: Numa rede de caçadores.
+
+P: Como o ratinho soltou o leão?
+R: Roeu as cordas da rede.
+
+P: Qual é a lição da história?
+R: Ninguém é pequeno demais para ajudar.

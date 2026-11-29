@@ -53,3 +53,20 @@ O grupo saiu pelas ruas cantando, e todo mundo cantou junto. Era a primeira marc
 Chiquinha Gonzaga compôs centenas de músicas ao longo da vida. Abriu caminho para muitas mulheres que vieram depois. E, até hoje, todo carnaval, alguém em algum lugar do Brasil canta "Ó abre alas".
 
 Ela mesma abriu alas. E passou.
+
+## Perguntas
+
+P: Qual instrumento Chiquinha tocava?
+R: Piano.
+
+P: Qual palavra nova os jornais inventaram para ela?
+R: Maestrina.
+
+P: O que Chiquinha fez para libertar o músico José?
+R: Vendeu as suas partituras para comprar a liberdade dele.
+
+P: Qual foi a primeira marchinha de carnaval?
+R: Ó abre alas.
+
+P: Para qual grupo ela compôs a marchinha?
+R: O cordão Rosa de Ouro.

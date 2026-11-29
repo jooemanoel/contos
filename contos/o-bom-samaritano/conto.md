@@ -64,3 +64,20 @@ E Jesus disse:
 — Então vá e faça o mesmo.
 
 Desde então, quando alguém ajuda uma pessoa que precisa, mesmo sem conhecer, mesmo sendo diferente, as pessoas dizem que ela foi um bom samaritano.
+
+## Perguntas
+
+P: O que aconteceu com o homem que viajava para Jericó?
+R: Foi assaltado e ficou caído e machucado na estrada.
+
+P: O que o sacerdote e o levita fizeram?
+R: Passaram pelo outro lado sem ajudar.
+
+P: Quem parou para ajudar?
+R: Um samaritano.
+
+P: Como o samaritano levou o homem até a hospedaria?
+R: Em cima do seu burrinho.
+
+P: O que Jesus disse no final?
+R: Vá e faça o mesmo.

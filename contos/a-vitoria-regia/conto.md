@@ -58,3 +58,20 @@ Até hoje, nos rios e lagos da Amazônia, crescem vitórias-régias. As folhas s
 E as flores têm um segredo: elas só se abrem à noite, quando a Lua aparece no céu. Primeiro brancas, depois cor-de-rosa. Ficam abertas olhando para cima, como se ainda estivessem esperando Jaci.
 
 Os povos da floresta chamam a vitória-régia de "estrela das águas". Porque Naiá conseguiu o que sonhava. Só que, em vez de brilhar no céu, ela brilha no lago.
+
+## Perguntas
+
+P: Como os indígenas chamavam a Lua?
+R: Jaci.
+
+P: Qual era o sonho de Naiá?
+R: Virar uma estrela.
+
+P: O que Naiá viu no lago?
+R: O reflexo da Lua.
+
+P: Em que a Lua transformou Naiá?
+R: Na flor vitória-régia.
+
+P: Quando as flores da vitória-régia se abrem?
+R: À noite, quando a Lua aparece.

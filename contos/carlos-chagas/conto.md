@@ -52,3 +52,20 @@ A doença passou a se chamar doença de Chagas.
 Carlos Chagas ficou famoso no mundo inteiro. E ensinou uma coisa muito importante: para proteger as pessoas do barbeiro, era preciso trocar as casas de barro com frestas por casas com paredes rebocadas e lisas, onde o inseto não consegue se esconder.
 
 E a menina Berenice? Ela cresceu, viveu muitos e muitos anos, e muitas décadas depois ainda contava que tinha sido a primeira paciente do doutor Chagas.
+
+## Perguntas
+
+P: Onde ficava o laboratório de Carlos Chagas em Lassance?
+R: Dentro de um vagão de trem.
+
+P: Como o povo chamava o inseto?
+R: Barbeiro.
+
+P: Onde o barbeiro se escondia?
+R: Nas frestas das paredes das casas de barro.
+
+P: Que nome Carlos deu ao parasita, em homenagem a quem?
+R: Trypanosoma cruzi, em homenagem a Oswaldo Cruz.
+
+P: Quem foi a primeira paciente?
+R: A menina Berenice.

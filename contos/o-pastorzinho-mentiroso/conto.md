@@ -72,3 +72,20 @@ Quando desceu para a aldeia, cansado e com os olhos vermelhos, foi pedir desculp
 Os moradores o perdoaram. E Pedro nunca mais mentiu, nem de brincadeira.
 
 Porque quem mente muitas vezes perde a coisa mais preciosa que existe: a confiança dos outros.
+
+## Perguntas
+
+P: O que o Pedro gritava de brincadeira?
+R: Socorro! O lobo!
+
+P: Quantas vezes os moradores subiram o morro por causa da mentira?
+R: Duas vezes.
+
+P: O que aconteceu quando o lobo apareceu de verdade?
+R: Ninguém acreditou e ninguém subiu.
+
+P: O que Pedro fez a noite toda?
+R: Procurou as ovelhas que tinham fugido.
+
+P: O que quem mente muitas vezes perde?
+R: A confiança dos outros.

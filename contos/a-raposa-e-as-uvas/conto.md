@@ -66,3 +66,20 @@ A girafa esticou o pescoço, pegou um cacho bem grande com a boca e entregou à 
 As uvas estavam deliciosas, doces como mel.
 
 E a raposa aprendeu que, quando a gente não consegue alguma coisa, não adianta fingir que não queria. É melhor dizer a verdade, e às vezes pedir ajuda.
+
+## Perguntas
+
+P: O que a raposa queria pegar?
+R: Um cacho de uvas lá no alto.
+
+P: O que a raposa disse quando não conseguiu?
+R: Que as uvas estavam verdes e azedas.
+
+P: Quem disse que as uvas estavam docinhas?
+R: Um passarinho.
+
+P: Quem ajudou a raposa a pegar as uvas?
+R: A girafa.
+
+P: O que a raposa aprendeu?
+R: Que é melhor dizer a verdade e pedir ajuda.

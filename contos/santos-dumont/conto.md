@@ -77,3 +77,20 @@ Depois do 14-bis, Alberto inventou um aviãozinho menor e mais leve, chamado Dem
 Hoje, quando você vê um avião passando lá no alto, lembre-se do menino de Minas Gerais que levantava o dedo na brincadeira e dizia, bem sério:
 
 — Homem voa!
+
+## Perguntas
+
+P: Onde Alberto Santos Dumont nasceu?
+R: Numa fazenda de café em Minas Gerais.
+
+P: Na brincadeira "Homem voa?", o que Alberto fazia?
+R: Levantava o dedo e dizia que voa.
+
+P: Em volta de qual monumento famoso ele voou com o dirigível?
+R: A Torre Eiffel, em Paris.
+
+P: Qual era o nome do avião que voou diante de todo mundo?
+R: 14-bis.
+
+P: O que ele fez com o desenho do avião Demoiselle?
+R: Deixou qualquer pessoa copiar, sem cobrar nada.

@@ -91,3 +91,15 @@ test("montarBiblioteca tira campos internos; publicar troca a biblioteca antiga"
     rmSync(saida, { recursive: true, force: true });
   }
 });
+
+test("lerPerguntas separa a seção final de perguntas", () => {
+  const { lerPerguntas } = require("../scripts/construir.js");
+  const { texto, perguntas } = lerPerguntas("Era uma vez.\n\nFim.\n\n## Perguntas\n\nP: Quem era?\nR: Davi.\n\nP: Onde\nmorava?\nR: No vale.\n");
+  assert.equal(texto.trim(), "Era uma vez.\n\nFim.");
+  assert.deepEqual(perguntas, [
+    { pergunta: "Quem era?", resposta: "Davi." },
+    { pergunta: "Onde morava?", resposta: "No vale." },
+  ]);
+  assert.deepEqual(lerPerguntas("Sem perguntas.").perguntas, []);
+  assert.throws(() => lerPerguntas("Texto.\n\n## Perguntas\n\nSó uma linha solta"), /formato/);
+});

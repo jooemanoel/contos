@@ -59,6 +59,25 @@ O tempo de leitura é calculado sozinho (120 palavras por minuto).
 - Nada de negrito, itálico, links ou HTML. O script recusa.
 - Diálogos com travessão (—), cada fala no seu parágrafo.
 
+### Perguntas no final
+
+Todo conto termina com **5 perguntas simples**, para ver se a criança entendeu a história. No app, elas aparecem depois do "Fim", com a resposta escondida até um toque.
+
+```markdown
+## Perguntas
+
+P: Qual era o trabalho de Davi?
+R: Cuidar das ovelhas do pai.
+
+P: Quantas pedrinhas Davi pegou no riacho?
+R: Cinco pedrinhas lisas.
+```
+
+- A seção `## Perguntas` vem sempre por último. Tudo o que vem depois dela é pergunta.
+- Cada pergunta é um par `P:` / `R:`, separado do próximo por uma linha em branco.
+- As perguntas devem ter resposta **no próprio texto**: nomes, lugares, o que aconteceu, a lição. Respostas curtas.
+- Misture perguntas de lembrar ("quem", "onde", "quantos") com uma ou duas de entender ("por que", "qual é a lição").
+
 ### Estilo
 
 - Frases curtas, vocabulário do dia a dia; uma palavra nova de vez em quando, explicada no próprio texto.

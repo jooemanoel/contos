@@ -77,3 +77,20 @@ Naquela noite, Deus falou com Samuel. E, daquele dia em diante, falou muitas out
 Samuel cresceu, e todo o povo sabia que Deus falava com ele. Ele se tornou um grande profeta, um homem sábio e justo, que ajudou o povo de Israel por toda a vida.
 
 Tudo começou com um menino que aprendeu a escutar.
+
+## Perguntas
+
+P: Quem era a mãe de Samuel?
+R: Ana.
+
+P: Com quem Samuel morava no templo?
+R: Com o sacerdote Eli.
+
+P: Quantas vezes Samuel correu até Eli achando que ele tinha chamado?
+R: Três vezes.
+
+P: Quem estava chamando Samuel?
+R: Deus.
+
+P: O que Samuel respondeu na última vez?
+R: Fala, Senhor, que o teu servo está ouvindo.

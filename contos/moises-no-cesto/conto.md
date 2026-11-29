@@ -62,3 +62,20 @@ Quando o menino cresceu um pouco, a mãe o levou ao palácio. A princesa o adoto
 Moisés cresceu no palácio, mas nunca esqueceu o seu povo. E, quando ficou adulto, Deus o escolheu para uma missão muito importante: levar os hebreus para longe do Egito, rumo à liberdade.
 
 Mas essa já é outra história.
+
+## Perguntas
+
+P: Onde a mãe colocou o bebê?
+R: Num cesto de juncos, no rio Nilo.
+
+P: Quem ficou escondida vigiando o cesto?
+R: Miriã, a irmã do bebê.
+
+P: Quem encontrou o bebê?
+R: A filha do faraó, a princesa.
+
+P: Quem Miriã chamou para cuidar do bebê?
+R: A própria mãe do bebê.
+
+P: O que quer dizer o nome Moisés?
+R: Tirado das águas.

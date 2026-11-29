@@ -99,3 +99,20 @@ Tijolão sorriu e respondeu:
 — Agora vocês moram aqui comigo. E amanhã eu ajudo vocês a construírem casas de tijolos também.
 
 E foi o que eles fizeram. Trabalharam juntos, e depois brincaram juntos. E viveram felizes, cada um na sua casa forte, perto uns dos outros.
+
+## Perguntas
+
+P: De que era feita a casa do Palhito?
+R: De palha.
+
+P: E a casa do Gravetinho?
+R: De gravetos.
+
+P: Qual casa o lobo não conseguiu derrubar?
+R: A casa de tijolos do Tijolão.
+
+P: Por onde o lobo tentou entrar na casa de tijolos?
+R: Pela chaminé.
+
+P: O que aconteceu com o lobo no final?
+R: Caiu no caldeirão de água quente e fugiu para nunca mais voltar.

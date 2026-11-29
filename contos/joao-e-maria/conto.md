@@ -97,3 +97,20 @@ E, do outro lado do rio, as crianças reconheceram as árvores, as pedras, o cam
 ![O pai abraçando João e Maria na porta de casa](3.svg)
 
 Daquele dia em diante, João e Maria nunca mais se afastaram do pai na floresta. E, quando viam um passarinho branco, só acenavam de longe.
+
+## Perguntas
+
+P: O que João foi jogando pelo caminho?
+R: Migalhas de pão.
+
+P: Por que as crianças não acharam as migalhas?
+R: Os passarinhos da floresta comeram todas.
+
+P: De que era feita a casinha da bruxa?
+R: De doces: pão de mel, bolo, açúcar e chocolate.
+
+P: O que João mostrava para a bruxa no lugar do dedo?
+R: Um ossinho de galinha.
+
+P: Quem ajudou as crianças a atravessar o rio?
+R: Uma pata branca.

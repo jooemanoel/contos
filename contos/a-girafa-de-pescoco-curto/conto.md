@@ -57,3 +57,20 @@ Quando finalmente a chuva voltou e as folhas ficaram verdes de novo, as girafas 
 Ninguém mais chamou Gigi de baixinha para rir dela. E Gigi entendeu o que a mamãe queria dizer.
 
 Cada um é de um jeito. E cada jeito serve para alguma coisa que só ele consegue fazer.
+
+## Perguntas
+
+P: Como se chamava a girafinha?
+R: Gigi.
+
+P: O que a Gigi tinha de diferente?
+R: O pescoço curto.
+
+P: O que aconteceu na savana que deixou todos com sede?
+R: Uma seca muito forte.
+
+P: Por que a Gigi conseguiu beber na poça entre as pedras?
+R: Porque o pescoço curto chegava fácil lá embaixo.
+
+P: Como as girafas grandes agradeceram?
+R: Pegavam as folhas lá do alto e deixavam cair para ela.

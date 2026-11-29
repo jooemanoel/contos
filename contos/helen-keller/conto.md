@@ -52,3 +52,20 @@ Daí em diante, Helen não parou mais. Aprendeu a ler em braile, com os dedos. A
 Helen Keller escreveu livros e viajou pelo mundo inteiro, inclusive pelo Brasil, defendendo os direitos das pessoas com deficiência.
 
 E Anne Sullivan ficou ao lado dela a vida toda. Porque, às vezes, basta uma pessoa que não desiste da gente para abrir o mundo inteiro.
+
+## Perguntas
+
+P: O que Helen não conseguia fazer depois de ficar doente?
+R: Enxergar e ouvir.
+
+P: Quem foi a professora de Helen?
+R: Anne Sullivan.
+
+P: Como Anne escrevia as palavras para Helen?
+R: Com os dedos, na palma da mão dela.
+
+P: Qual foi a primeira palavra que Helen entendeu?
+R: Água.
+
+P: Quantas palavras Helen aprendeu naquele dia?
+R: Trinta.

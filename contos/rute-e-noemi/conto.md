@@ -66,3 +66,20 @@ Boaz e Rute foram se conhecendo, e um tempo depois se casaram. Tiveram um filho 
 Obede cresceu e foi o avô de um menino pastor muito famoso: Davi, aquele que venceu o gigante Golias e se tornou rei.
 
 Tudo começou com uma moça que escolheu não abandonar quem precisava dela.
+
+## Perguntas
+
+P: Quem era Noemi para Rute?
+R: A sogra.
+
+P: O que Rute disse quando Noemi pediu para ela voltar?
+R: Aonde a senhora for, eu vou.
+
+P: O que Rute fazia no campo?
+R: Recolhia as espigas que caíam.
+
+P: Quem era o dono do campo?
+R: Boaz.
+
+P: Qual rei famoso era bisneto de Rute?
+R: O rei Davi.

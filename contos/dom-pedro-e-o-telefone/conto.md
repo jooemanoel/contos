@@ -53,3 +53,20 @@ Dom Pedro voltou para o Brasil encantado. E, pouco tempo depois, foi instalado u
 Hoje, quando você fala com a vovó pelo celular, lembre-se: um dia, aquilo foi uma invenção que quase ninguém conhecia. E um imperador curioso ajudou o mundo inteiro a prestar atenção nela.
 
 Porque quem gosta de aprender sempre para para olhar as coisas novas.
+
+## Perguntas
+
+P: Do que Dom Pedro II mais gostava?
+R: De aprender: ler, estudar ciências e línguas.
+
+P: Para qual país Dom Pedro viajou para ver a feira de invenções?
+R: Estados Unidos.
+
+P: Quem inventou o aparelho que levava a voz pelo fio?
+R: Alexander Graham Bell.
+
+P: O que dizem que o imperador exclamou?
+R: Meu Deus, isto fala!
+
+P: Como se chama essa invenção?
+R: Telefone.

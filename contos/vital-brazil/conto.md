@@ -57,3 +57,20 @@ Vital também ensinou as pessoas a se protegerem: usar botas no mato, olhar onde
 Graças a Vital Brazil, milhares e milhares de pessoas foram salvas. O Instituto Butantan, em São Paulo, existe até hoje, fazendo soros e vacinas para o Brasil inteiro.
 
 E tudo começou com um médico que não aceitou ficar de braços cruzados.
+
+## Perguntas
+
+P: Qual era o problema no campo que deixava Vital Brazil triste?
+R: Muita gente era picada por cobras e não havia remédio.
+
+P: O que Vital Brazil descobriu sobre os venenos?
+R: Que cada tipo de cobra tem um veneno diferente e precisa de um soro diferente.
+
+P: Que animal ajudava a fazer o soro?
+R: O cavalo.
+
+P: Como as cobras chegavam ao Butantan?
+R: Em caixas de madeira, pelo trem.
+
+P: O que os fazendeiros recebiam em troca das cobras?
+R: Soro, de graça.

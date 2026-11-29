@@ -50,3 +50,20 @@ A mãe de Mani nunca deixou de sentir saudade. Mas, todos os dias, quando via as
 — A minha filha continua cuidando de todos nós — dizia.
 
 E, cada vez que alguém no Brasil come uma tapioca, uma farofa ou um pedaço de mandioca cozida, está provando um pouquinho da história de Mani, a menina que virou alimento para um povo inteiro.
+
+## Perguntas
+
+P: Como se chamava a menina?
+R: Mani.
+
+P: Como era a pele de Mani?
+R: Muito clarinha, quase branca.
+
+P: Onde nasceu a plantinha?
+R: Dentro da oca, onde Mani estava.
+
+P: Como era a raiz por dentro?
+R: Branquinha.
+
+P: O que quer dizer Mani-oca?
+R: A casa de Mani.

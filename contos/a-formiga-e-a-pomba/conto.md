@@ -68,3 +68,20 @@ Mais tarde, a pomba voltou e pousou bem pertinho da formiga.
 E, daquele dia em diante, as duas viraram amigas. A pomba avisava a formiga quando ia chover, e a formiga avisava a pomba quando algum caçador estava por perto.
 
 Quem faz o bem recebe o bem de volta. E o tamanho de quem ajuda não importa.
+
+## Perguntas
+
+P: Por que a formiga foi até o riacho?
+R: Porque estava com sede.
+
+P: Como a pomba salvou a formiga?
+R: Jogou uma folha na água para ela subir.
+
+P: O que o caçador queria fazer?
+R: Pegar a pomba com uma rede.
+
+P: Como a formiga salvou a pomba?
+R: Picou o calcanhar do caçador, e a pomba voou.
+
+P: Qual é a lição da história?
+R: Quem faz o bem recebe o bem de volta.

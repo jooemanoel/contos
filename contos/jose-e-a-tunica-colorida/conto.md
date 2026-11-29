@@ -63,3 +63,20 @@ Os irmãos tremeram de medo e de vergonha. Mas José os abraçou.
 ![José abraçando os irmãos no Egito](2.svg)
 
 José mandou buscar o pai, Jacó, que chorou de alegria ao ver o filho vivo. E toda a família foi morar no Egito, junta e em paz.
+
+## Perguntas
+
+P: Que presente José ganhou do pai?
+R: Uma túnica linda e colorida.
+
+P: Por que os irmãos ficaram bravos?
+R: Por ciúme da túnica e dos sonhos dele.
+
+P: Para onde José foi levado?
+R: Para o Egito.
+
+P: O que José explicou ao faraó sobre o sonho das vacas?
+R: Que viriam sete anos de fartura e sete de fome.
+
+P: O que José fez quando reencontrou os irmãos?
+R: Perdoou e abraçou todos.

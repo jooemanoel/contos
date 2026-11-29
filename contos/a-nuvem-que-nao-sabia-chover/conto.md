@@ -84,3 +84,20 @@ Depois de chover, Nina ficou leve, leve, e pequenininha de novo, do tamanho de u
 Mas ela não ficou triste. Agora sabia que, quando chegasse a hora, ia crescer de novo, com a ajuda do sol, do mar, dos rios, das florestas, do Vento e das amigas.
 
 E, enquanto isso, ela voltou a fazer o que mais gostava: virar coelho, sorvete e barquinho para as crianças apontarem lá de baixo.
+
+## Perguntas
+
+P: Como se chamava a nuvem pequenininha?
+R: Nina.
+
+P: Do que a Nina gostava de brincar?
+R: De mudar de forma: coelho, sorvete, barquinho.
+
+P: Quem levou a Nina para passear?
+R: O Vento.
+
+P: Por cima de quais lugares a Nina passou para crescer?
+R: Do mar, do rio e da floresta.
+
+P: O que aconteceu com o milharal quando a Nina choveu?
+R: As plantinhas murchas se levantaram de novo.

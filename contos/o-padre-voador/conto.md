@@ -64,3 +64,20 @@ Muitos anos depois, outras pessoas, na França, construíram balões enormes de 
 Mas foi lá atrás, naquele salão de Lisboa, que um rapaz de Santos mostrou ao mundo que o ar quente podia levantar coisas do chão.
 
 E tudo começou com uma pergunta simples: por que a fumaça sobe?
+
+## Perguntas
+
+P: Em que cidade do Brasil nasceu Bartolomeu?
+R: Santos.
+
+P: Qual pergunta Bartolomeu não parava de fazer?
+R: Por que a fumaça sobe?
+
+P: De que era feito o balãozinho?
+R: De papel fino, com uma pequena chama embaixo.
+
+P: O que aconteceu de errado no salão do palácio?
+R: O balão pegou fogo nas cortinas.
+
+P: Qual apelido Bartolomeu ganhou?
+R: O padre voador.

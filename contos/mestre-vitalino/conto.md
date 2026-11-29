@@ -48,3 +48,20 @@ Mestre Vitalino morava no Alto do Moura, um bairro de Caruaru. E lá ele ensinou
 Hoje, o Alto do Moura é um dos maiores centros de arte em barro do mundo, com dezenas de artistas que aprenderam com ele ou com os seus alunos.
 
 E tudo começou com um menino que transformou sobras de barro em bichinhos. Às vezes, o que os outros jogam fora é exatamente o que a gente precisa para criar.
+
+## Perguntas
+
+P: O que a mãe de Vitalino fazia?
+R: Panelas de barro.
+
+P: Com o que Vitalino fazia os primeiros bichinhos?
+R: Com as sobras do barro.
+
+P: Onde ele vendia os bonecos?
+R: Na feira de Caruaru.
+
+P: O que os bonecos de Vitalino mostravam?
+R: A vida do povo do sertão.
+
+P: Como se chama o bairro dele, famoso pela arte em barro?
+R: Alto do Moura.

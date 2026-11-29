@@ -57,3 +57,20 @@ Depois, voltaram para a nave, encontraram Collins e fizeram a viagem de volta. Q
 E sabe o que ficou lá na Lua? As pegadas deles. Como na Lua não há vento nem chuva, aquelas marcas de bota estão lá até hoje, exatamente do mesmo jeito.
 
 Então, quando você olhar para a Lua cheia, lembre-se: lá em cima, há pegadas de gente. E, quem sabe, um dia, as suas também.
+
+## Perguntas
+
+P: Em que ano os astronautas foram à Lua?
+R: 1969.
+
+P: Quem foi o primeiro a pisar na Lua?
+R: Neil Armstrong.
+
+P: Quanto tempo durou a viagem até a Lua?
+R: Quatro dias.
+
+P: Como os astronautas andavam na Lua?
+R: Dando pulinhos, porque lá tudo fica mais leve.
+
+P: Por que as pegadas ainda estão lá?
+R: Porque na Lua não há vento nem chuva.

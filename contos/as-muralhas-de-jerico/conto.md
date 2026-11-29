@@ -62,3 +62,20 @@ Onde antes havia uma parede de pedra, agora havia um caminho aberto.
 O povo não precisou de escadas, nem de martelos, nem de espadas. Só de obediência, paciência e fé.
 
 E, até hoje, quando alguém enfrenta uma coisa que parece impossível, lembra-se de Jericó: às vezes, as muralhas mais altas caem quando a gente faz a nossa parte e confia em Deus.
+
+## Perguntas
+
+P: Quem guiava o povo depois de Moisés?
+R: Josué.
+
+P: O que os sacerdotes tocavam?
+R: Trombetas de chifre de carneiro.
+
+P: Como o povo devia marchar?
+R: Em silêncio, sem falar nada.
+
+P: Quantas voltas eles deram no sétimo dia?
+R: Sete voltas.
+
+P: O que aconteceu quando todos gritaram?
+R: As muralhas desabaram.

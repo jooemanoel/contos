@@ -60,3 +60,20 @@ No dia seguinte, a mesma coisa. E no outro, e no outro. Por mais que eles usasse
 Elias, a viúva e o filho dela tiveram comida todos os dias, até que, finalmente, a chuva voltou a cair sobre a terra.
 
 Deus cuida de quem confia nele. Às vezes com corvos, às vezes com um pote de farinha. Do jeito que ninguém espera.
+
+## Perguntas
+
+P: Quem levava comida para Elias perto do riacho?
+R: Os corvos.
+
+P: O que os corvos traziam?
+R: Pão e carne.
+
+P: Por que Elias saiu do riacho?
+R: Porque o riacho secou.
+
+P: O que a viúva tinha em casa?
+R: Um punhado de farinha e um pouquinho de azeite.
+
+P: O que aconteceu com a farinha e o azeite?
+R: Nunca acabavam.

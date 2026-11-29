@@ -66,3 +66,20 @@ O cisne ficou feliz, mas não ficou convencido. Ele lembrava muito bem como era 
 Por isso, sempre que via alguém diferente, sozinho num canto, ele era o primeiro a chegar perto e dizer:
 
 — Quer nadar com a gente?
+
+## Perguntas
+
+P: Como era o último filhote que nasceu?
+R: Grande, cinzento, de pescoço comprido.
+
+P: Como os outros bichos tratavam o patinho?
+R: Riam dele e o deixavam de fora.
+
+P: Quem cuidou do patinho no inverno?
+R: Um lavrador gentil.
+
+P: O que o patinho viu no reflexo da água?
+R: Que ele era um cisne branco e lindo.
+
+P: O que o cisne passou a fazer com quem estava sozinho?
+R: Chamar para nadar junto.

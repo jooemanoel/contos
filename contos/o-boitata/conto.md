@@ -60,3 +60,20 @@ No dia seguinte, o vizinho apareceu na fazenda, ainda pálido, e disse que nunca
 Bento contou tudo para a avó. Ela não se espantou nem um pouco.
 
 — Eu não disse? Quem cuida da natureza tem um amigo muito forte. E quem maltrata ela... encontra o Boitatá.
+
+## Perguntas
+
+P: O que é o Boitatá?
+R: Uma cobra de fogo enorme.
+
+P: De onde veio a luz do Boitatá?
+R: Ele juntou a luz dos vaga-lumes, das corujas e das estrelas.
+
+P: O que o vizinho estava fazendo de errado?
+R: Pondo fogo no capim seco.
+
+P: Como o Boitatá apagou o fogo?
+R: Varreu as chamas com o rabo.
+
+P: Que conselho da avó o Bento seguiu?
+R: Não olhar direto nos olhos do Boitatá.

@@ -48,3 +48,20 @@ Deus olhou para tudo: a luz, o céu, o mar, a terra, as plantas, o sol, a lua, a
 No sétimo dia, Deus tinha terminado o seu trabalho. Então ele descansou. E abençoou esse dia, para que também nós pudéssemos ter um dia de descanso, para brincar, ficar com a família e agradecer.
 
 Por isso, quando você olhar para uma flor, para o céu estrelado ou para o seu cachorro, lembre-se: tudo isso foi feito com muito amor. E nós somos os cuidadores desse mundo tão bonito.
+
+## Perguntas
+
+P: O que Deus fez no primeiro dia?
+R: A luz.
+
+P: O que apareceu no terceiro dia?
+R: O mar, a terra seca e as plantas.
+
+P: Para que servem o sol, a lua e as estrelas?
+R: O sol brilha de dia; a lua e as estrelas iluminam a noite.
+
+P: O que Deus fez no sexto dia?
+R: Os bichos da terra e as pessoas.
+
+P: O que Deus fez no sétimo dia?
+R: Descansou.

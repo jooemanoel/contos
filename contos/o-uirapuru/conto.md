@@ -66,3 +66,20 @@ Iberê olhou para o avô, com os olhos brilhando.
 Desde aquele dia, Iberê mudou um pouquinho. Ainda gostava de correr e de pular. Mas, de vez em quando, ele parava, fechava os olhos e escutava.
 
 E os mais velhos da aldeia dizem que quem ouve o canto do uirapuru tem sorte o ano inteiro.
+
+## Perguntas
+
+P: Como é o uirapuru?
+R: Um passarinho pequeno e marrom.
+
+P: O que o uirapuru tem de especial?
+R: O canto mais lindo da floresta.
+
+P: O que a floresta faz quando ele canta?
+R: Fica em silêncio para escutar.
+
+P: Por que o Iberê conseguiu ouvir o canto?
+R: Porque ficou quietinho.
+
+P: O que os mais velhos dizem de quem ouve o uirapuru?
+R: Que tem sorte o ano inteiro.

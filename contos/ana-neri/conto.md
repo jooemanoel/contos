@@ -59,3 +59,20 @@ Mas o mais importante que Ana deixou foi o exemplo. Ela mostrou que cuidar dos d
 Por isso, Ana Néri é lembrada como a primeira enfermeira do Brasil. E muitas escolas de enfermagem do país têm o nome dela.
 
 Hoje, quando você for ao médico e encontrar uma enfermeira ou um enfermeiro, lembre-se da mãe Ana, que um dia disse: "Não sei lutar, mas sei cuidar".
+
+## Perguntas
+
+P: Em que estado morava Ana Néri?
+R: Bahia.
+
+P: Por que Ana quis ir para a guerra?
+R: Para cuidar dos filhos e dos soldados feridos.
+
+P: O que Ana disse na carta ao governo?
+R: Não sei lutar, mas sei cuidar.
+
+P: Como os soldados chamavam Ana?
+R: Mãe.
+
+P: Ana Néri é lembrada como a primeira o quê do Brasil?
+R: Enfermeira.

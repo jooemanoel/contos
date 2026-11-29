@@ -81,3 +81,20 @@ Faísca fechou os olhos. As asas se ajeitaram em volta do corpo como um cobertor
 E o dragão mais corajoso do vale dormiu tranquilo a noite inteira.
 
 Boa noite, Faísca. Boa noite, Lumi. Boa noite para você também.
+
+## Perguntas
+
+P: Como se chamava o dragão?
+R: Faísca.
+
+P: De que o Faísca tinha medo?
+R: Do escuro.
+
+P: Quem ajudou o Faísca?
+R: A vaga-lume Lumi.
+
+P: Que sons o Faísca ouviu na noite?
+R: O cri-cri dos grilos, a coruja, o riacho e o vento.
+
+P: O que o Faísca fez no fim da história?
+R: Deixou a chaminha apagar e dormiu tranquilo.

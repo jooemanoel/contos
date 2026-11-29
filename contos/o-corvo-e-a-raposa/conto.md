@@ -65,3 +65,20 @@ O corvo, bem esperto, colocou o queijo debaixo da pata, segurou firme e responde
 — Muito obrigado, dona raposa. Mas hoje eu não vou cantar.
 
 E comeu o queijo todinho, bem devagar, lá em cima do galho.
+
+## Perguntas
+
+P: O que o corvo tinha no bico?
+R: Um pedaço de queijo.
+
+P: O que a raposa fez para pegar o queijo?
+R: Elogiou o corvo e pediu que ele cantasse.
+
+P: O que aconteceu quando o corvo cantou?
+R: O queijo caiu na boca da raposa.
+
+P: Qual conselho a raposa deu?
+R: Cuidado com quem elogia demais.
+
+P: O que o corvo fez da segunda vez?
+R: Segurou o queijo com a pata e não cantou.

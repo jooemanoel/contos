@@ -76,3 +76,20 @@ A lebre chegou ofegante, de orelhas baixas. Ficou um tempo calada e depois disse
 Daquele dia em diante, a lebre parou de se gabar. E, de vez em quando, as duas passeavam juntas pela floresta, cada uma no seu ritmo.
 
 Devagar e sempre também se chega lá.
+
+## Perguntas
+
+P: Quem era o bicho mais rápido da floresta?
+R: A lebre.
+
+P: Quem foi a juíza da corrida?
+R: A coruja.
+
+P: O que a lebre fez no meio da corrida?
+R: Deitou debaixo de uma árvore e dormiu.
+
+P: Quem ganhou a corrida?
+R: A tartaruga.
+
+P: Qual é a lição da história?
+R: Devagar e sempre também se chega lá.

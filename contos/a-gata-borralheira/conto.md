@@ -70,3 +70,20 @@ As irmãs riram. Mas o mensageiro deixou. E o sapatinho entrou no pé dela direi
 O príncipe e Cinderela se casaram numa festa linda. E, como ela era bondosa de verdade, perdoou a madrasta e as irmãs e as convidou para morar no palácio.
 
 E foram todos felizes para sempre.
+
+## Perguntas
+
+P: Por que a moça era chamada de Gata Borralheira?
+R: Porque sentava perto do fogão, no meio das cinzas.
+
+P: Em que a fada transformou a abóbora?
+R: Numa carruagem dourada.
+
+P: A que horas o encanto acabava?
+R: À meia-noite.
+
+P: O que Cinderela perdeu na escada do palácio?
+R: Um sapatinho de cristal.
+
+P: O que Cinderela fez com a madrasta e as irmãs no final?
+R: Perdoou e as convidou para morar no palácio.

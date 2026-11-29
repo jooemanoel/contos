@@ -87,3 +87,20 @@ O lobo levou um susto tão grande que pulou pela janela e fugiu para o fundo da 
 A vovó saiu do armário, abraçou a neta e agradeceu ao lenhador. Depois, os três sentaram à mesa e comeram o bolo com mel.
 
 E Chapeuzinho Vermelho aprendeu: o conselho da mamãe é para seguir. Nada de sair da trilha nem de contar os seus planos para quem você não conhece.
+
+## Perguntas
+
+P: Por que a menina se chamava Chapeuzinho Vermelho?
+R: Porque usava uma capa vermelha com capuz.
+
+P: O que tinha na cesta para a vovó?
+R: Bolo, suco e mel.
+
+P: Qual conselho da mamãe a Chapeuzinho esqueceu?
+R: Não sair da trilha e não conversar com estranhos.
+
+P: Onde a vovó se escondeu?
+R: Dentro do armário.
+
+P: Quem espantou o lobo?
+R: O lenhador.

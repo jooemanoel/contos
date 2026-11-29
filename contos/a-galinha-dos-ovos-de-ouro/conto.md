@@ -66,3 +66,20 @@ Dona Lurdes sentou ao lado dele e segurou a sua mão.
 E foi o que eles fizeram. Trabalharam na horta, cuidaram das outras galinhas e viveram bem, com calma.
 
 Quem quer tudo de uma vez acaba perdendo o que já tem.
+
+## Perguntas
+
+P: Como se chamava a galinha?
+R: Pintada.
+
+P: O que a Pintada botava?
+R: Um ovo de ouro por dia.
+
+P: O que seu Tonho queria?
+R: Que ela botasse muitos ovos de uma vez.
+
+P: O que aconteceu com a galinha?
+R: Ficou assustada e fugiu para a floresta.
+
+P: Qual é a lição da história?
+R: Quem quer tudo de uma vez acaba perdendo o que já tem.

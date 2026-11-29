@@ -65,3 +65,20 @@ Os magos entraram, ajoelharam-se e deram presentes ao bebê: ouro, incenso e mir
 E Maria guardava todas essas coisas no coração, olhando o seu bebê dormir.
 
 É por isso que, todo Natal, montamos presépios, acendemos luzes e trocamos presentes: para lembrar a noite em que Jesus nasceu.
+
+## Perguntas
+
+P: Para qual cidade Maria e José viajaram?
+R: Belém.
+
+P: Onde Jesus nasceu?
+R: Numa estrebaria, entre os animais.
+
+P: Onde Maria deitou o bebê?
+R: Numa manjedoura.
+
+P: Quem os anjos avisaram no campo?
+R: Os pastores.
+
+P: Que presentes os magos deram?
+R: Ouro, incenso e mirra.

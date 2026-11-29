@@ -52,3 +52,20 @@ A promessa tinha sido cumprida.
 Pelé ainda ganhou mais duas Copas do Mundo e fez mais de mil gols. Ficou conhecido no planeta inteiro como o Rei do Futebol.
 
 Mas ele nunca se esqueceu da bola de meia, da rua de terra de Bauru e da promessa feita ao pai numa noite triste. Porque os grandes sonhos às vezes começam com muito pouco: uma meia velha e um coração cheio de vontade.
+
+## Perguntas
+
+P: Como era a bola com que Pelé jogava quando criança?
+R: Uma meia velha cheia de jornal e trapos.
+
+P: Em que cidade ele cresceu?
+R: Bauru.
+
+P: O que Pelé prometeu ao pai?
+R: Ganhar uma Copa do Mundo para ele.
+
+P: Quantos anos Pelé tinha na Copa de 1958?
+R: Dezessete.
+
+P: Quantas Copas do Mundo ele ganhou?
+R: Três.

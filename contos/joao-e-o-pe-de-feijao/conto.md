@@ -76,3 +76,20 @@ Assim que João pisou no chão, ele e a mãe deram machadadas no tronco: toc, to
 João devolveu a galinha à vila, e todos fizeram uma festa. Como agradecimento, o povo deixou que ele e a mãe ficassem com um ovo de ouro por semana.
 
 Com isso, eles compraram de volta a Mimosa e nunca mais passaram fome. E, quando olhavam para as nuvens, às vezes ouviam, bem lá no alto, um ronco distante: rrrrrrrr...
+
+## Perguntas
+
+P: Pelo que João trocou a vaca Mimosa?
+R: Por cinco feijões mágicos.
+
+P: O que nasceu no quintal?
+R: Um pé de feijão gigante que passava das nuvens.
+
+P: O que João encontrou lá em cima?
+R: O castelo de um gigante.
+
+P: O que a galinha do gigante botava?
+R: Ovos de ouro.
+
+P: O que João e a mãe fizeram com o pé de feijão?
+R: Cortaram com o machado.

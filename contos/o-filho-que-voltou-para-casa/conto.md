@@ -68,3 +68,20 @@ O pai saiu para falar com ele, com carinho:
 ***
 
 Jesus contou essa história para mostrar como é o amor de Deus. Não importa quanto a gente se afaste, nem o tamanho do erro. Quando a gente volta, ele não está esperando para dar bronca. Está esperando para correr e abraçar.
+
+## Perguntas
+
+P: O que o filho mais novo pediu ao pai?
+R: A parte dele da herança.
+
+P: O que ele fez com o dinheiro?
+R: Gastou tudo com bobagens.
+
+P: Que trabalho ele arrumou quando ficou sem nada?
+R: Cuidar de porcos.
+
+P: O que o pai fez quando viu o filho voltando?
+R: Correu e abraçou o filho.
+
+P: Por que o pai fez uma festa?
+R: Porque o filho estava perdido e foi encontrado.

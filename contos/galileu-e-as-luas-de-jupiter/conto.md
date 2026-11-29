@@ -51,3 +51,20 @@ Galileu escreveu um livro contando as suas descobertas. Nem todos gostaram das i
 Hoje, as quatro luas que Galileu descobriu se chamam "luas galileanas", em homenagem a ele: Io, Europa, Ganimedes e Calisto.
 
 E, se você tiver um binóculo, numa noite clara, aponte para Júpiter. Talvez você também consiga ver aquelas luazinhas, do mesmo jeito que Galileu viu, há mais de quatrocentos anos.
+
+## Perguntas
+
+P: Que instrumento Galileu construiu?
+R: Uma luneta.
+
+P: Para onde ele apontou a luneta?
+R: Para o céu.
+
+P: O que Galileu viu na Lua?
+R: Montanhas, vales e crateras.
+
+P: Quantas luas ele descobriu em volta de Júpiter?
+R: Quatro.
+
+P: Como são chamadas essas luas hoje?
+R: Luas galileanas.

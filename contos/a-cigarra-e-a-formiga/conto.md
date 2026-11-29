@@ -66,3 +66,20 @@ As formigas, que tinham trabalhado tanto o ano todo, nunca tinham ouvido música
 Quando o verão voltou, a cigarra foi a primeira a sair de manhã para ajudar a carregar grãos. E as formigas aprenderam a parar um pouquinho no fim da tarde para ouvir a cigarra cantar.
 
 Porque trabalhar é importante. E alegrar os amigos também.
+
+## Perguntas
+
+P: O que a formiga fazia no verão?
+R: Carregava comida para guardar para o inverno.
+
+P: E o que a cigarra fazia?
+R: Cantava o dia inteiro.
+
+P: O que aconteceu quando chegou o inverno?
+R: A cigarra ficou com frio e fome e foi bater na porta do formigueiro.
+
+P: O que a formiga fez?
+R: Deixou a cigarra entrar e dividiu a comida.
+
+P: Como a cigarra agradeceu?
+R: Tocou violão e cantou, e as formigas dançaram.

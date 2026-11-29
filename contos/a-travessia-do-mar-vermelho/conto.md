@@ -66,3 +66,20 @@ Do outro lado do mar, o povo estava livre. Miriã, a irmã de Moisés, aquela qu
 — Cantem ao Senhor, que nos salvou!
 
 E, assim, começou a grande viagem do povo de Deus rumo à terra prometida.
+
+## Perguntas
+
+P: Quem guiava o povo hebreu?
+R: Moisés.
+
+P: Como Deus ia na frente do povo de noite?
+R: Como uma coluna de fogo.
+
+P: O que estava atrás do povo, na beira do mar?
+R: O exército do faraó.
+
+P: O que aconteceu quando Moisés levantou o cajado?
+R: O mar se abriu e apareceu um caminho seco.
+
+P: O que Miriã fez do outro lado do mar?
+R: Pegou um pandeiro, cantou e dançou.

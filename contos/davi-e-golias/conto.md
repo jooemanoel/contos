@@ -83,3 +83,20 @@ Quando os filisteus viram que o seu gigante tinha caído, saíram correndo de vo
 ***
 
 Naquele dia, todos aprenderam que ninguém é pequeno demais quando confia em Deus. Davi continuou cuidando das ovelhas por um tempo, tocando harpa e cantando no campo. Mas, quando cresceu, aquele menino pastor se tornou o rei Davi, um dos reis mais amados do seu povo.
+
+## Perguntas
+
+P: Qual era o trabalho de Davi?
+R: Cuidar das ovelhas do pai.
+
+P: Quem era Golias?
+R: Um soldado gigante, o mais forte dos filisteus.
+
+P: Por que Davi não usou a armadura do rei Saul?
+R: Porque era grande e pesada demais, e ele mal conseguia andar.
+
+P: Quantas pedrinhas Davi pegou no riacho?
+R: Cinco pedrinhas lisas.
+
+P: O que Davi virou quando cresceu?
+R: O rei Davi.

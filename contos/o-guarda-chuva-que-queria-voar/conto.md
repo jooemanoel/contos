@@ -73,3 +73,20 @@ Quando chegaram em casa, Bento foi pendurado no cabideiro, pingando, mas muito f
 — Ter alguém esperando por você lá embaixo.
 
 E, daquele dia em diante, em todos os dias de vento, Clara segurava Bento com as duas mãos. Mas, às vezes, quando ninguém estava olhando, ela soltava só um pouquinho, só para ele sentir a cosquinha do vento nas varetas.
+
+## Perguntas
+
+P: Como se chamava o guarda-chuva?
+R: Bento.
+
+P: Qual era o sonho do Bento?
+R: Voar como os passarinhos.
+
+P: O que fez o Bento voar?
+R: Uma ventania no parque.
+
+P: Por que o Bento desceu do céu?
+R: Começou a chover, e a Clara ia se molhar.
+
+P: O que o Bento achou melhor do que voar?
+R: Ter alguém esperando por ele lá embaixo.

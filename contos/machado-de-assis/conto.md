@@ -51,3 +51,20 @@ Machado de Assis, o menino do Morro do Livramento.
 Hoje, ele é considerado o maior escritor que o Brasil já teve.
 
 E tudo começou com um menino que lia qualquer pedaço de papel que encontrava pela frente. Por isso, quando você vir uma palavra que não conhece, faça como o Joaquim: pergunte, guarde e use. Cada palavra nova é uma pecinha a mais para você montar as suas próprias histórias.
+
+## Perguntas
+
+P: Em que morro do Rio de Janeiro nasceu Joaquim?
+R: Morro do Livramento.
+
+P: O que Joaquim lia quando era menino?
+R: Pedaços de jornal, livros emprestados e avisos nas paredes.
+
+P: Em que lugar ele trabalhou montando letrinhas de metal?
+R: Numa tipografia.
+
+P: Por qual nome ele ficou conhecido?
+R: Machado de Assis.
+
+P: De que academia ele foi o primeiro presidente?
+R: Academia Brasileira de Letras.

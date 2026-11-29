@@ -67,3 +67,20 @@ Theo voltou para a casa da avó e devolveu o lápis mágico para a gaveta.
 — Obrigado, lápis. Mas agora eu quero aprender a desenhar sozinho.
 
 E o lápis, lá dentro da gaveta, deu uma piruetinha de alegria. Porque, no fundo, era isso que ele queria ensinar desde o começo.
+
+## Perguntas
+
+P: Onde o Theo achou o lápis mágico?
+R: Numa gaveta da casa da avó.
+
+P: O que o lápis tinha na ponta?
+R: Uma estrelinha dourada.
+
+P: Por que o desenho do lápis não parecia com a família do Theo?
+R: Porque o lápis só desenhava coisas perfeitas.
+
+P: Como era a orelha do cachorro Pipoca?
+R: Uma em pé e outra caída.
+
+P: Onde a mãe colou o desenho do Theo?
+R: Na porta da geladeira.

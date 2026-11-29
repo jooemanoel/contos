@@ -95,3 +95,20 @@ E lá de baixo vem uma voz peluda:
 — Boa noite, Tomás.
 
 E os dois dormem tranquilos.
+
+## Perguntas
+
+P: Onde morava o monstro Bóris?
+R: Debaixo da cama do Tomás.
+
+P: Quantos olhos o Bóris tem?
+R: Três.
+
+P: De que o Bóris tinha medo?
+R: De criança.
+
+P: Por que o Tomás olhou debaixo da cama?
+R: Para pegar o ursinho que tinha caído.
+
+P: O que o Tomás faz toda noite antes de dormir?
+R: Bate três vezes no colchão e diz boa noite ao Bóris.

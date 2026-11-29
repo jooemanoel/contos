@@ -71,3 +71,20 @@ Noé olhou para cima e viu, pela primeira vez, um arco-íris lindo, de ponta a p
 ![O arco-íris sobre a arca, com Noé e os animais olhando](3.svg)
 
 Até hoje, sempre que a chuva passa e o sol aparece, o arco-íris surge no céu para lembrar a promessa de Deus.
+
+## Perguntas
+
+P: O que Deus pediu para Noé construir?
+R: Um barco bem grande, a arca.
+
+P: Como os animais entraram na arca?
+R: De dois em dois, um macho e uma fêmea.
+
+P: Por quantos dias e noites choveu?
+R: Quarenta dias e quarenta noites.
+
+P: O que a pombinha trouxe no bico na segunda vez?
+R: Uma folhinha de oliveira.
+
+P: Qual foi o sinal da promessa de Deus no céu?
+R: O arco-íris.

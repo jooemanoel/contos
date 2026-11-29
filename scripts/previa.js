@@ -28,6 +28,11 @@ function conto(c, nomeCategoria) {
   <p class="resumo">${esc(c.resumo)}</p>
   ${notas}
   ${c.blocos.map(bloco).join("\n  ")}
+  ${
+    c.perguntas.length
+      ? `<h3>Vamos ver se você lembra?</h3><ol class="perguntas">${c.perguntas.map((q) => `<li>${esc(q.pergunta)}<details><summary>Ver resposta</summary>${esc(q.resposta)}</details></li>`).join("")}</ol>`
+      : `<p class="pendente">Sem perguntas</p>`
+  }
 </article>`;
 }
 
@@ -62,6 +67,8 @@ const html = `<!doctype html>
   .ok { color: #1f7a3f; font-weight: 700; } .pendente { color: #b3261e; font-weight: 700; }
   .notas { font-size: 15px; background: #fff4d6; color: #5a4300; border-radius: 8px; padding: 8px 12px; }
   body.maiusculas article p:not(.meta):not(.resumo), body.maiusculas h2 { text-transform: uppercase; }
+  .perguntas li { margin: 10px 0; } details { font-size: 17px; color: var(--suave); } summary { cursor: pointer; color: #b4532a; }
+  .perguntas li { margin: 10px 0; } details { font-size: 17px; color: var(--suave); } summary { cursor: pointer; color: #b4532a; }
   .controles { position: sticky; top: 0; background: var(--fundo); padding: 8px 16px; border-bottom: 1px solid #8884; font-size: 15px; display: flex; gap: 8px; flex-wrap: wrap; }
 </style></head>
 <body>

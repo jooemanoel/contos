@@ -67,3 +67,20 @@ Hamã ficou branco como papel. O rei tirou dele o cargo e o anel de poder e o ma
 O povo judeu fez uma grande festa, com comida, presentes e alegria. E, até hoje, essa festa é lembrada todos os anos, com o nome de Purim.
 
 Ester mostrou que coragem não é não sentir medo. É fazer o que é certo, mesmo com as pernas tremendo.
+
+## Perguntas
+
+P: Quem criou Ester?
+R: O primo, Mardoqueu.
+
+P: Quem fez o plano malvado contra o povo judeu?
+R: Hamã.
+
+P: Por que Ester tinha medo de ir falar com o rei?
+R: Ninguém podia entrar na sala do rei sem ser chamado.
+
+P: O que o rei fez quando viu Ester?
+R: Estendeu o cetro de ouro.
+
+P: Como se chama a festa que lembra essa história?
+R: Purim.

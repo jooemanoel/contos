@@ -79,3 +79,20 @@ A flor deu sementes. Parafuso plantou as sementes em outros vasos. Os outros rob
 Parafuso continuou apertando parafusos, tuc, tuc, tuc. Mas, de vez em quando, ele parava e ia olhar as suas plantas. Porque ele tinha aprendido uma coisa importante:
 
 Nem tudo que é bom acontece rápido. Algumas coisas precisam de tempo, de cuidado e de um pouquinho de sol.
+
+## Perguntas
+
+P: Como se chamava o robô?
+R: Parafuso.
+
+P: Qual era o trabalho dele na fábrica?
+R: Apertar parafusos.
+
+P: Quem deixou a semente cair na mesa dele?
+R: Um passarinho.
+
+P: O que Parafuso precisou fazer para a semente crescer?
+R: Esperar, regando e deixando no sol.
+
+P: De que cor era a flor que nasceu?
+R: Amarela.

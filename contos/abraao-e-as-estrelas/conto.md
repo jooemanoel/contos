@@ -60,3 +60,20 @@ Abraão e Sara ficaram tão felizes que deram ao filho o nome de Isaque, que que
 Isaque cresceu e teve filhos, que tiveram filhos, que tiveram filhos... E, como Deus tinha prometido, a família de Abraão ficou enorme, um povo inteiro.
 
 Por isso, quando você olhar para o céu à noite, lembre-se de Abraão: ele esperou muito tempo, mas nunca deixou de acreditar. E Deus cumpriu a promessa.
+
+## Perguntas
+
+P: Qual era o nome da esposa de Abraão?
+R: Sara.
+
+P: O que Deus pediu para Abraão contar no céu?
+R: As estrelas.
+
+P: Do tamanho de quê Deus disse que seria a família de Abraão?
+R: Tão numerosa quanto as estrelas do céu.
+
+P: Por que Sara riu quando ouviu os viajantes?
+R: Porque achava que era velha demais para ter um bebê.
+
+P: Que nome eles deram ao filho, e o que quer dizer?
+R: Isaque, que quer dizer riso.

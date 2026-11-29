@@ -54,3 +54,20 @@ Cora recebia os visitantes na sua casa, oferecia um docinho e contava histórias
 Ela dizia que nunca é tarde para começar. E provou isso.
 
 Hoje, a casa velha da ponte virou um museu. E quem passa por lá ainda pode ver o tacho de cobre e os cadernos da doceira que virou poeta.
+
+## Perguntas
+
+P: O que Cora Coralina fazia para vender?
+R: Doces.
+
+P: Onde ficava a casa dela?
+R: Na beira de uma ponte, sobre o rio Vermelho, em Goiás.
+
+P: Onde Cora guardava os poemas?
+R: Em cadernos, numa gaveta.
+
+P: Com quantos anos ela publicou o primeiro livro?
+R: Setenta e cinco.
+
+P: Qual poeta famoso elogiou Cora?
+R: Carlos Drummond de Andrade.

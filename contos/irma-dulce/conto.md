@@ -56,3 +56,20 @@ Irmã Dulce dormia pouquíssimo. Durante trinta anos, dormiu sentada numa cadeir
 As pessoas a chamavam de "o anjo bom da Bahia". E, muitos anos depois, ela foi declarada santa: Santa Dulce dos Pobres.
 
 Ela costumava dizer que o importante é fazer a caridade, não falar dela. E mostrou que até um galinheiro pode virar um lugar de amor.
+
+## Perguntas
+
+P: Em que cidade Irmã Dulce viveu?
+R: Salvador, na Bahia.
+
+P: O que Irmã Dulce pediu emprestado à madre?
+R: O galinheiro do convento.
+
+P: Quantos doentes ficaram no galinheiro no primeiro dia?
+R: Setenta.
+
+P: Em que o galinheiro se transformou?
+R: Num hospital enorme.
+
+P: Qual apelido as pessoas deram a ela?
+R: O anjo bom da Bahia.

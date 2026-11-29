@@ -66,3 +66,20 @@ Daquele ano em diante, todo São João, o boi Estrela vai para a vila, e o povo 
 E é assim até hoje, em muitas cidades do Brasil. Quando chega junho, as pessoas se vestem, tocam, cantam e dançam o Bumba meu boi, para comemorar o boi que acordou com a música.
 
 — Ê, bumba, meu boi!
+
+## Perguntas
+
+P: Como se chamava o boi?
+R: Estrela.
+
+P: Quem cuidava do boi?
+R: Pai Francisco.
+
+P: Por que o boi caiu deitado na festa?
+R: Comeu demais e dançou demais.
+
+P: O que o pajé disse que o boi precisava para acordar?
+R: Música.
+
+P: Em que mês acontece a festa do Bumba meu boi?
+R: Em junho, no São João.

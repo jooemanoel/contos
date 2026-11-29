@@ -76,3 +76,20 @@ Naquela noite, Tiago chegou em casa correndo para contar tudo à mãe.
 — Mãe, o meu lanche deu para cinco mil pessoas!
 
 Às vezes, a gente acha que o que tem é pouco demais para ajudar. Mas, quando a gente oferece com o coração, Deus pode fazer coisas enormes com coisas pequenininhas.
+
+## Perguntas
+
+P: Qual era o nome do menino?
+R: Tiago.
+
+P: O que tinha no lanche dele?
+R: Cinco pães e dois peixinhos.
+
+P: Quantas pessoas estavam lá?
+R: Mais de cinco mil.
+
+P: O que aconteceu quando Jesus partiu os pães e os peixes?
+R: Eles não acabavam, e todos comeram.
+
+P: Quantos cestos sobraram?
+R: Doze.

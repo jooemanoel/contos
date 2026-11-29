@@ -62,3 +62,20 @@ Jesus disse:
 Zaqueu continuou baixinho. Mas, a partir daquele dia, ninguém mais atravessava a rua quando ele passava. Agora ele tinha muitos amigos.
 
 Porque o tamanho que importa é o do coração.
+
+## Perguntas
+
+P: Qual era o trabalho de Zaqueu?
+R: Cobrador de impostos.
+
+P: Por que Zaqueu não conseguia ver Jesus?
+R: Porque era baixinho e a multidão era grande.
+
+P: Onde Zaqueu subiu?
+R: Numa árvore, um sicômoro.
+
+P: O que Jesus disse a Zaqueu?
+R: Que precisava ficar na casa dele.
+
+P: O que Zaqueu fez com o dinheiro que tinha cobrado a mais?
+R: Devolveu quatro vezes mais.

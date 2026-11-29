@@ -64,3 +64,20 @@ E Deus, que é cheio de amor, perdoou a cidade.
 Jonas ficou um pouco emburrado, porque achava que Nínive não merecia perdão. Mas Deus explicou a ele, com paciência, que gostava de todas aquelas pessoas, até das crianças pequenas e dos animais da cidade.
 
 Assim, Jonas aprendeu duas coisas: que não adianta fugir de Deus, e que Deus sempre dá uma nova chance a quem se arrepende. Inclusive a ele mesmo.
+
+## Perguntas
+
+P: Para qual cidade Deus mandou Jonas ir?
+R: Nínive.
+
+P: O que Jonas fez em vez de obedecer?
+R: Entrou num navio para ir para bem longe.
+
+P: O que aconteceu no meio do mar?
+R: Uma tempestade terrível.
+
+P: Quanto tempo Jonas ficou dentro do peixe?
+R: Três dias e três noites.
+
+P: O que o povo de Nínive fez quando ouviu Jonas?
+R: Ficou arrependido e passou a ser bondoso.

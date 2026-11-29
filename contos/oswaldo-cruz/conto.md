@@ -53,3 +53,20 @@ E os resultados vieram. Em poucos anos, a febre amarela praticamente desapareceu
 Oswaldo Cruz ganhou prêmios em outros países e ficou famoso no mundo inteiro. O laboratório onde ele trabalhava, em Manguinhos, no Rio, cresceu e virou a Fundação Oswaldo Cruz, que até hoje faz pesquisas e vacinas para todo o Brasil.
 
 E a lição dele vale até hoje: quando você vir um vasinho com água parada, esvazie. Um gesto pequeno pode proteger muita gente.
+
+## Perguntas
+
+P: Que doença deixava a pele amarelada?
+R: A febre amarela.
+
+P: Como a febre amarela passava de uma pessoa para outra?
+R: Pela picada de um mosquito.
+
+P: O que faziam as brigadas mata-mosquitos?
+R: Acabavam com a água parada, onde os mosquitos colocam ovos.
+
+P: O que o governo pagava para combater a peste?
+R: Um dinheirinho por cada rato capturado.
+
+P: O que você pode fazer para ajudar, como Oswaldo Cruz ensinou?
+R: Esvaziar vasos com água parada.

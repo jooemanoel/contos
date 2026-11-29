@@ -83,3 +83,20 @@ O rio foi ficando mais limpo. Os peixes voltaram. As tartarugas tomavam sol nas 
 E, quando o sol se punha, Jaci sentava na escada da casa e escutava, lá longe, o canto da Iara. Agora era um canto alegre.
 
 Ela nunca seguiu o canto. Mas sempre acenava para o rio.
+
+## Perguntas
+
+P: Onde a Jaci morava?
+R: Numa casinha de palafitas na beira de um rio, na Amazônia.
+
+P: Como é a Iara?
+R: Metade moça e metade peixe, de cabelos compridos.
+
+P: Por que a Jaci não seguiu o canto da Iara?
+R: Porque a avó tinha ensinado, e ela queria voltar para casa.
+
+P: Por que o rio estava doente?
+R: Por causa do lixo que jogavam na água.
+
+P: O que a Jaci e a avó passaram a fazer?
+R: Recolher o lixo do rio de canoa.

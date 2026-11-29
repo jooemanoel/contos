@@ -75,3 +75,20 @@ Lia voltou para a cama. Antes de fechar os olhos, olhou pela janela. E lá estav
 E a estrelinha piscou três vezes, que, na língua das estrelas, quer dizer: boa noite, amiga.
 
 Lia sorriu, puxou o cobertor e dormiu.
+
+## Perguntas
+
+P: Onde a estrelinha caiu?
+R: No quintal da Lia.
+
+P: Por que a estrelinha caiu do céu?
+R: Escorregou demais brincando nas nuvens.
+
+P: O que a Lia tentou primeiro para levar a estrelinha de volta?
+R: Subir na árvore e soltar um balão.
+
+P: O que a coruja ensinou?
+R: Que as estrelas voltam para o céu brilhando.
+
+P: O que fez a estrelinha brilhar forte?
+R: A canção de ninar que a Lia cantou.

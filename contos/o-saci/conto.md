@@ -83,3 +83,20 @@ Mas, de vez em quando, a crina dos cavalos ainda amanhecia com um ou outro nozin
 — Ah, isso aí ele não consegue deixar de fazer — riu a vó Dita. — Saci é Saci.
 
 Quando as férias acabaram e Tonico voltou para a cidade, ele olhou pela janela do ônibus. E, lá longe, perto do bambuzal, viu um redemoinho pequenininho girando, como quem acena tchau.
+
+## Perguntas
+
+P: Quantas pernas tem o Saci?
+R: Uma perna só.
+
+P: O que o Saci usa na cabeça?
+R: Um gorrinho vermelho.
+
+P: O que o Saci pegou do Tonico?
+R: O boné dele.
+
+P: Por que o Tonico foi para o outro lado do riacho?
+R: Porque o Saci não consegue atravessar água corrente.
+
+P: Qual presente o Tonico prometeu deixar para o Saci?
+R: Pipoca.

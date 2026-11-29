@@ -64,3 +64,20 @@ Rondon ainda criou um serviço do governo para proteger os povos indígenas, e p
 Por isso, um estado inteiro do Brasil recebeu o nome dele: Rondônia.
 
 E a frase que ele ensinou aos seus homens continua valendo até hoje: dá para fazer coisas muito difíceis sem machucar ninguém.
+
+## Perguntas
+
+P: O que era o telégrafo?
+R: Um fio comprido que levava mensagens de um lugar a outro num instante.
+
+P: Qual era o trabalho do grupo de Rondon na floresta?
+R: Levar o fio do telégrafo pelo meio da mata, levantando postes.
+
+P: Qual foi a ordem famosa que Rondon deu aos seus homens?
+R: Morrer, se preciso for. Matar, nunca!
+
+P: Como Rondon fazia amizade com os povos indígenas?
+R: Deixava presentes pendurados nos galhos das árvores.
+
+P: Qual estado do Brasil tem o nome dele?
+R: Rondônia.

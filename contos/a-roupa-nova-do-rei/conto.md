@@ -74,3 +74,20 @@ Os dois tecelões já tinham fugido com o ouro.
 Daquele dia em diante, o rei passou menos tempo diante do espelho. E mandou chamar o menino ao palácio para lhe dar um presente.
 
 — Você foi a única pessoa corajosa o bastante para dizer a verdade — disse o rei. — E a verdade vale mais do que qualquer roupa.
+
+## Perguntas
+
+P: Do que o rei mais gostava?
+R: De roupas.
+
+P: O que os tecelões diziam sobre o tecido?
+R: Que ficava invisível para quem fosse bobo.
+
+P: Por que o rei e os ministros fingiam ver o tecido?
+R: Para não parecerem bobos.
+
+P: Quem disse a verdade no desfile?
+R: Um menino, nos ombros do pai.
+
+P: O que o menino gritou?
+R: O rei está de ceroulas!

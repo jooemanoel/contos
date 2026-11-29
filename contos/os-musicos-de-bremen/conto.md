@@ -86,3 +86,20 @@ Mais tarde, um dos ladrões voltou, devagarinho, para espiar. Mas, no escuro, o 
 O ladrão fugiu e contou aos outros que a casa estava cheia de monstros. Eles nunca mais voltaram.
 
 E os músicos de Bremen? Eles gostaram tanto da casinha que nunca chegaram a Bremen. Ficaram morando ali, juntos, e todas as noites faziam um show para as estrelas.
+
+## Perguntas
+
+P: Quais eram os quatro bichos amigos?
+R: Um burro, um cachorro, um gato e um galo.
+
+P: Para qual cidade eles queriam ir?
+R: Bremen.
+
+P: O que eles queriam ser lá?
+R: Músicos.
+
+P: Como eles espantaram os ladrões?
+R: Subiram um nas costas do outro e cantaram todos juntos na janela.
+
+P: Eles chegaram a Bremen?
+R: Não. Ficaram morando na casinha.

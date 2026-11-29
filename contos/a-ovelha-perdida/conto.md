@@ -66,3 +66,20 @@ Quando chegou, chamou os vizinhos e os amigos:
 ***
 
 Jesus contou essa história para que as pessoas entendessem como Deus ama cada um dos seus filhos. Ninguém é pequeno demais, nem esquecido. E, quando alguém se perde, Deus vai atrás, chamando pelo nome, até encontrar.
+
+## Perguntas
+
+P: Quantas ovelhas o pastor tinha?
+R: Cem.
+
+P: Como se chamava a ovelhinha que se perdeu?
+R: Fofinha.
+
+P: Por que a Fofinha se perdeu?
+R: Foi atrás de uma borboleta amarela.
+
+P: Onde o pastor encontrou a Fofinha?
+R: Presa num arbusto cheio de espinhos.
+
+P: Como o pastor levou a ovelhinha para casa?
+R: Nos ombros, bem quentinha.

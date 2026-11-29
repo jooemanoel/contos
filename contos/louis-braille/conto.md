@@ -44,3 +44,20 @@ Os pontinhos eram tão pequenos que cabiam inteiros debaixo da ponta de um dedo.
 No começo, alguns professores não quiseram usar a invenção de um aluno. Mas os alunos continuaram usando escondido, porque funcionava. Anos depois, o sistema foi adotado no mundo inteiro e ganhou o nome do seu inventor: braile.
 
 Hoje, milhões de pessoas cegas leem livros, rótulos de remédio, botões de elevador e cardápios com a ponta dos dedos. Procure: na próxima vez que você entrar num elevador, talvez veja uns pontinhos ao lado dos números. É o presente que um menino de quinze anos deu ao mundo.
+
+## Perguntas
+
+P: Como Louis machucou o olho?
+R: Com uma ferramenta pontuda da oficina do pai.
+
+P: Como eram os livros da escola para cegos?
+R: Enormes, com letras grandes em relevo e muito pesados.
+
+P: Quem criou a escrita noturna, para os soldados?
+R: O capitão Charles Barbier.
+
+P: Quantos pontinhos tem o sistema que Louis criou?
+R: Seis.
+
+P: Quantos anos Louis tinha quando inventou o braile?
+R: Quinze.

@@ -51,3 +51,20 @@ Marie também usou a ciência para ajudar as pessoas. Quando houve uma guerra, e
 A menina que não podia entrar na universidade se tornou uma das maiores cientistas da história. E a filha dela, Irène, também ganhou um Prêmio Nobel.
 
 Marie dizia que não devemos ter medo das coisas difíceis, só precisamos entendê-las melhor. E foi isso que ela fez a vida inteira.
+
+## Perguntas
+
+P: Em que país Maria nasceu?
+R: Polônia.
+
+P: Por que Maria não podia estudar na universidade?
+R: Porque a universidade não aceitava meninas.
+
+P: Para qual cidade Maria foi estudar?
+R: Paris.
+
+P: Que nomes ela deu aos materiais que descobriu?
+R: Polônio e rádio.
+
+P: Quantos prêmios Nobel Marie Curie ganhou?
+R: Dois.

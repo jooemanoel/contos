@@ -86,6 +86,27 @@ function lerBlocos(corpo, lerSvg) {
   return blocos;
 }
 
+/**
+ * Separa a seção final "## Perguntas" do corpo. Cada pergunta é um trecho com duas linhas:
+ *   P: pergunta
+ *   R: resposta
+ * Devolve { texto, perguntas } (texto = corpo sem a seção).
+ */
+function lerPerguntas(corpo) {
+  const m = /(^|\r?\n)## Perguntas[ \t]*\r?\n/.exec(corpo);
+  if (!m) return { texto: corpo, perguntas: [] };
+  const texto = corpo.slice(0, m.index);
+  const perguntas = [];
+  for (const trecho of corpo.slice(m.index + m[0].length).split(/\r?\n\s*\r?\n/)) {
+    const t = trecho.trim();
+    if (!t) continue;
+    const pr = /^P:\s*(.+?)\s*\r?\n\s*R:\s*(.+?)\s*$/s.exec(t);
+    if (!pr) throw new Error(`pergunta fora do formato "P: ... / R: ...": "${t.slice(0, 60)}..."`);
+    perguntas.push({ pergunta: pr[1].replace(/\s*\r?\n\s*/g, " "), resposta: pr[2].replace(/\s*\r?\n\s*/g, " ") });
+  }
+  return { texto, perguntas };
+}
+
 function contarPalavras(blocos) {
   return blocos
     .filter((b) => b.tipo === "paragrafo" || b.tipo === "subtitulo")
@@ -111,7 +132,13 @@ function lerConto(pasta, idsCategorias) {
     return svg;
   };
 
-  const blocos = lerBlocos(corpo, lerSvg);
+  let separado;
+  try {
+    separado = lerPerguntas(corpo);
+  } catch (e) {
+    throw new Error(`${id}: ${e.message}`);
+  }
+  const blocos = lerBlocos(separado.texto, lerSvg);
   if (!blocos.some((b) => b.tipo === "paragrafo")) throw new Error(`${id}: o conto está sem texto`);
   const palavras = contarPalavras(blocos);
   return {
@@ -127,6 +154,7 @@ function lerConto(pasta, idsCategorias) {
     minutos: Math.max(1, Math.round(palavras / PALAVRAS_POR_MINUTO)),
     capa: lerSvg(dados.capa),
     blocos,
+    perguntas: separado.perguntas,
     revisado: dados.revisado === "sim",
     notas: Array.isArray(dados.notas) ? dados.notas : dados.notas ? [dados.notas] : [],
   };
@@ -186,7 +214,7 @@ function publicar(biblioteca, pasta = PASTA_PUBLICACAO) {
   return catalogo;
 }
 
-module.exports = { lerCabecalho, limparSvg, conferirSvg, lerBlocos, lerConto, lerTodos, lerCategorias, montarBiblioteca, publicar, comparar };
+module.exports = { lerCabecalho, limparSvg, conferirSvg, lerBlocos, lerPerguntas, lerConto, lerTodos, lerCategorias, montarBiblioteca, publicar, comparar };
 
 if (require.main === module) {
   const args = process.argv.slice(2);

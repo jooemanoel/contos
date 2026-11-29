@@ -55,3 +55,20 @@ Luiz Gama não chegou a ver o fim da escravidão no Brasil, que aconteceu em 188
 Mais de cem anos depois, os advogados do Brasil o reconheceram oficialmente como um deles.
 
 O menino que foi vendido aos dez anos virou o homem que devolveu a liberdade a centenas de pessoas. Tudo começou quando ele aprendeu a ler.
+
+## Perguntas
+
+P: Luiz Gama nasceu livre ou escravo?
+R: Nasceu livre.
+
+P: Quantos anos ele tinha quando foi vendido?
+R: Dez anos.
+
+P: Quem ensinou Luiz a ler?
+R: Um estudante que se hospedou na casa.
+
+P: O que Luiz fazia nos tribunais?
+R: Defendia pessoas escravizadas para que ficassem livres.
+
+P: Quantas pessoas ele ajudou a libertar?
+R: Mais de quinhentas.

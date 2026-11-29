@@ -77,3 +77,20 @@ Zé e Juca nunca mais entraram na mata para destruir. Viraram os melhores amigos
 E, quando alguém pergunta se o Curupira existe, eles respondem:
 
 — Respeite a mata, e você nunca vai precisar descobrir.
+
+## Perguntas
+
+P: Como são os pés do Curupira?
+R: Virados para trás.
+
+P: O que o Curupira protege?
+R: A mata, as árvores, os rios e os bichos.
+
+P: Por que os caçadores se perderam seguindo as pegadas?
+R: Porque os pés do Curupira são virados para trás, e as pegadas apontavam o caminho errado.
+
+P: Quem foi buscar os caçadores com uma tocha?
+R: A menina Cauã.
+
+P: Que presente os caçadores deixaram para o Curupira?
+R: Um pedaço de rapadura.
