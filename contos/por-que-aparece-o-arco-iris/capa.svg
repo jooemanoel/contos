@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Um arco-íris no céu depois da chuva, entre uma nuvem e o sol</title>
+<path d="M30 250 A170 170 0 0 1 370 250 M39 250 A161 161 0 0 1 361 250 M48 250 A152 152 0 0 1 352 250 M57 250 A143 143 0 0 1 343 250 M66 250 A134 134 0 0 1 334 250 M75 250 A125 125 0 0 1 325 250 M84 250 A116 116 0 0 1 316 250"/>
+<g transform="translate(70 120) scale(1.6)"><path d="M0 0 q-14 0 -12 -12 q2 -12 16 -10 q4 -14 20 -12 q14 2 14 14 q14 -2 14 10 q0 10 -12 10 Z" fill="#FFFFFF"/></g>
+<circle cx="340" cy="60" r="18"/><path d="M340 32 v-7 M340 88 v7 M312 60 h-7 M368 60 h7 M320 40 l-5 -5 M360 40 l5 -5 M320 80 l-5 5 M360 80 l5 5"/>
+<path d="M0 250 Q200 250 400 250"/>
+<g transform="translate(330 252) scale(0.6)"><path d="M-50 0 V-64 H50 V0 Z" fill="#FFFFFF"/><path d="M-62 -60 L0 -104 L62 -60 Z" fill="#FFFFFF"/><path d="M-12 0 V-36 H12 V0 M-38 -50 h18 v16 h-18 Z M20 -50 h18 v16 h-18 Z M-29 -50 v16 M29 -50 v16"/></g>
+</svg>

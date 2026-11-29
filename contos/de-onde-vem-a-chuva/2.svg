@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O ciclo da água: o sol esquentando o mar, o vapor subindo, a nuvem e a chuva caindo no rio</title>
+<circle cx="50" cy="46" r="18"/><path d="M50 18 v-7 M50 74 v7 M22 46 h-7 M78 46 h7 M30 26 l-5 -5 M70 26 l5 -5 M30 66 l-5 5 M70 66 l5 5"/>
+<g transform="translate(250 70) scale(2)"><path d="M0 0 q-14 0 -12 -12 q2 -12 16 -10 q4 -14 20 -12 q14 2 14 14 q14 -2 14 10 q0 10 -12 10 Z" fill="#FFFFFF"/></g>
+<path d="M120 200 q-6 -30 0 -60 M150 200 q6 -30 0 -60 M180 200 q-6 -30 0 -60" stroke-dasharray="3 6"/>
+<path d="M150 130 l-6 8 M150 130 l6 8"/>
+<path d="M250 90 l-4 12 M266 98 l-4 12 M282 106 l-4 12 M298 90 l-4 12 M314 98 l-4 12 M330 106 l-4 12 M346 90 l-4 12 M258 118 l-4 12 M274 128 l-4 12 M290 118 l-4 12 M306 128 l-4 12 M322 118 l-4 12 M338 128 l-4 12 "/>
+<path d="M0 220 q25 -8 50 0 q25 8 50 0 q25 -8 50 0 q25 8 50 0"/>
+<path d="M200 220 L260 180 L310 210 L360 170 L400 190"/>
+<path d="M330 190 q-20 20 -60 26 q-30 4 -50 4" stroke-dasharray="4 4"/>
+</svg>

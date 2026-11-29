@@ -87,6 +87,17 @@ R: Cinco pedrinhas lisas.
 - Repetições e ritmo ajudam ("bufou, soprou e...").
 - Violência: o perigo existe, mas sem sangue, morte detalhada ou crueldade. O vilão pode fugir, cair, ir embora ou mudar.
 
+### Contos educativos
+
+Valem para as categorias `animais` (Bichos de verdade), `ciencia` (Como funciona) e `convivencia` (Convivência).
+
+- Continua sendo **uma história com personagens**; a informação aparece na conversa e na trama, não como texto de enciclopédia.
+- **Personagens fixos por categoria:** Lia e o vô Bento (bichos), Caio e a tia Rosa (ciência). Na convivência, a turma da professora Clara (Pedro, Joana, Miguel) e outros personagens de cada conto.
+- **Fatos conferíveis**, com a fonte nas `notas` (Butantan, Ministério da Saúde, Fiocruz). Simplificações (o motor "empurra e puxa") são ditas nas `notas`.
+- **Segurança:** quando houver risco (picada, tomada, fogão, desconhecidos), o conto mostra o cuidado certo e que **a criança chama um adulto**. Em emergência, o telefone é o 192. Tom calmo, sem medo exagerado do bicho.
+- **Convivência:** situações do dia a dia da criança, sem discurso político e sem culpa. O final mostra algo ao alcance da criança (cumprimentar, dividir com discrição, perguntar antes de ajudar) e deixa para os adultos o que é dos adultos.
+- Nas 5 perguntas, ao menos uma do tipo "o que fazer se...", quando o tema pedir.
+
 ### Direitos autorais
 
 - **Sempre recontar com palavras próprias.** Os contos clássicos (Grimm, Andersen, Perrault, Esopo, La Fontaine) e as lendas do folclore são de domínio público; as traduções e adaptações publicadas, não.

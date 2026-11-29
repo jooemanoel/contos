@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O vô Bento e Lia varrendo o quintal e guardando os tijolos, com a bota pendurada de cabeça para baixo</title>
+<circle cx="60" cy="44" r="16"/><path d="M60 18 v-7 M60 70 v7 M34 44 h-7 M86 44 h7 M42 26 l-5 -5 M78 26 l5 -5 M42 62 l-5 5 M78 62 l5 5"/>
+<path d="M0 238 Q200 238 400 238"/>
+<path d="M300 238 V80 M380 238 V80 M300 100 H390"/>
+<g transform="translate(330 142) rotate(180) scale(0.8)"><path d="M-10 -50 h20 v38 l18 4 q6 2 6 8 H-10 Z" fill="#FFFFFF"/></g><path d="M330 100 v-6"/>
+<g transform="translate(130 240)"><path d="M-7 -46 L-8 0 M7 -46 L8 0 M-14 1 h8 M6 1 h8"/><path d="M-16 -96 L-18 -46 L18 -46 L16 -96 Z" fill="#FFFFFF"/><path d="M-14 -90 Q-24 -72 -22 -56 M14 -90 Q30 -86 42 -82"/><circle cx="44" cy="-82" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><path d="M-13 -118 q-5 4 -2 12 M13 -118 q5 4 2 12"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-3 -105 h6"/><circle cx="-5.384615384615384" cy="-112" r="4"/><circle cx="5.384615384615384" cy="-112" r="4"/><path d="M-8 -105 q4 -3 8 0 q4 -3 8 0"/></g>
+<g transform="translate(168 218) rotate(20)"><path d="M0 0 V-80"/><path d="M-10 0 L-14 22 H14 L10 0 Z" fill="#FFFFFF"/><path d="M-8 6 l-2 14 M0 6 v14 M8 6 l2 14"/></g>
+<g transform="translate(230 240)"><path d="M-12 1 h8 M4 1 h8"/><path d="M-8 -66 L-20 -4 L20 -4 L8 -66 Z" fill="#FFFFFF"/><path d="M-10 -60 Q-20 -42 -18 -26 M10 -60 Q26 -56 38 -52"/><circle cx="40" cy="-52" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-90" r="12" fill="#FFFFFF"/><path d="M-12 -92 Q-10 -104 0 -103 Q10 -104 12 -92 M-12 -92 q-8 10 -6 22 M12 -92 q8 10 6 22"/><circle cx="-18" cy="-70" r="2.5" fill="#FFFFFF"/><circle cx="18" cy="-70" r="2.5" fill="#FFFFFF"/><circle cx="-4.615384615384615" cy="-90" r="1.6" fill="currentColor"/><circle cx="4.615384615384615" cy="-90" r="1.6" fill="currentColor"/><path d="M-4 -84 q4 4 8 0"/></g>
+<path d="M256 238 h30 v-10 h-30 Z" fill="#FFFFFF"/><path d="M264 228 h30 v-10 h-30 Z" fill="#FFFFFF"/><path d="M256 218 h30 v-10 h-30 Z" fill="#FFFFFF"/><path d="M2900 238 h30 v-10 h-30 Z" fill="#FFFFFF"/>
+</svg>

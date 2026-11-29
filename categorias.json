@@ -4,5 +4,8 @@
   { "id": "fadas", "nome": "Contos de fadas", "descricao": "Os contos clássicos, recontados" },
   { "id": "fabulas", "nome": "Fábulas", "descricao": "Bichos que ensinam alguma coisa" },
   { "id": "folclore", "nome": "Folclore brasileiro", "descricao": "Lendas e personagens do Brasil" },
-  { "id": "ficcao", "nome": "Ficção", "descricao": "Histórias inventadas, novinhas" }
+  { "id": "ficcao", "nome": "Ficção", "descricao": "Histórias inventadas, novinhas" },
+  { "id": "animais", "nome": "Bichos de verdade", "descricao": "Como os bichos são, o que fazem e os cuidados com eles" },
+  { "id": "ciencia", "nome": "Como funciona", "descricao": "Como funcionam as coisas do dia a dia e da natureza" },
+  { "id": "convivencia", "nome": "Convivência", "descricao": "Educação, respeito e as diferenças entre as pessoas" }
 ]

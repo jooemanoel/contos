@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>A crisálida aberta no galho e a borboleta já voando para as flores</title>
+<path d="M20 40 H180"/><path d="M40 30 v20 M100 30 v20 M160 30 v20"/>
+<g transform="translate(100 40) scale(1.6)"><path d="M0 0 v8"/><path d="M0 8 Q10 16 6 34 Q2 46 0 48 Q-2 46 -6 34 Q-10 16 0 8 Z" fill="#FFFFFF"/><path d="M-4 20 q4 2 8 0 M-5 30 q5 2 10 0"/></g>
+<path d="M94 110 l-4 10 M106 110 l4 10"/>
+<g transform="translate(220 110) scale(1.8)"><path d="M0 0 Q-24 -30 -30 -12 Q-30 2 0 2 Z M0 0 Q24 -30 30 -12 Q30 2 0 2 Z M0 2 Q-20 22 -12 24 Q-4 24 0 4 Z M0 2 Q20 22 12 24 Q4 24 0 4 Z" fill="#FFFFFF"/><path d="M0 -6 v26" stroke-width="3.5"/><path d="M0 -6 q-4 -10 -8 -12 M0 -6 q4 -10 8 -12"/><circle cx="-16" cy="-12" r="3"/><circle cx="16" cy="-12" r="3"/></g>
+<path d="M140 100 q30 -20 50 0" stroke-dasharray="3 6"/>
+<path d="M0 240 Q200 240 400 240"/>
+<g transform="translate(300 240) scale(1.4)"><path d="M0 0 V-22 M0 -10 q8 -6 12 -2 q-6 6 -12 2"/><circle cx="-6" cy="-30" r="4" fill="#FFFFFF"/><circle cx="6" cy="-30" r="4" fill="#FFFFFF"/><circle cx="-4" cy="-37" r="4" fill="#FFFFFF"/><circle cx="4" cy="-37" r="4" fill="#FFFFFF"/><circle cx="0" cy="-32" r="3.5" fill="#FFFFFF"/></g><g transform="translate(350 240)"><path d="M0 0 V-22 M0 -10 q8 -6 12 -2 q-6 6 -12 2"/><circle cx="-6" cy="-30" r="4" fill="#FFFFFF"/><circle cx="6" cy="-30" r="4" fill="#FFFFFF"/><circle cx="-4" cy="-37" r="4" fill="#FFFFFF"/><circle cx="4" cy="-37" r="4" fill="#FFFFFF"/><circle cx="0" cy="-32" r="3.5" fill="#FFFFFF"/></g><g transform="translate(260 240) scale(0.9)"><path d="M0 0 V-22 M0 -10 q8 -6 12 -2 q-6 6 -12 2"/><circle cx="-6" cy="-30" r="4" fill="#FFFFFF"/><circle cx="6" cy="-30" r="4" fill="#FFFFFF"/><circle cx="-4" cy="-37" r="4" fill="#FFFFFF"/><circle cx="4" cy="-37" r="4" fill="#FFFFFF"/><circle cx="0" cy="-32" r="3.5" fill="#FFFFFF"/></g>
+</svg>
