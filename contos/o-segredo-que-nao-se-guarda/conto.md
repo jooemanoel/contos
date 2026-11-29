@@ -4,7 +4,7 @@ categoria: convivencia
 idade: 4+
 resumo: A professora Clara ensina a diferença entre surpresa e segredo ruim, as regras do corpo e a mão da confiança. Pedro descobre que contar para um adulto é um ato de coragem.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Tema — prevenção de violência contra a criança, no formato usado em programas escolares de autoproteção, sem nenhuma cena de abuso. Mensagens — surpresa é boa e tem hora para acabar, segredo que deixa triste, com medo ou confuso deve ser contado; as partes cobertas pela roupa de banho são íntimas e ninguém pode tocar, pedir para ver ou mostrar as suas, a não ser para cuidar da saúde e da higiene, com um adulto de confiança junto; se acontecer, a culpa nunca é da criança; contar a um adulto de confiança e, se ele não ajudar, contar a outro (a "mão da confiança", com cinco adultos).
   - O "segredo ruim" do Pedro é leve de propósito (um primo mais velho que o ameaça para esconder uma travessura), para a criança entender a ideia sem medo. Canais para os adultos — Disque 100 e o Conselho Tutelar (citados só nas notas).

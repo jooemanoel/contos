@@ -4,7 +4,7 @@ categoria: animais
 idade: 5+
 resumo: No paiol do sítio, Lia encontra morcegos dormindo de cabeça para baixo. O vô Bento conta como eles enxergam com os ouvidos e por que nunca se pega um morcego.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — o morcego é um mamífero (mama quando filhote) e o único que voa de verdade; as asas são as mãos, com uma pele esticada entre dedos compridos; dorme de dia, pendurado de cabeça para baixo, e sai à noite; muitos se orientam pela ecolocalização (soltam sons muito agudos e escutam o eco); a maioria come insetos ou frutas, e eles espalham sementes e polinizam flores; só três espécies se alimentam de sangue, quase sempre de animais.
   - Cuidados — morcegos podem transmitir raiva; nunca pegar um morcego, ainda mais se estiver caído no chão ou voando de dia; avisar um adulto, que chama o serviço de controle de zoonoses da cidade; se alguém for mordido ou arranhado — lavar bem com água e sabão e ir logo ao posto de saúde (pode precisar de vacina).

@@ -4,7 +4,7 @@ categoria: ciencia
 idade: 5+
 resumo: O vaso do banheiro entope, e Caio quer saber para onde vai tudo o que desce pelo cano. A tia Rosa conta a viagem da água suja até ela ficar limpa de novo.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — a água usada da casa (vaso, pia, chuveiro, tanque) vai pelos canos até a rede de esgoto, embaixo da rua, e daí para uma estação de tratamento; lá, grades tiram o lixo grosso, a areia se deposita, e bactérias consomem a sujeira; a água tratada volta para o rio. A água da chuva vai por outro caminho (bueiros e galerias), e lixo na rua entope os bueiros e ajuda a causar alagamentos. Nem todo lugar do Brasil tem esgoto tratado.
   - O que não vai no vaso — cotonete, fio dental, fralda, absorvente, lenço umedecido, cabelo, brinquedo e óleo de cozinha (que deve ir numa garrafa para a reciclagem). O papel higiênico não foi citado de propósito, porque o costume muda de casa para casa.

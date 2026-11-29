@@ -4,7 +4,7 @@ categoria: convivencia
 idade: 4+
 resumo: Andrés chega à turma vindo da Venezuela e quase não fala português. Quando a turma ri do jeito dele falar, Miguel tem uma ideia para que todos aprendam juntos.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Tema — crianças migrantes e refugiadas na escola. O motivo da mudança é dito de forma simples ("a vida lá ficou muito difícil"), sem política. Mostra que falar outra língua é saber mais, não menos, e que rir do sotaque machuca.
   - Palavras em espanhol usadas — hola (olá), gracias (obrigado), amigo, ¿quieres jugar? (quer brincar?); a arepa é um pão redondo de milho, comum na Venezuela e na Colômbia.

@@ -4,7 +4,7 @@ categoria: animais
 idade: 5+
 resumo: Lia encontra uma teia cheia de orvalho no jardim. O vô Bento conta como a aranha tece a teia e quais aranhas a gente nunca deve pegar.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados (Instituto Butantan e Ministério da Saúde) — aranhas são aracnídeos, com 8 patas e o corpo em duas partes; a teia é feita de seda que sai de umas "torneirinhas" na ponta da barriga (fiandeiras); comem insetos, como moscas e mosquitos; a maioria não faz mal às pessoas. As perigosas no Brasil — a armadeira (Phoneutria), que não faz teia, levanta as patas da frente quando se sente ameaçada e se esconde em bananeiras, entulho e calçados; e a aranha-marrom (Loxosceles), pequena, que se esconde atrás de móveis e quadros e em roupas guardadas, e cuja picada quase não dói no começo, mas depois vira uma ferida. A caranguejeira solta pelos que irritam a pele.
   - Cuidados — sacudir roupas, toalhas e calçados, afastar móveis da parede, não pôr a mão em buracos e entulho; picada — chamar um adulto, lavar com água e sabão e ir logo ao serviço de saúde (192).

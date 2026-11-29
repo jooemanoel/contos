@@ -4,7 +4,7 @@ categoria: animais
 idade: 5+
 resumo: No caminho para o riacho, o vô Bento faz Lia parar: tem uma cobra tomando sol na trilha. Ele explica como as cobras vivem e como andar no mato com segurança.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados (Instituto Butantan e Ministério da Saúde) — cobras (serpentes) não têm patas nem orelhas de fora, sentem as vibrações do chão e "cheiram" com a língua bifurcada; trocam de pele inteira; comem ratos, sapos e outros bichos; precisam do sol para se aquecer. As peçonhentas mais comuns no Brasil — jararaca (a maioria dos acidentes), cascavel (com o chocalho na ponta da cauda) e coral-verdadeira (de anéis coloridos); muitas cobras não são peçonhentas, mas não dá para saber de longe, então nenhuma se pega. O tratamento é o soro antiofídico, produzido pelo Instituto Butantan e outros.
   - Cuidados — usar bota ou calçado fechado no mato, olhar onde pisa e onde põe a mão, usar lanterna à noite, não mexer em buracos, montes de folhas e pedras, manter o quintal sem entulho (que atrai ratos). Picada — manter a pessoa calma e deitada, não fazer torniquete (amarrar), não cortar, não chupar, não colocar nada no local, tirar anéis e pulseiras e levar logo ao hospital (192).

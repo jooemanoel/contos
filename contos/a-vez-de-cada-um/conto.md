@@ -4,7 +4,7 @@ categoria: convivencia
 idade: 4+
 resumo: Pedro fura a fila do escorregador e acha que ganhou. Mas, no fim do recreio, ele entende para que serve a fila e por que algumas pessoas passam na frente.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Tema — esperar a vez, a fila como combinado justo, e a prioridade (pessoas idosas, grávidas, com deficiência ou com criança de colo) como gentileza que também é lei no Brasil (Lei 10.048/2000), dito de forma simples.
   - Pedro, Joana, Miguel e a professora Clara são os mesmos dos outros contos de "Convivência". Diálogos inventados.

@@ -4,7 +4,7 @@ categoria: animais
 idade: 4+
 resumo: Uma fila de formigas atravessa a cozinha do sítio. Lia descobre como elas acham o caminho, quem manda no formigueiro e por que não se pisa num montinho de terra fofa.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — formigas são insetos (6 patas, corpo em 3 partes, antenas); deixam um rastro de cheiro (feromônio) no caminho, que as outras seguem; "conversam" encostando as antenas; o formigueiro tem uma ou mais rainhas, que põem os ovos, e muitas operárias; carregam muitas vezes o próprio peso; as saúvas cortam folhas para cultivar um fungo que é a comida delas. A lava-pés (formiga-de-fogo) faz montes de terra fofa e pica muitas vezes; a picada arde e forma bolinhas.
   - Cuidados — não pisar nem mexer em formigueiros, usar calçado no quintal; picada — sair de perto, lavar com água e sabão e pôr compressa fria; muitas picadas, inchaço grande ou falta de ar → ir ao médico (192). Comida guardada e pia limpa afastam as formigas da cozinha.

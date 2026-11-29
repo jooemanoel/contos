@@ -4,7 +4,7 @@ categoria: convivencia
 idade: 5+
 resumo: Um colega começa a chamar Kiara de um apelido sobre o cabelo dela. Todo mundo ri, menos ela. Joana descobre que ficar quieto também é escolher um lado.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Tema — apelidos que machucam (bullying), inclusive sobre cabelo e cor da pele, sem repetir os insultos reais. O conto mostra que "brincadeira só é brincadeira quando todo mundo ri", que quem assiste também pode agir (ficar do lado de quem sofre e contar a um adulto) e que o colega que errou pode mudar.
   - O apelido do conto ("cabelo de esponja") foi inventado para não repetir insultos racistas reais.

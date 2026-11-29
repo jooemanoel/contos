@@ -4,7 +4,7 @@ categoria: ciencia
 idade: 5+
 resumo: Caio repara que a Lua muda de forma: uma noite redonda, outra noite uma fatia. Com uma bolinha e uma lâmpada, a tia Rosa mostra o segredo das fases da Lua.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — a Lua não tem luz própria, ela reflete a luz do Sol; a Lua dá a volta em torno da Terra, e o ciclo das fases dura cerca de 29 dias e meio (um mês, aproximadamente); metade da Lua está sempre iluminada pelo Sol, e a gente vê partes diferentes dessa metade conforme a posição dela: nova, crescente, cheia, minguante; às vezes a Lua aparece durante o dia. A Lua mostra sempre a mesma face para a Terra.
   - A demonstração da bola e da lâmpada (a cabeça da criança faz o papel da Terra) é a clássica; quem mexe no abajur é a tia.

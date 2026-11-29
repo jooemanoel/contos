@@ -4,7 +4,7 @@ categoria: ciencia
 idade: 4+
 resumo: Caio morde uma maçã e pergunta para onde ela vai. A tia Rosa desenha no chão o caminho da comida dentro do corpo, da boca até o banheiro.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — na boca, os dentes cortam e trituram e a saliva amolece a comida; a língua empurra para o esôfago, um tubo que leva ao estômago; o estômago mistura a comida com um suco forte e a transforma numa papa; no intestino delgado (comprido, todo dobrado, mais de 6 metros num adulto), o que serve ao corpo passa para o sangue e é levado ao corpo todo; o intestino grosso tira a água do que sobrou, e o resto sai como cocô. A viagem leva de um a três dias, mais ou menos.
   - Mensagens de saúde — mastigar bem, comer fruta e verdura (as fibras ajudam o intestino), beber água, lavar as mãos antes de comer e depois de ir ao banheiro.

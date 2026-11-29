@@ -4,7 +4,7 @@ categoria: ciencia
 idade: 5+
 resumo: Caio não quer dormir porque ainda tem vontade de brincar. A tia Rosa apaga a luz, pega uma lanterna e uma laranja e mostra por que o dia vira noite.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — a Terra é redonda e gira em torno de si mesma (rotação), uma volta a cada 24 horas; o Sol fica parado em relação a esse giro, e só a metade da Terra virada para ele está iluminada; quando é dia aqui, é noite do outro lado do mundo (o Japão, por exemplo); a Terra também dá a volta em torno do Sol, uma volta por ano. O Sol "nascer" e "se pôr" é o jeito de falar do que a gente vê.
   - Simplificações — o Japão como exemplo de lugar "do outro lado" (a diferença com Brasília é de 12 horas); a demonstração com lanterna e laranja é a clássica.
