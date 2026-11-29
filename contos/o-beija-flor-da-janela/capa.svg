@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Um beija-flor parado no ar, com o bico dentro de uma flor comprida</title>
+<circle cx="70" cy="60" r="16"/><path d="M70 34 v-7 M70 86 v7 M44 60 h-7 M96 60 h7 M52 42 l-5 -5 M88 42 l5 -5 M52 78 l-5 5 M88 78 l5 5"/>
+<path d="M300 300 Q300 200 290 140 M300 230 Q330 200 340 170"/>
+<g transform="translate(290 140) rotate(-60)"><path d="M0 0 L0 -26 Q-6 -30 -4 -36 L4 -36 Q6 -30 0 -26" fill="#FFFFFF"/><path d="M-4 -36 l-3 -4 M0 -36 v-5 M4 -36 l3 -4"/></g><g transform="translate(340 170) rotate(-30)"><path d="M0 0 L0 -26 Q-6 -30 -4 -36 L4 -36 Q6 -30 0 -26" fill="#FFFFFF"/><path d="M-4 -36 l-3 -4 M0 -36 v-5 M4 -36 l3 -4"/></g>
+<path d="M300 250 q-20 -10 -30 -30 q20 0 30 30 Z M300 200 q20 -10 30 -30 q-20 0 -30 30 Z" fill="#FFFFFF"/>
+<g transform="translate(170 150) rotate(0) scale(-3 3)"><path d="M-2 -4 Q-6 -30 6 -34 Q8 -18 4 -4 Z M4 -4 Q14 -28 24 -26 Q18 -12 8 -2 Z" fill="#FFFFFF" stroke-width="1.6"/><path d="M14 4 l14 8 l-4 -12 Z" fill="#FFFFFF"/><ellipse cx="4" cy="2" rx="12" ry="7" fill="#FFFFFF"/><circle cx="-10" cy="-4" r="6" fill="#FFFFFF"/><circle cx="-12" cy="-5" r="1.2" fill="currentColor"/><path d="M-16 -3 L-38 2" stroke-width="2"/><path d="M-6 -40 l-4 -4 M8 -42 l0 -6 M22 -36 l4 -4" stroke-width="1.4"/></g>
+</svg>

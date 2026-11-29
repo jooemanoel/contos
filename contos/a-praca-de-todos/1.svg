@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>A praça suja, com lixo no chão, bancos riscados e o balanço vermelho quebrado, e Ana olhando triste</title>
+<path d="M250 240 L264 120 H336 L350 240"/><path d="M286 120 V190 M314 120 V160 l6 10"/><path d="M282 190 l30 30 h-8 l-26 -26 Z" fill="#FFFFFF"/>
+<path d="M95 164 h110 v-8 h-110 Z M91 194 h118 v7 h-118 Z" fill="#FFFFFF"/><path d="M105 200 V240 M195 200 V240 M105 194 V164 M195 194 V164"/><path d="M120 158 q10 6 20 -4 q6 8 16 0 M160 160 l10 -2 l-4 4" stroke-width="1.4"/>
+<path d="M55 238 l2 -12 h6 l2 12 Z" fill="#FFFFFF"/><path d="M94 236 l4 -6 l6 2 l2 4 Z" fill="#FFFFFF"/><path d="M200 238 h14 l4 -6 h-14 Z" fill="#FFFFFF"/><path d="M235 236 l2 -12 h6 l2 12 Z" fill="#FFFFFF"/><path d="M344 238 l4 -6 l6 2 l2 4 Z" fill="#FFFFFF"/><path d="M370 236 h14 l4 -6 h-14 Z" fill="#FFFFFF"/>
+<g transform="translate(40 242)"><path d="M-12 1 h8 M4 1 h8"/><path d="M-8 -66 L-20 -4 L20 -4 L8 -66 Z" fill="#FFFFFF"/><path d="M-10 -60 Q-20 -42 -18 -26 M10 -60 Q20 -42 18 -26"/><circle cx="0" cy="-78" r="12" fill="#FFFFFF"/><path d="M-12 -79 Q0 -96 12 -79 M10 -86 q12 2 10 18"/><circle cx="-4.615384615384615" cy="-78" r="1.6" fill="currentColor"/><circle cx="4.615384615384615" cy="-78" r="1.6" fill="currentColor"/><path d="M-3 -71 h6"/></g>
+<path d="M0 240 H400"/>
+</svg>
