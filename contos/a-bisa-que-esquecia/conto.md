@@ -4,7 +4,7 @@ categoria: convivencia
 idade: 5+
 resumo: A bisavó de Joana começou a esquecer as coisas, até o nome da bisneta. Joana descobre que a memória pode ir embora, mas o carinho fica, e aprende jeitos de cuidar da bisa.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Tema — idosos com doença de Alzheimer (demência). Mostra de forma simples que é uma doença do cérebro, que não tem cura, mas tem cuidado; que as lembranças recentes vão embora antes das antigas; que a pessoa pode repetir perguntas, trocar nomes e ficar confusa ou irritada; que os sentimentos e as músicas antigas costumam continuar. Atitudes — paciência, responder de novo sem dizer "a senhora já perguntou", não discutir, mostrar fotos, cantar, segurar a mão, ajudar a família.
   - A bisa Lurdes é personagem inventada. Joana é a mesma dos outros contos de "Convivência". Diálogos inventados.

@@ -4,7 +4,7 @@ categoria: animais
 idade: 4+
 resumo: Lia quer fazer carinho em todo cachorro que vê. O vô Bento ensina como chegar perto de um cachorro com segurança e o que fazer quando um cachorro está bravo.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Orientações usadas (materiais de prevenção de mordidas, como os de veterinários e do Ministério da Saúde) — sempre pedir licença ao dono; deixar o cachorro cheirar a mão fechada, de lado; fazer carinho no pescoço ou no peito, não na cabeça; não mexer em cachorro que está comendo, dormindo, com filhotes ou preso; sinais de medo ou raiva — rosnar, mostrar os dentes, orelhas para trás, rabo entre as pernas, pelo arrepiado, corpo duro. Se um cachorro bravo chegar perto — não correr nem gritar, ficar parado "como uma árvore", braços junto ao corpo, olhando para os pés; se cair, virar uma "bolinha" protegendo o rosto e o pescoço com as mãos.
   - Mordida — lavar bem com água e sabão, avisar um adulto e ir ao posto de saúde (pode precisar de vacina contra a raiva). Os cachorros devem tomar a vacina antirrábica todo ano.

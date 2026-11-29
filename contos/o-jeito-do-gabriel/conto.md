@@ -4,7 +4,7 @@ categoria: convivencia
 idade: 4+
 resumo: Gabriel é autista. Ele não gosta de barulho, quase não olha nos olhos e sabe tudo sobre trens. A turma aprende a brincar do jeito dele, e ele do jeito da turma.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Tema — autismo na escola. O autismo é um jeito diferente de o cérebro funcionar, e cada pessoa autista é de um jeito (por isso se fala em espectro). Traços mostrados, comuns mas não universais — sensibilidade a barulho (uso de abafador de ouvido), dificuldade de olhar nos olhos, gosto pela rotina e pelo aviso antecipado de mudanças, interesse muito grande por um assunto, movimentos repetitivos que acalmam (balançar as mãos), entender as falas ao pé da letra, precisar de um cantinho calmo.
   - Atitudes mostradas — falar com clareza, avisar antes, perguntar antes de tocar, respeitar o momento de calma, aproximar-se pelo interesse da criança. O conto evita tratar o autismo como doença ou tragédia.

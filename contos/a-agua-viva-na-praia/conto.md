@@ -4,7 +4,7 @@ categoria: animais
 idade: 5+
 resumo: Na praia, Lia encontra uma bolha transparente na areia. O vô Bento explica o que é uma água-viva, por que ela queima e o que fazer se alguém se queimar.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — água-viva é um animal marinho de corpo mole e transparente, feito quase todo de água, sem cérebro, sem ossos e sem coração; os tentáculos têm células com minúsculos "arpões" de veneno, usados para caçar peixinhos e camarões; elas são levadas pelas correntes e aparecem mais no verão; mesmo fora da água, na areia, podem queimar.
   - Cuidados (orientações dos Corpos de Bombeiros e guarda-vidas do litoral brasileiro) — não tocar, nem em água-viva morta; avisar o guarda-vidas; queimadura — sair da água, lavar com a água do próprio mar (água doce piora), fazer compressa de vinagre, não esfregar, não pôr areia, depois compressa gelada; falta de ar, muita dor ou mal-estar → procurar ajuda médica (193 ou 192).

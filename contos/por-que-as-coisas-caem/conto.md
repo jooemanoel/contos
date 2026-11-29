@@ -4,7 +4,7 @@ categoria: ciencia
 idade: 5+
 resumo: O pote de iogurte de Caio cai no chão, e ele quer saber por que nada cai para cima. A tia Rosa conta a história da força invisível que segura a gente, a Lua e até o mar.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — a gravidade é a força com que a Terra puxa tudo para o centro dela; por isso as coisas caem e ninguém "cai" do outro lado do planeta; quanto maior a coisa, mais forte ela puxa; a Lua puxa menos que a Terra, e lá a gente pesaria bem menos e pularia muito alto; a gravidade da Terra segura a Lua girando em volta dela; uma pena cai mais devagar que uma bola por causa do ar que a segura (resistência do ar); na Lua, sem ar, o astronauta David Scott (missão Apollo 15, 1971) soltou um martelo e uma pena ao mesmo tempo, e os dois chegaram juntos ao chão.
   - Isaac Newton (século 17) é citado com a história da maçã, que é tradicional e não se sabe se aconteceu exatamente assim (dito no texto como "dizem que").

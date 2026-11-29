@@ -4,7 +4,7 @@ categoria: ciencia
 idade: 5+
 resumo: Caio descobre que o ímã da geladeira gruda em umas coisas e em outras não. Com uma agulha, uma rolha e uma bacia de água, a tia Rosa faz uma bússola e mostra que a Terra também é um ímã gigante.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — ímãs atraem ferro e aço (clipe, prego, tampinha de metal), mas não plástico, madeira, papel, vidro, nem alumínio (latinha de refrigerante) ou moeda de cobre; todo ímã tem dois polos, norte e sul; polos diferentes se atraem e iguais se repelem; a Terra se comporta como um grande ímã, e a agulha imantada da bússola aponta para o norte; navegadores usam bússolas há muitos séculos (a bússola surgiu na China).
   - A explicação do lado da bússola foi simplificada ("aponta para o norte"), sem falar de norte magnético e geográfico.

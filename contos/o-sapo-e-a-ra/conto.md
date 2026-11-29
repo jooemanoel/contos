@@ -4,7 +4,7 @@ categoria: animais
 idade: 4+
 resumo: Depois da chuva, o sítio vira um coral de "croac". Lia aprende a diferença entre sapo, rã e perereca, vê os girinos no lago e descobre por que não se deve pegar um sapo.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — sapos, rãs e pererecas são anfíbios; começam a vida na água como girinos, que respiram por brânquias e têm cauda, depois ganham patas e perdem a cauda (metamorfose); a pele precisa ficar úmida, e eles também respiram por ela; comem insetos, como mosquitos e baratas; os machos coaxam para chamar as fêmeas, mais depois da chuva. Diferença simplificada — sapo tem pele grossa e cheia de "carocinhos", anda aos pulinhos curtos e vive mais na terra; rã tem pele lisa, pernas compridas, pula longe e vive perto da água; perereca tem ventosas nos dedos e sobe em paredes e árvores.
   - O sapo-cururu tem glândulas de veneno atrás dos olhos; o veneno só sai quando o sapo é apertado ou mordido — ele não "espirra" veneno, e sapo não causa verruga (mitos). Cuidados — não pegar sapo, lavar as mãos se encostar, não pôr a mão nos olhos e na boca; cachorro que morde sapo pode passar mal (babar muito) e precisa de veterinário.

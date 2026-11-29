@@ -4,7 +4,7 @@ categoria: ciencia
 idade: 5+
 resumo: Caio e a tia Rosa fazem um telefone com duas latinhas e um barbante. Brincando, Caio descobre que o som é um tremor que viaja pelo ar, pelo fio e até dentro da garganta.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — o som é uma vibração (um tremor) que passa pelo ar, pela água e pelos objetos até chegar aos ouvidos; a voz vem das pregas vocais (chamadas popularmente de cordas vocais), que vibram na garganta quando a gente fala; no ouvido, uma pele fininha chamada tímpano vibra junto, e o cérebro entende o som; no telefone de latinha, o barbante esticado leva a vibração de uma lata para a outra, e o som chega mais forte do que pelo ar; com o fio frouxo, não funciona; no espaço, onde não há ar, o som não se propaga.
   - Experiência — latas sem tampa e sem rebarbas (ou copos plásticos), furo no fundo feito pela tia com um prego, barbante amarrado num palito ou num nó. Quem fura e verifica as bordas é a adulta.

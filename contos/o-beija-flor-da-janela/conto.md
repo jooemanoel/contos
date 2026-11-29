@@ -4,7 +4,7 @@ categoria: animais
 idade: 4+
 resumo: Um beija-flor aparece todas as manhãs nas flores da janela do sítio. Lia descobre como ele voa parado no ar, o que come e onde faz o ninho.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — beija-flores são as menores aves do mundo; batem as asas muito depressa (dezenas de vezes por segundo, a ponto de fazer um zumbido); conseguem ficar parados no ar e voar para trás; tomam o néctar das flores com uma língua comprida e também comem pequenos insetos e aranhas; levam o pólen de flor em flor; o coração bate muito rápido, e eles precisam comer muitas vezes ao dia; o ninho é pequenino, do tamanho de meia casca de ovo de galinha, feito com fibras e teia de aranha, que estica conforme os filhotes crescem; há muitas espécies no Brasil.
   - Bebedouro — água com açúcar (uma parte de açúcar para quatro de água), sem corante, trocado e lavado a cada um ou dois dias, porque estraga rápido no calor; o melhor alimento são as flores. Não se deve tocar em ninhos nem em filhotes.

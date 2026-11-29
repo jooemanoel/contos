@@ -4,7 +4,7 @@ categoria: convivencia
 idade: 4+
 resumo: Pedro perde no jogo de tabuleiro, joga as peças longe e estraga a tarde de todo mundo. Depois, ganhando, descobre que saber ganhar também é difícil.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Tema — saber perder e saber ganhar. Mostra que é normal ficar chateado ao perder, que dá para pôr o sentimento para fora sem machucar ninguém (respirar, dizer "estou chateado"), cumprimentar o adversário ("bom jogo"), ganhar sem humilhar e que a graça do jogo é jogar junto.
   - Pedro, Andrés, Joana e a professora Clara são os mesmos dos outros contos de "Convivência". Diálogos inventados.

@@ -4,7 +4,7 @@ categoria: convivencia
 idade: 4+
 resumo: A praça da Ana está suja, com o balanço quebrado e lixo no chão. Ana descobre que o que é de todos é de cada um, e o bairro inteiro se junta para cuidar dela.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Tema — cuidado com o espaço público e participação na comunidade. Mostra que o espaço público é de todos e por isso todos cuidam; jogar lixo no lixo; separar o lixo reciclável; não estragar os brinquedos; e que a prefeitura também tem a sua parte (o pedido à prefeitura aparece no conto). As cores das lixeiras de coleta seletiva seguem o padrão usado no Brasil — azul (papel), vermelho (plástico), verde (vidro), amarelo (metal) e marrom (resto de comida).
   - Ana, a mãe e o seu Antônio são os mesmos de "O senhor da praça"; o seu Antônio voltou a trabalhar como pedreiro. Diálogos inventados.

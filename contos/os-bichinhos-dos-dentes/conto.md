@@ -4,7 +4,7 @@ categoria: ciencia
 idade: 4+
 resumo: Caio não quer escovar os dentes antes de dormir. A tia Rosa conta quem mora na boca da gente, como aparece a cárie e por que a escova é a melhor amiga do sorriso.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — na boca vivem bactérias, que se alimentam dos restos de comida, principalmente do açúcar, e soltam um ácido que vai furando o esmalte do dente (cárie); a placa é a camada grudenta de bactérias; escovar pelo menos três vezes ao dia, principalmente antes de dormir (à noite a boca produz menos saliva), por uns dois minutos, e usar fio dental; creme dental com flúor, numa quantidade pequena (para crianças pequenas, do tamanho de um grão de arroz ou de ervilha, conforme a idade, e sempre cuspindo); crianças têm 20 dentes de leite, que começam a cair por volta dos 6 anos; adultos têm até 32 dentes; visitar o dentista regularmente.
   - Caio e a tia Rosa são os mesmos dos outros contos de "Como funciona". Diálogos inventados.
