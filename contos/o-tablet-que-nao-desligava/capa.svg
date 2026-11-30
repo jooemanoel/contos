@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Um tablet desligado em cima da mesa, e uma bicicleta esperando lá fora</title>
+<path d="M220 40 h160 v140 h-160 Z" fill="#FFFFFF"/><path d="M300 40 v140 M220 110 h160"/>
+<circle cx="300" cy="90" r="18"/><path d="M300 62 v-7 M300 118 v7 M272 90 h-7 M328 90 h7 M280 70 l-5 -5 M320 70 l5 -5 M280 110 l-5 5 M320 110 l5 5"/>
+<g transform="translate(300 176) scale(1.1)"><circle cx="-24" cy="-14" r="14" fill="#FFFFFF"/><circle cx="24" cy="-14" r="14" fill="#FFFFFF"/><path d="M-24 -14 L-6 -36 L18 -36 L24 -14 M-6 -36 L0 -14 L18 -36 M-24 -14 L0 -14 M18 -36 l4 -10 h8 M-6 -36 l-4 -6 h-8"/></g>
+<path d="M30 200 h160 v8 h-160 Z" fill="#FFFFFF"/><path d="M40 208 V240 M180 208 V240"/>
+<g transform="translate(100 192) rotate(0)"><rect x="-14" y="-10" width="28" height="20" rx="3" fill="#FFFFFF"/><rect x="-10" y="-7" width="20" height="14" fill="currentColor" fill-opacity="0.4" stroke="none"/></g>
+<path d="M0 240 H400"/>
+</svg>

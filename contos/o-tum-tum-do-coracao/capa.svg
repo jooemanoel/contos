@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Um coração grande desenhado, com as batidas tum-tum saindo dele</title>
+<g transform="translate(200 170) scale(4.2)"><path d="M0 12 C-30 -8 -24 -30 -8 -28 C-2 -27 0 -22 0 -18 C0 -22 2 -27 8 -28 C24 -30 30 -8 0 12 Z" fill="#FFFFFF"/></g>
+<path d="M60 150 h40 l10 -20 l14 40 l10 -20 h40 M240 150 h40 l10 -20 l14 40 l10 -20 h40" stroke-width="2"/>
+<path d="M110 70 l-10 -10 M290 70 l10 -10" stroke-width="1.6"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Caio pulando corda no quintal, vermelho e sorrindo, com o coração desenhado batendo forte</title>
+<circle cx="360" cy="40" r="16"/><path d="M360 14 v-7 M360 66 v7 M334 40 h-7 M386 40 h7 M342 22 l-5 -5 M378 22 l5 -5 M342 58 l-5 5 M378 58 l5 5"/>
+<g transform="translate(200 222)"><path d="M-7 -32 L-8 0 M7 -32 L8 0 M-14 1 h8 M6 1 h8"/><path d="M-11 -34 h22 v14 h-22 Z" fill="#FFFFFF"/><path d="M-12 -66 L-14 -32 L14 -32 L12 -66 Z" fill="#FFFFFF"/><path d="M-10 -60 L-34 -80 M10 -60 L34 -80"/><circle cx="-36" cy="-81" r="3.5" fill="#FFFFFF"/><circle cx="36" cy="-81" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-78" r="12" fill="#FFFFFF"/><path d="M-12 -79 L-15 -84.1 L-9.3 -85.6 L-9 -91.4 L-3.5 -89.5 L0 -94.2 L3.5 -89.5 L9 -91.4 L9.3 -85.6 L15 -84.1 L12 -79"/><circle cx="-4.615384615384615" cy="-78" r="1.6" fill="currentColor"/><circle cx="4.615384615384615" cy="-78" r="1.6" fill="currentColor"/><path d="M-4 -72 q4 4 8 0"/></g>
+<path d="M155 168 Q200 258 245 168" stroke-width="1.6"/>
+<path d="M186 236 l-6 6 M214 236 l6 6" stroke-width="1.4"/>
+<g transform="translate(300 120) scale(1.4)"><path d="M0 12 C-30 -8 -24 -30 -8 -28 C-2 -27 0 -22 0 -18 C0 -22 2 -27 8 -28 C24 -30 30 -8 0 12 Z" fill="#FFFFFF"/></g>
+<path d="M276 96 l-8 -8 M300 88 v-12 M324 96 l8 -8" stroke-width="1.6"/>
+<path d="M0 240 H400"/>
+</svg>

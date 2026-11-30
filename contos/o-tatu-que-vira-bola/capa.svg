@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Um tatu-bola enrolado como uma bola, ao lado de um tatu aberto</title>
+<circle cx="340" cy="60" r="18"/><path d="M340 32 v-7 M340 88 v7 M312 60 h-7 M368 60 h7 M320 40 l-5 -5 M360 40 l5 -5 M320 80 l-5 5 M360 80 l5 5"/>
+<circle cx="130" cy="200" r="60" fill="#FFFFFF"/><path d="M76 176 Q130 224 184 176 M70 200 Q130 248 190 200 M82 236 Q130 266 178 236" stroke-width="1.5"/><path d="M112 146 l9 -12 l9 12" stroke-width="1.5"/>
+<g transform="translate(290 260) scale(1.8)"><path d="M-30 -12 q-20 4 -30 0" stroke-width="3"/><path d="M-18 -6 v6 M-6 -6 v6 M12 -6 v6 M22 -6 v6 M12 0 l4 0 M22 0 l4 0"/><path d="M-32 -8 Q-34 -40 0 -42 Q30 -40 30 -8 Z" fill="#FFFFFF"/><path d="M-16 -40 V-8 M-8 -42 V-8 M0 -42 V-8 M8 -42 V-8 M16 -40 V-8" stroke-width="1.3"/><path d="M28 -18 Q36 -26 44 -22 L58 -14 Q46 -8 30 -10 Z" fill="#FFFFFF"/><path d="M34 -24 l-2 -10 l6 6" fill="#FFFFFF"/><circle cx="42" cy="-18" r="1.4" fill="currentColor"/></g>
+<path d="M0 262 H400"/>
+<path d="M20 262 q-2 -16 -8 -24 M24 262 q0 -18 4 -28 M28 262 q4 -12 10 -18"/><path d="M370 262 q-2 -16 -8 -24 M374 262 q0 -18 4 -28 M378 262 q4 -12 10 -18"/>
+</svg>

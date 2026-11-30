@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Um bicho-preguiça pendurado num galho, de olhos fechados, sorrindo</title>
+<path d="M0 80 Q200 60 400 90" stroke-width="7"/><path d="M290 76 q20 -30 50 -40 M90 72 q-10 -30 -40 -40"/>
+<path d="M330 40 l-10 -10 l10 -6 l10 6 Z M60 36 l-10 -10 l10 -6 l10 6 Z" fill="#FFFFFF"/>
+<g transform="translate(200 72) scale(2.6)"><path d="M-30 6 Q-26 0 -22 2 M30 6 Q26 0 22 2 M-28 0 l-2 -6 M28 0 l2 -6" stroke-width="2"/><path d="M-26 4 Q-20 34 0 40 Q20 34 26 4" stroke-width="3"/><ellipse cx="0" cy="34" rx="22" ry="14" fill="#FFFFFF"/><circle cx="0" cy="52" r="12" fill="#FFFFFF"/><path d="M-10 50 q4 -6 8 -2 q4 -4 8 2 q-4 4 -8 2 q-4 4 -8 -2 Z" fill="currentColor" fill-opacity="0.35"/><path d="M-5 50 h-3"/><path d="M4 50 h-3"/><path d="M-3 57 q3 3 6 0"/></g>
+</svg>
