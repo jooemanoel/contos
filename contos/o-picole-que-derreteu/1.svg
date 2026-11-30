@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Caio na calçada, com o picolé derretendo e pingando, e o sol forte no céu</title>
+<circle cx="340" cy="50" r="22"/><path d="M340 18 v-7 M340 82 v7 M308 50 h-7 M372 50 h7 M316 26 l-5 -5 M364 26 l5 -5 M316 74 l-5 5 M364 74 l5 5"/>
+<g transform="translate(180 242)"><path d="M-7 -32 L-8 0 M7 -32 L8 0 M-14 1 h8 M6 1 h8"/><path d="M-11 -34 h22 v14 h-22 Z" fill="#FFFFFF"/><path d="M-12 -66 L-14 -32 L14 -32 L12 -66 Z" fill="#FFFFFF"/><path d="M-10 -60 Q-20 -42 -18 -26 M10 -60 Q26 -56 38 -52"/><circle cx="40" cy="-52" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-78" r="12" fill="#FFFFFF"/><path d="M-12 -79 L-15 -84.1 L-9.3 -85.6 L-9 -91.4 L-3.5 -89.5 L0 -94.2 L3.5 -89.5 L9 -91.4 L9.3 -85.6 L15 -84.1 L12 -79"/><circle cx="-4.615384615384615" cy="-78" r="1.6" fill="currentColor"/><circle cx="4.615384615384615" cy="-78" r="1.6" fill="currentColor"/><path d="M-4 -72 q4 4 8 0"/></g>
+<g transform="translate(212 186) scale(0.9)"><path d="M-2 0 v18 h4 v-18" fill="#FFFFFF"/><path d="M-12 0 v-40 q0 -10 12 -10 q12 0 12 10 v40 Z" fill="#FFFFFF"/><path d="M-6 -36 v20" stroke-width="1.5"/><path d="M-12 -6 q-4 8 0 12 q4 -4 0 -12 Z M10 -2 q4 10 0 14 q-4 -4 0 -14 Z" fill="#FFFFFF"/></g>
+<ellipse cx="214" cy="236" rx="16" ry="4" fill="#FFFFFF"/>
+<path d="M0 242 H400 M0 252 H400"/>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Um carrapato grande, visto de cima, numa folha de capim</title>
+<path d="M40 290 Q120 140 330 40 Q260 160 60 290 Z" fill="#FFFFFF"/><path d="M50 288 Q180 160 320 46" stroke-width="1.4"/>
+<g transform="translate(210 150) scale(4)"><path d="M-6 -4 l-10 -6 l-4 -6 M-7 0 l-12 -2 l-5 -4 M-7 4 l-12 4 l-4 4 M-6 8 l-10 8 l-2 6 M6 -4 l10 -6 l4 -6 M7 0 l12 -2 l5 -4 M7 4 l12 4 l4 4 M6 8 l10 8 l2 6" stroke-width="1.5"/><ellipse cx="0" cy="4" rx="9" ry="12" fill="#FFFFFF"/><path d="M-4 -8 h8 l-2 -6 h-4 Z" fill="#FFFFFF"/><path d="M-4 2 q4 3 8 0" stroke-width="1.2"/></g>
+</svg>

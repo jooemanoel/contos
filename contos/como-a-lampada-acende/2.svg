@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O desenho do circuito: as pilhas, os fios formando uma roda e a lâmpada acesa, com setinhas mostrando o caminho</title>
+<path d="M150 200 h44 v18 h-44 Z M194 200 h44 v18 h-44 Z" fill="#FFFFFF"/><path d="M238 205 h5 v8 h-5" /><path d="M158 209 h8 M206 209 h8 M210 205 v8"/>
+<circle cx="200" cy="60" r="13" fill="#FFFFFF"/><path d="M193 71 h14 v10 h-14 Z" fill="#FFFFFF"/><path d="M195 64 q2 -10 5 -4 q3 -6 5 4" stroke-width="1.3"/><path d="M178 50 l-8 -4 M222 50 l8 -4 M200 40 v-8 M182 64 h-8 M218 64 h8"/>
+<path d="M150 209 H80 V60 H186 M238 209 H320 V60 H214" />
+<path d="M100 150 v-30 l-6 8 M100 120 l6 8 M140 60 h20 l-6 -5 M160 60 l-6 5 M300 100 v30 l-6 -8 M300 130 l6 -8" stroke-width="1.6"/>
+</svg>

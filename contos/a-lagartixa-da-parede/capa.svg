@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Uma lagartixa na parede, vista de cima, com os dedos abertos</title>
+<path d="M0 0 H400 V300 H0 Z" stroke="none"/>
+<path d="M0 100 H400 M0 200 H400 M100 0 V100 M300 0 V100 M200 100 V200 M0 200 V300 M300 200 V300" stroke-width="1"/>
+<g transform="translate(200 130) rotate(-20) scale(3.2)"><path d="M-6 -6 l-12 -6 l-3 -5 M-6 -6 l-12 -6 l-6 -1 M6 -6 l12 -6 l3 -5 M6 -6 l12 -6 l6 -1 M-6 10 l-12 8 l-5 -2 M-6 10 l-12 8 l-2 5 M6 10 l12 8 l5 -2 M6 10 l12 8 l2 5" stroke-width="1.6"/><path d="M0 18 Q-4 36 4 50 Q10 60 4 70" stroke-width="4"/><ellipse cx="0" cy="4" rx="7" ry="15" fill="#FFFFFF"/><ellipse cx="0" cy="-16" rx="6" ry="8" fill="#FFFFFF"/><circle cx="-3" cy="-18" r="1.4" fill="currentColor"/><circle cx="3" cy="-18" r="1.4" fill="currentColor"/></g>
+<g transform="translate(330 60) scale(1.6)"><path d="M-6 0 L6 0 M-4 0 l-4 6 M0 0 l-1 7 M4 0 l4 6"/><path d="M-1 -2 q-6 -8 -1 -10 q4 4 1 10 M1 -2 q6 -8 9 -5 q-4 5 -9 5" fill="#FFFFFF"/></g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Um barquinho boiando na água, com setinhas da água empurrando para cima</title>
+<circle cx="340" cy="50" r="16"/><path d="M340 24 v-7 M340 76 v7 M314 50 h-7 M366 50 h7 M322 32 l-5 -5 M358 32 l5 -5 M322 68 l-5 5 M358 68 l5 5"/>
+<g transform="translate(190 180) scale(3)"><path d="M-30 -16 H30 L20 0 H-20 Z" fill="#FFFFFF"/><path d="M0 -16 V-46 L22 -22 H0" fill="#FFFFFF"/></g>
+<path d="M0 190 q25 -8 50 0 q25 8 50 0 q25 -8 50 0 q25 8 50 0 q25 -8 50 0 q25 8 50 0 q25 -8 50 0 q25 8 50 0"/><path d="M0 210 q25 -8 50 0 q25 8 50 0 q25 -8 50 0 q25 8 50 0 q25 -8 50 0 q25 8 50 0 q25 -8 50 0 q25 8 50 0"/>
+<path d="M140 260 v-24 l-6 8 M140 236 l6 8" stroke-width="1.6"/><path d="M190 268 v-24 l-6 8 M190 244 l6 8" stroke-width="1.6"/><path d="M240 260 v-24 l-6 8 M240 236 l6 8" stroke-width="1.6"/>
+</svg>
