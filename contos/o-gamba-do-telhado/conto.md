@@ -4,7 +4,7 @@ categoria: animais
 idade: 4+
 resumo: Um barulho no forro assusta a casa do sítio. É uma mamãe gambá com os filhotes nas costas. O vô Bento explica por que o gambá é um vizinho útil e como conviver com ele.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — o gambá (gênero Didelphis, também chamado de saruê ou mucura) é um marsupial, como o canguru; os filhotes nascem muito pequenos e terminam de crescer dentro de uma bolsa na barriga da mãe; depois andam agarrados nas costas dela; sai à noite e come de tudo — frutas, insetos, ovos, restos de comida, e também baratas, escorpiões e até cobras (tem resistência a alguns venenos); quando se assusta, pode se fingir de morto e soltar um cheiro forte para se defender; não ataca pessoas, mas pode morder se for encurralado ou pego.
   - Cuidados — não pegar nem encurralar; lixo bem fechado; deixar o caminho livre para ele ir embora; em caso de gambá dentro de casa ou machucado, chamar o órgão ambiental ou os bombeiros. Matar ou maltratar animal silvestre é crime no Brasil (Lei 9.605/1998).

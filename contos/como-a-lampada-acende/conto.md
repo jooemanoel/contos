@@ -4,7 +4,7 @@ categoria: ciencia
 idade: 5+
 resumo: Falta luz em casa, e a lanterna de Caio não acende. A tia Rosa usa pilhas, fios e uma lampadinha para mostrar o caminho da eletricidade, e ensina os cuidados com a eletricidade de verdade.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — a eletricidade precisa de um caminho fechado, um circuito, para passar: sai de um lado da pilha, atravessa o fio e a lâmpada e volta para o outro lado da pilha; o interruptor abre e fecha esse caminho; metais deixam a eletricidade passar (condutores); plástico, borracha, madeira seca e vidro não deixam (isolantes), por isso os fios são encapados; a lâmpada da lanterna acende porque a eletricidade esquenta um fio fininho dentro dela ou, nas lanternas novas, passa por um LED.
   - Experiência com duas pilhas comuns e a lampadinha de uma lanterna velha; a eletricidade de pilhas pequenas não oferece perigo. A da tomada é muito mais forte e pode matar.

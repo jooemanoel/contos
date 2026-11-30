@@ -4,7 +4,7 @@ categoria: ciencia
 idade: 4+
 resumo: O picolé de Caio derrete antes de ele terminar. A tia Rosa mostra que a água tem três jeitos de ser — gelo, água e vapor — e faz o gelo dar uma volta completa.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — a água pode estar em três estados: sólido (gelo), líquido (água) e gasoso (vapor); com calor, o gelo derrete e vira água; com mais calor, a água vira vapor (ferve a 100 graus ao nível do mar); com frio, a água congela e vira gelo (a 0 grau); o gelo ocupa um pouco mais de espaço que a água e por isso flutua; a água muda de estado, mas continua sendo água.
   - Experiência — gelo num prato ao sol e outro na sombra; água no congelador; vapor na chaleira, só observado de longe (fogão e água quente são da adulta).

@@ -4,7 +4,7 @@ categoria: animais
 idade: 5+
 resumo: Depois de um passeio no pasto, o vô Bento encontra um carrapato atrás da orelha de Lia. Ela aprende como esse bichinho se esconde, o mal que pode fazer e como se proteger.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados (Ministério da Saúde) — carrapatos são aracnídeos, parentes das aranhas (os adultos têm 8 patas); vivem em pastos, matos e gramados, sobem nas folhas e se agarram em quem passa — cavalos, bois, capivaras, cachorros e pessoas; prendem a boca na pele e se alimentam de sangue; o carrapato-estrela pode transmitir a febre maculosa, uma doença grave, mas que tem tratamento quando descoberta cedo.
   - Cuidados — roupas claras (para enxergar os carrapatos), calça comprida com a barra dentro da meia ou da bota; depois de andar no mato, examinar o corpo todo, principalmente atrás das orelhas, no cabelo, nas axilas, na cintura e atrás dos joelhos; retirar o quanto antes, com pinça, puxando devagar e com firmeza, sem esmagar e sem usar fogo, álcool ou óleo; lavar o lugar; se tiver febre, dor no corpo ou manchas nos dias seguintes, ir ao médico e contar que teve contato com carrapato. Cachorros devem ser protegidos com produtos indicados pelo veterinário.

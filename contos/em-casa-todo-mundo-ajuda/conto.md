@@ -4,7 +4,7 @@ categoria: convivencia
 idade: 4+
 resumo: A mãe da Joana está cansada de fazer tudo sozinha. A família inventa um quadro de tarefas, e cada um descobre o que consegue fazer para a casa funcionar.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Tema — dividir as tarefas da casa entre todos, adultos e crianças, cada um conforme a idade. Tarefas para crianças pequenas — guardar os brinquedos, arrumar a cama, pôr e tirar a mesa (sem facas), regar as plantas, separar o lixo reciclável, dar comida ao bicho de estimação, guardar a roupa limpa. Mostra que o trabalho da casa não é "ajuda para a mãe", é responsabilidade da família; e que fazer junto pode ser divertido.
   - Joana, a mãe Helena e o padrasto Marcos são os mesmos de "Cada família é de um jeito"; o irmãozinho Léo é inventado. Diálogos inventados.

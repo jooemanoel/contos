@@ -4,7 +4,7 @@ categoria: animais
 idade: 5+
 resumo: Numa noite na praia, Lia e o vô Bento veem uma tartaruga marinha pondo ovos na areia. Semanas depois, voltam para ver os filhotes correndo para o mar e aprendem como protegê-los.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — das sete espécies de tartarugas marinhas do mundo, cinco aparecem no litoral brasileiro; a fêmea sai do mar à noite, cava uma cova na areia, põe cerca de cem ovos (varia com a espécie), cobre e volta ao mar; os filhotes nascem depois de uns 45 a 60 dias e correm para o mar guiados pela claridade do horizonte, por isso luzes fortes na praia os confundem; poucos filhotes chegam à idade adulta; as tartarugas confundem sacolas plásticas com águas-vivas, que comem, e isso pode matá-las. O Projeto Tamar protege as tartarugas no Brasil desde 1980.
   - Atitudes — não mexer nos ninhos (que costumam ser marcados e cercados), não pegar os filhotes nem ajudá-los a chegar ao mar (eles precisam fazer o caminho sozinhos), não usar lanterna forte perto deles, não deixar lixo na praia, avisar os responsáveis se vir uma tartaruga ou um ninho.

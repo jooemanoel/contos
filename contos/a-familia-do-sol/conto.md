@@ -4,7 +4,7 @@ categoria: ciencia
 idade: 5+
 resumo: Caio quer saber se existem outros mundos além da Terra. No quintal, com frutas e bolinhas, a tia Rosa monta a família do Sol, com os oito planetas, cada um do seu jeito.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — o Sol é uma estrela, uma bola enorme de gás muito quente; oito planetas giram em volta dele, nesta ordem: Mercúrio, Vênus, Terra, Marte, Júpiter, Saturno, Urano e Netuno; Mercúrio é o mais perto do Sol e o menor; Vênus é o mais quente e aparece no céu como a "estrela-d'alva"; a Terra é o único planeta onde se conhece vida; Marte é avermelhado; Júpiter é o maior; Saturno tem anéis muito visíveis (outros planetas gigantes também têm anéis, mais fracos); Urano e Netuno são gelados e azulados; Plutão foi chamado de planeta-anão em 2006. Frase para decorar a ordem: "Minha Velha Traga Meu Jantar: Sopa, Uva, Nozes".
   - O modelo de frutas mostra os tamanhos de forma aproximada; as distâncias reais seriam muito maiores. Mostrado no texto.

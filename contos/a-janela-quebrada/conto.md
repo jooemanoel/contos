@@ -4,7 +4,7 @@ categoria: convivencia
 idade: 4+
 resumo: Pedro e Andrés quebram a janela da dona Neusa com a bola e saem correndo. Esconder parece fácil, mas o segredo pesa. Os dois descobrem a coragem de dizer a verdade e consertar o erro.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Tema — honestidade e responsabilidade. Mostra que todo mundo erra, que esconder o erro pesa (o "nó na barriga"), que contar a verdade exige coragem, que pedir desculpas e reparar o dano (aqui, ajudando a pagar o vidro com trabalho e com a ajuda dos pais) é o jeito de consertar, e que a confiança cresce quando a gente fala a verdade.
   - Pedro e Andrés são os mesmos dos outros contos de "Convivência". A dona Neusa é a vizinha de "A praça de todos". Diálogos inventados.

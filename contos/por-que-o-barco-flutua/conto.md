@@ -4,7 +4,7 @@ categoria: ciencia
 idade: 5+
 resumo: Caio não entende como um navio de ferro enorme não afunda, se um prego pequenininho afunda. Com uma bacia de água e uma bola de massinha, a tia Rosa mostra o segredo.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — quando um objeto entra na água, ele empurra água para os lados, e a água empurra o objeto para cima (empuxo); se o objeto empurra bastante água antes de afundar, ele flutua; por isso o formato importa: a mesma massinha afunda em bola e flutua em formato de barco; navios de ferro flutuam porque são ocos e largos, cheios de ar por dentro, e empurram muita água; boias e coletes salva-vidas são cheios de ar ou de materiais muito leves.
   - Explicação simplificada, sem falar em densidade.

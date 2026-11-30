@@ -4,7 +4,7 @@ categoria: convivencia
 idade: 4+
 resumo: A professora Clara pede que cada criança desenhe a própria família. Os desenhos ficam todos diferentes, e a turma descobre que família é quem cuida e quem ama.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Tema — diversidade das famílias: criança criada pela avó, por mãe e pai que moram em casas diferentes, com padrasto, adotada, com muitos irmãos, com tios na mesma casa. A mensagem é que não existe uma família "certa" e que família é quem cuida e quem ama. O conto mostra arranjos comuns nas escolas brasileiras, sem entrar em temas que cada família prefere conversar do seu jeito.
   - Pedro, Joana, Miguel, Kiara, Andrés, Gabriel e a professora Clara são os mesmos dos outros contos de "Convivência". As famílias de cada um foram definidas neste conto. Diálogos inventados.

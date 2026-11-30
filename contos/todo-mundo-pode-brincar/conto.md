@@ -4,7 +4,7 @@ categoria: convivencia
 idade: 4+
 resumo: Os meninos não deixam a Joana jogar futebol, e riem do Pedro porque ele gosta de cozinhar. A professora Clara mostra que brincadeira não tem dono.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Tema — brincadeiras e gostos sem separar "coisa de menino" e "coisa de menina". Exemplos reais citados — Marta Vieira da Silva, eleita seis vezes a melhor jogadora de futebol do mundo pela FIFA; e os muitos chefs de cozinha homens. A mensagem é respeitar o gosto de cada um e deixar todo mundo participar.
   - Pedro, Joana, Andrés, Kiara, Miguel e a professora Clara são os mesmos dos outros contos de "Convivência". Diálogos inventados.

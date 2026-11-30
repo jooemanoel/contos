@@ -4,7 +4,7 @@ categoria: animais
 idade: 4+
 resumo: Lia tenta pegar uma lagartixa e fica só com o rabo na mão. O vô Bento conta como a lagartixa anda pela parede, o que ela come e por que o rabo dela solta.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — a lagartixa comum nas casas brasileiras (Hemidactylus mabouia) é um réptil; veio da África há muito tempo, provavelmente nos navios, e se espalhou; sobe em paredes, tetos e vidros porque os dedos têm milhares de pelinhos microscópicos que se prendem às superfícies (não é cola); sai mais à noite, perto das lâmpadas, onde caça mosquitos, mariposas, baratinhas e aranhas; pode soltar o rabo para fugir de um predador (o rabo continua se mexendo um tempinho), e um rabo novo cresce depois, mas diferente do primeiro; põe ovinhos de casca dura em frestas; não tem veneno e não faz mal às pessoas.
   - Cuidados — não pegar e nunca puxar pelo rabo; deixar a lagartixa em paz, porque ela ajuda a controlar insetos.
