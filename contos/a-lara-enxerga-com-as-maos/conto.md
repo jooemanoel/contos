@@ -4,7 +4,7 @@ categoria: convivencia
 idade: 4+
 resumo: Lara é cega e chega à turma com a bengala branca. As crianças aprendem a guiar, a se apresentar e a descrever as coisas, e descobrem que a Lara percebe o mundo de jeitos que elas nem imaginavam.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Tema — convivência com pessoas cegas. Atitudes mostradas — dizer o próprio nome ao chegar e avisar ao sair; perguntar antes de ajudar; para guiar, oferecer o cotovelo ou o ombro (a pessoa cega segura e vai meio passo atrás), avisar degraus e portas; não puxar pela mão nem pela bengala; não mudar objetos de lugar sem avisar; deixar os corredores livres; descrever o que está acontecendo. A bengala branca indica que a pessoa é cega ou tem baixa visão. O braille é o sistema de leitura com pontinhos em relevo (ver o conto "Louis Braille").
   - Lara é personagem inventada. Pedro, Joana, Gabriel, Miguel e a professora Clara são os mesmos dos outros contos de "Convivência". Diálogos inventados.

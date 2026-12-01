@@ -4,7 +4,7 @@ categoria: ciencia
 idade: 4+
 resumo: Caio chega da rua e vai direto comer um biscoito. A tia Rosa mostra, com purpurina e um prato de água com pimenta, como os germes passam de mão em mão e por que o sabão é tão poderoso.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — germes são invisíveis e passam pelas mãos para a boca, o nariz e os olhos; lavar as mãos com água e sabão remove os germes (o sabão desmancha a camada de gordura que prende a sujeira e os germes à pele e também a de muitos vírus); lavar por uns 20 segundos (o tempo de cantar "Parabéns a você" duas vezes), esfregando palmas, costas das mãos, entre os dedos, polegares e pontas dos dedos e unhas; quando lavar — antes de comer, depois de ir ao banheiro, ao chegar da rua, depois de assoar o nariz, tossir ou espirrar, depois de mexer em bichos e no lixo; tossir e espirrar no cotovelo.
   - A experiência da pimenta-do-reino na água com uma gota de detergente é uma demonstração popular: a pimenta se afasta porque o sabão muda a "pele" da superfície da água; serve como imagem para mostrar que o sabão "espanta" a sujeira, não como explicação exata. A purpurina mostra como as coisas passam de mão em mão.

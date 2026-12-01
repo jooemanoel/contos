@@ -4,7 +4,7 @@ categoria: animais
 idade: 5+
 resumo: Embaixo de um vaso, Lia encontra dois bichos compridos cheios de patas. Um é inofensivo e se enrola; o outro pica. O vô Bento ensina a diferença e os cuidados.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — a lacraia (centopeia) é achatada, rápida, tem um par de patas em cada pedaço do corpo e, na cabeça, um par de presas com veneno, que usa para caçar baratas, grilos e outros bichos; a picada dói muito, causa inchaço e vermelhidão, e raramente é grave; vive em lugares úmidos e escuros (debaixo de pedras, vasos, folhas, tijolos, em ralos) e sai à noite. O gongolo (piolho-de-cobra, embuá) é roliço, lento, tem dois pares de patas em cada pedaço do corpo, come folhas e restos de plantas, se enrola em espiral quando é tocado e pode soltar um líquido de cheiro forte que irrita a pele e os olhos; não pica.
   - Cuidados — usar luvas para mexer em vasos, pedras e entulho; olhar antes de pôr a mão; sacudir calçados e roupas; manter o quintal limpo e os ralos fechados; picada de lacraia — lavar com água e sabão e procurar o serviço de saúde; se encostar num gongolo, lavar as mãos e não levar à boca e aos olhos.

@@ -4,7 +4,7 @@ categoria: animais
 idade: 4+
 resumo: Lia encontra uma toca enorme no pasto e descobre que ali mora um tatu. O vô Bento conta sobre a armadura dos tatus e sobre o tatu-bola, que se fecha inteirinho e precisa de proteção.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — tatus são mamíferos com uma carapaça de placas duras, como uma armadura; cavam tocas com as garras fortes das patas da frente; têm a língua comprida e grudenta para comer formigas e cupins, além de minhocas, insetos e raízes; o tatu-galinha é o mais comum no Brasil e tem filhotes quase sempre quádruplos, todos iguais; o tatu-bola (Tolypeutes tricinctus) vive na Caatinga e no Cerrado e é o único tatu brasileiro que consegue se fechar por completo numa bola; está ameaçado de extinção por causa da caça e da destruição do lugar onde vive; foi o mascote da Copa do Mundo de 2014, no Brasil.
   - Cuidados — não caçar, não pegar, não tapar as tocas; animais silvestres são protegidos por lei.

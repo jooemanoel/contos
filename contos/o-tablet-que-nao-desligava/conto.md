@@ -4,7 +4,7 @@ categoria: convivencia
 idade: 4+
 resumo: Pedro passa o fim de semana inteiro grudado no tablet e fica bravo quando o pai pede para desligar. Os dois fazem um combinado e descobrem que tem muita coisa boa fora da tela.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Tema — uso de telas (tablet, celular, televisão) por crianças. Ideias mostradas, de acordo com recomendações de pediatras (Sociedade Brasileira de Pediatria) — tempo de tela combinado e limitado (para crianças de 2 a 5 anos, no máximo uma hora por dia; de 6 a 10 anos, de uma a duas horas), sem telas durante as refeições e na hora antes de dormir, conteúdo escolhido com um adulto, avisar antes de acabar o tempo, trocar por brincadeiras ao ar livre e em família; os adultos também dão o exemplo.
   - O conto não cita números de horas, para servir a famílias diferentes; os números ficam nesta nota para os adultos.

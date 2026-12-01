@@ -4,7 +4,7 @@ categoria: animais
 idade: 4+
 resumo: Na estrada perto do sítio, Lia e o vô Bento encontram um bicho-preguiça atravessando bem devagarinho. Eles ajudam do jeito certo e descobrem por que a preguiça é tão lenta.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — a preguiça vive nas árvores, pendurada pelas garras compridas, e come folhas (gosta muito da embaúba); as folhas dão pouca energia e a digestão é muito lenta, por isso ela se mexe devagar e dorme muitas horas; desce da árvore mais ou menos uma vez por semana para fazer cocô no chão; no pelo crescem algas, que deixam a preguiça meio esverdeada e ajudam a esconder no meio das folhas; a preguiça-comum tem três dedos nas mãos; no chão é desajeitada, mas nada bem.
   - Cuidados — preguiças que descem para o chão correm risco nas estradas e com cachorros; não se deve pegar no colo (as garras são fortes, e o bicho se estressa) nem tirar fotos segurando o animal; o certo é parar o trânsito com segurança, deixar ela atravessar sozinha ou chamar o órgão ambiental ou os bombeiros. Animais silvestres são protegidos por lei.

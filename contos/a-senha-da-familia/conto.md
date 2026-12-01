@@ -4,7 +4,7 @@ categoria: convivencia
 idade: 4+
 resumo: Um moço desconhecido diz para a Ana que a mãe dela mandou buscá-la. Mas ele não sabe a senha da família. Ana aprende as regras de segurança com desconhecidos e o que fazer se se perder.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Tema — segurança pessoal da criança, sem assustar. Regras mostradas (orientações comuns de escolas e polícias) — não ir com ninguém que não foi combinado pela família, mesmo que diga que foi mandado pelos pais; ter uma "senha da família" que só a família sabe; não aceitar presentes, doces ou caronas de desconhecidos; gritar, correr para um lugar com gente e contar para um adulto de confiança; saber de cor o nome completo e o telefone de um responsável; se se perder num lugar cheio de gente, ficar parado e pedir ajuda a um funcionário (no caixa, no balcão), a um policial ou a uma mãe com crianças.
   - O conto evita mostrar o desconhecido como monstro e termina sem perigo: a regra funciona.

@@ -4,7 +4,7 @@ categoria: ciencia
 idade: 4+
 resumo: Caio tem medo de tomar vacina. A tia Rosa conta como o corpo tem um exército de defesa e como a vacina ensina esse exército a reconhecer os germes antes que eles cheguem.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Explicação simplificada — alguns germes (vírus e bactérias) causam doenças; o corpo tem um sistema de defesa que reconhece os invasores e os combate, e que guarda a lembrança dos que já conheceu; a vacina mostra ao corpo o germe enfraquecido, desativado ou só um pedacinho dele, que não causa a doença, para o corpo aprender a se defender; depois, se o germe de verdade aparecer, a defesa já está pronta; algumas vacinas precisam de mais de uma dose; vacinar também protege quem não pode tomar certas vacinas, como bebês muito novos; a carteira de vacinação mostra as vacinas tomadas e as próximas; as vacinas do calendário infantil são gratuitas nos postos de saúde.
   - Efeitos comuns e passageiros — dor no braço, um pouco de febre. Dicas para o medo — olhar para outro lado, apertar a mão de alguém, respirar fundo.

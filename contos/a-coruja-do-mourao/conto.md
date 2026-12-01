@@ -4,7 +4,7 @@ categoria: animais
 idade: 4+
 resumo: Uma corujinha de olhos amarelos vigia o pasto em cima de um mourão. Lia descobre como as corujas enxergam no escuro, por que viram tanto a cabeça e por que voam sem fazer barulho.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — a coruja-buraqueira vive em buracos no chão, em campos e pastos, e também fica acordada de dia; muitas outras corujas caçam à noite; os olhos das corujas são enormes e não se mexem dentro da cabeça, por isso elas giram o pescoço — até cerca de três quartos de volta (270 graus); enxergam bem no escuro e ouvem muito bem (o rosto achatado funciona como uma antena que leva o som aos ouvidos); as penas têm bordas franjadas, que deixam o voo silencioso; comem ratos, insetos, lagartixas; depois de comer, devolvem pela boca uma bolinha com os pelos e os ossos que não digerem (egagrópila). A ideia de que coruja dá azar é crendice.
   - Cuidados — não mexer nos buracos e ninhos; manter distância; animais silvestres são protegidos por lei.

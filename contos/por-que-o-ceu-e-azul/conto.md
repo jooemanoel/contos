@@ -4,7 +4,7 @@ categoria: ciencia
 idade: 5+
 resumo: Caio pergunta por que o céu é azul de dia e laranja no fim da tarde. Com um copo de água, umas gotas de leite e uma lanterna, a tia Rosa faz um céu dentro da cozinha.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Explicação simplificada — a luz do Sol é a mistura de todas as cores; o ar é feito de partículas pequeníssimas, que espalham a luz azul para todos os lados muito mais do que as outras cores; por isso, para onde quer que a gente olhe, chega luz azul; no começo da manhã e no fim da tarde, a luz do Sol atravessa muito mais ar até chegar à gente, o azul se espalha pelo caminho, e chegam mais o laranja e o vermelho; no espaço, sem ar, o céu é preto.
   - Experiência — copo transparente com água e algumas gotas de leite; iluminado pelo lado com uma lanterna, a água parece azulada; olhando contra a lanterna, a luz parece alaranjada. Nunca olhar direto para o Sol.

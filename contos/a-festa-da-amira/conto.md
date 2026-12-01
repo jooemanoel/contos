@@ -4,7 +4,7 @@ categoria: convivencia
 idade: 5+
 resumo: Amira é muçulmana e conta para a turma sobre o Ramadã e a festa que vem depois. Joana conta sobre o Natal da família dela. A turma aprende que cada família tem a sua fé e que todas merecem respeito.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Tema — respeito à diversidade religiosa. Fatos usados — no Ramadã, o mês sagrado dos muçulmanos, os adultos jejuam do nascer ao pôr do sol (crianças pequenas não precisam jejuar) e rezam, fazem caridade e reúnem a família; no fim do Ramadã há uma grande festa, o Eid al-Fitr, com roupas novas, visitas, presentes e doces; o maamoul é um biscoito recheado de tâmara, comum no Líbano e na Síria; há muitas famílias de origem libanesa e síria no Brasil. O Natal cristão celebra o nascimento de Jesus. O conto também cita outras igrejas cristãs, o Hanucá (festa judaica em que se acendem velas, uma a cada noite, por oito noites) e famílias sem religião.
   - A mensagem é perguntar com curiosidade e respeito, nunca zombar; a liberdade de crença é garantida pela Constituição.

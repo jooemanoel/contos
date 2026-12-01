@@ -4,7 +4,7 @@ categoria: ciencia
 idade: 4+
 resumo: Caio encosta a orelha no peito da tia Rosa e ouve um tum-tum. Com um funil e uma mangueirinha, os dois escutam o coração, contam as batidas e descobrem para que ele trabalha tanto.
 capa: capa.svg
-revisado: nao
+revisado: sim
 notas:
   - Fatos usados — o coração é um músculo do tamanho mais ou menos de uma mão fechada, que fica no peito, um pouco para a esquerda; ele bate sem parar, a vida inteira, empurrando o sangue por tubinhos (vasos sanguíneos) para o corpo todo; o sangue leva o ar (oxigênio) e a comida para todas as partes do corpo; o coração de uma criança bate mais rápido que o de um adulto (em repouso, por volta de 70 a 110 vezes por minuto aos 5 ou 6 anos); quando a gente corre e pula, ele bate mais depressa, porque os músculos precisam de mais sangue; o médico ouve o coração com o estetoscópio; o pulso pode ser sentido no punho e no pescoço; brincar, correr, comer bem e dormir bem fazem bem ao coração.
   - Experiência — estetoscópio caseiro com um funil e um pedaço de mangueira.
