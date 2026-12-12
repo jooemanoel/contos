@@ -1,6 +1,6 @@
 ---
 titulo: Os bichinhos dos dentes
-categoria: ciencia
+categoria: corpo
 idade: 4+
 resumo: Caio não quer escovar os dentes antes de dormir. A tia Rosa conta quem mora na boca da gente, como aparece a cárie e por que a escova é a melhor amiga do sorriso.
 capa: capa.svg

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O labirinto visto de cima, com o Minotauro no meio e o fio de lã marcando o caminho</title>
+<path d="M60 24 H340 V276 H216 M184 276 H60 V24"/><path d="M92 56 H308 V244 H216 M184 244 H92 V122 M92 90 V56"/><path d="M124 88 H276 V148 M276 180 V212 H124 V88"/>
+<path d="M60 168 H92 M308 120 H340 M200 24 V56 M200 212 V244 M124 150 H140 M260 150 H276"/>
+<path d="M200 296 V264 Q200 258 190 254 V234 Q190 228 184 228 H114 Q108 228 108 222 V78 Q108 72 114 72 H286 Q292 72 292 78 V158 Q292 164 286 164 H268" stroke-dasharray="7 6"/>
+<g transform="translate(200 156) scale(1.35)"><path d="M-20 -8 Q-46 -10 -44 -36 Q-34 -22 -16 -22 M20 -8 Q46 -10 44 -36 Q34 -22 16 -22" fill="#FFFFFF"/><path d="M-20 -4 q-14 2 -18 10 q12 4 20 -2 M20 -4 q14 2 18 10 q-12 4 -20 -2" fill="#FFFFFF"/><path d="M-20 -18 Q0 -30 20 -18 Q22 2 15 14 Q0 30 -15 14 Q-22 2 -20 -18 Z" fill="#FFFFFF"/><ellipse cx="0" cy="16" rx="14" ry="9" fill="#FFFFFF"/><circle cx="-5" cy="16" r="1.8" fill="currentColor"/><circle cx="5" cy="16" r="1.8" fill="currentColor"/><circle cx="-8" cy="-4" r="2.2" fill="currentColor"/><circle cx="8" cy="-4" r="2.2" fill="currentColor"/></g>
+</svg>

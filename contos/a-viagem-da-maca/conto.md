@@ -1,6 +1,6 @@
 ---
 titulo: A viagem da maçã
-categoria: ciencia
+categoria: corpo
 idade: 4+
 resumo: Caio morde uma maçã e pergunta para onde ela vai. A tia Rosa desenha no chão o caminho da comida dentro do corpo, da boca até o banheiro.
 capa: capa.svg

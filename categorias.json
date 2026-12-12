@@ -1,13 +1,14 @@
 [
-  { "id": "historicas", "nome": "Contos históricos", "descricao": "Gente de verdade que fez coisas importantes" },
-  { "id": "fadas", "nome": "Contos de fadas", "descricao": "Os contos clássicos, recontados" },
-  { "id": "fabulas", "nome": "Fábulas", "descricao": "Bichos que ensinam alguma coisa" },
-  { "id": "folclore", "nome": "Folclore brasileiro", "descricao": "Lendas e personagens do Brasil" },
-  { "id": "mitologia", "nome": "Mitologia", "descricao": "Deuses, heróis e monstros dos povos antigos" },
-  { "id": "ficcao", "nome": "Ficção", "descricao": "Histórias inventadas, novinhas" },
-  { "id": "animais", "nome": "Bichos de verdade", "descricao": "Como os bichos são, o que fazem e os cuidados com eles" },
-  { "id": "ciencia", "nome": "Como funciona", "descricao": "Como funcionam as coisas do dia a dia e da natureza" },
-  { "id": "convivencia", "nome": "Convivência", "descricao": "Educação, respeito e as diferenças entre as pessoas" },
-  { "id": "religioes", "nome": "Religiões", "descricao": "Histórias contadas em várias religiões do mundo" },
-  { "id": "biblicas", "nome": "Histórias bíblicas", "descricao": "Histórias da Bíblia recontadas para crianças" }
+  { "id": "historicas", "nome": "Contos históricos", "grupo": "Pessoas", "descricao": "Gente de verdade que fez coisas importantes" },
+  { "id": "convivencia", "nome": "Convivência", "grupo": "Pessoas", "descricao": "Educação, respeito e as diferenças entre as pessoas" },
+  { "id": "corpo", "nome": "Corpo humano", "grupo": "Ciência", "descricao": "O que acontece dentro da gente e como cuidar do corpo" },
+  { "id": "ciencia", "nome": "Como funciona", "grupo": "Ciência", "descricao": "Como funcionam as coisas do dia a dia e da natureza" },
+  { "id": "animais", "nome": "Bichos de verdade", "grupo": "Ciência", "descricao": "Como os bichos são, o que fazem e os cuidados com eles" },
+  { "id": "fadas", "nome": "Contos de fadas", "grupo": "Contos e lendas", "descricao": "Os contos clássicos, recontados" },
+  { "id": "fabulas", "nome": "Fábulas", "grupo": "Contos e lendas", "descricao": "Bichos que ensinam alguma coisa" },
+  { "id": "ficcao", "nome": "Ficção", "grupo": "Contos e lendas", "descricao": "Histórias inventadas, novinhas" },
+  { "id": "folclore", "nome": "Folclore brasileiro", "grupo": "Contos e lendas", "descricao": "Lendas e personagens do Brasil" },
+  { "id": "mitologia", "nome": "Mitologia", "grupo": "Contos e lendas", "descricao": "Deuses, heróis e monstros dos povos antigos" },
+  { "id": "religioes", "nome": "Religiões do mundo", "grupo": "Religião", "descricao": "Histórias contadas em várias religiões do mundo" },
+  { "id": "biblicas", "nome": "Histórias bíblicas", "grupo": "Religião", "descricao": "Histórias da Bíblia recontadas para crianças" }
 ]

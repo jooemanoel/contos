@@ -1,6 +1,6 @@
 ---
 titulo: O tum-tum do coração
-categoria: ciencia
+categoria: corpo
 idade: 4+
 resumo: Caio encosta a orelha no peito da tia Rosa e ouve um tum-tum. Com um funil e uma mangueirinha, os dois escutam o coração, contam as batidas e descobrem para que ele trabalha tanto.
 capa: capa.svg

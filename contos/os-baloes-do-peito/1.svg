@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Caio puxando a pele de balão embaixo da garrafa, e o balãozinho se enchendo lá dentro</title>
+<path d="M0 242 H400"/>
+<g transform="translate(96 244) scale(1.75)"><path d="M-7 -32 L-8 0 M7 -32 L8 0 M-14 1 h8 M6 1 h8"/><path d="M-11 -34 h22 v14 h-22 Z" fill="#FFFFFF"/><path d="M-12 -66 L-14 -32 L14 -32 L12 -66 Z" fill="#FFFFFF"/><path d="M-10 -60 Q-20 -42 -18 -26 M10 -60 Q34 -46 46 -17"/><circle cx="46" cy="-15" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-78" r="12" fill="#FFFFFF"/><path d="M-12 -79 L-15 -84.1 L-9.3 -85.6 L-9 -91.4 L-3.5 -89.5 L0 -94.2 L3.5 -89.5 L9 -91.4 L9.3 -85.6 L15 -84.1 L12 -79"/><circle cx="-4.615384615384615" cy="-78" r="1.6" fill="currentColor"/><circle cx="4.615384615384615" cy="-78" r="1.6" fill="currentColor"/><path d="M-4 -72 q4 4 8 0"/></g>
+<path d="M186 60 H214 M200 22 V92"/><path d="M188 60 V78 Q150 90 150 124 V196 H250 V124 Q250 90 212 78 V60"/>
+<path d="M200 92 Q170 106 174 138 Q180 168 200 168 Q220 168 226 138 Q230 106 200 92 Z" fill="#FFFFFF"/><path d="M184 128 q2 -14 10 -18"/>
+<path d="M150 190 Q156 222 200 224 Q244 222 250 190"/><path d="M146 190 H254"/><path d="M200 224 L174 216"/>
+<path d="M200 12 l-5 -6 M200 12 l5 -6 M200 12 v-9"/>
+<g transform="translate(330 244) scale(1.35)"><path d="M-7 -46 L-8 0 M7 -46 L8 0 M-14 1 h8 M6 1 h8"/><path d="M-16 -96 L-18 -46 L18 -46 L16 -96 Z" fill="#FFFFFF"/><path d="M14 -90 Q24 -72 22 -56 M-14 -90 Q-30 -86 -42 -82"/><circle cx="-44" cy="-82" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><path d="M-14 -112 Q-15 -128 0 -127 Q15 -128 14 -112 L16 -90 M-14 -112 L-16 -90 M-10 -121 q10 6 20 0"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-4 -106 q4 4 8 0"/><circle cx="-5.384615384615384" cy="-112" r="4"/><circle cx="5.384615384615384" cy="-112" r="4"/></g>
+</svg>

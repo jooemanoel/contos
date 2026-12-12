@@ -1,6 +1,6 @@
 ---
 titulo: A vacina e os soldadinhos
-categoria: ciencia
+categoria: corpo
 idade: 4+
 resumo: Caio tem medo de tomar vacina. A tia Rosa conta como o corpo tem um exército de defesa e como a vacina ensina esse exército a reconhecer os germes antes que eles cheguem.
 capa: capa.svg

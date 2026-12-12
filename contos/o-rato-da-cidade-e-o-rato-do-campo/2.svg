@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O gato com a pata no buraco da parede, e os dois ratos encolhidos do lado de dentro</title>
+<path d="M214 0 V150 Q214 150 214 158 M214 240 V232 M228 0 V150 M228 240 V232"/><path d="M214 158 Q196 160 196 196 Q196 232 214 232 M228 158 V158 M214 150 H228 M214 232 H228"/>
+<path d="M0 240 H400"/>
+<path d="M0 214 H196 M236 60 h60 v22 h-60 M296 82 h60 v22 h-60 M236 126 h44 v22 h-44 M330 30 h70 v22 h-70 Z"/>
+<path d="M20 240 Q-6 180 40 160 Q60 130 96 140 Q140 160 130 240 Z" fill="#FFFFFF"/><path d="M24 236 Q-18 230 2 190 Q14 168 4 150"/>
+<path d="M124 186 Q170 180 214 198 Q240 194 244 206 Q244 218 214 216 Q160 216 120 220" fill="#FFFFFF"/><path d="M236 200 l12 -4 M238 206 h13 M236 212 l12 4"/>
+<path d="M64 104 L58 66 L86 84 Q100 80 114 84 L142 66 L138 104 Q146 140 102 146 Q58 142 64 104 Z" fill="#FFFFFF"/><circle cx="86" cy="108" r="6"/><circle cx="118" cy="108" r="6"/><path d="M86 103 v10 M118 103 v10 M97 122 h10 l-5 5 Z M102 127 v4 q-8 8 -14 1 M102 131 q8 8 14 1 M78 120 l-26 -4 M78 126 l-26 4 M126 120 l26 -4 M126 126 l26 4 M78 94 l12 5 M126 94 l-12 5"/>
+<g transform="translate(300 240) scale(1.25)">
+<path d="M14 -8 Q36 -4 34 -22 Q32 -32 40 -34"/><path d="M-6 -4 V0 M6 -4 V0 M-12 1 h8 M4 1 h8"/>
+<path d="M-9 -36 Q-18 -18 -14 -4 H14 Q18 -18 9 -36 Z" fill="#FFFFFF"/><path d="M-12 -28 Q-18 -30 -8 -34 M12 -28 Q18 -30 8 -34"/>
+<circle cx="-14" cy="-60" r="9" fill="#FFFFFF"/><circle cx="14" cy="-60" r="9" fill="#FFFFFF"/><circle cx="-14" cy="-60" r="4.5"/><circle cx="14" cy="-60" r="4.5"/>
+<path d="M-15 -50 Q-14 -64 0 -64 Q14 -64 15 -50 Q12 -36 0 -33 Q-12 -36 -15 -50 Z" fill="#FFFFFF"/>
+<circle cx="-5.5" cy="-51" r="3" /><circle cx="5.5" cy="-51" r="3" /><circle cx="-5.5" cy="-51" r="1" fill="currentColor"/><circle cx="5.5" cy="-51" r="1" fill="currentColor"/>
+<circle cx="0" cy="-43" r="2.2" fill="currentColor"/><path d="M-4 -42 l-13 -3 M-4 -40 l-13 2 M4 -42 l13 -3 M4 -40 l13 2 M-2 -37 q2 -3 4 0" stroke-width="1.6"/><path d="M-12 -62 Q0 -84 12 -62 Z M-20 -62 H20" fill="#FFFFFF"/><path d="M-9 -67 h18"/></g>
+<g transform="translate(358 240) scale(1.25)">
+<path d="M14 -8 Q36 -4 34 -22 Q32 -32 40 -34"/><path d="M-6 -4 V0 M6 -4 V0 M-12 1 h8 M4 1 h8"/>
+<path d="M-9 -36 Q-18 -18 -14 -4 H14 Q18 -18 9 -36 Z" fill="#FFFFFF"/><path d="M-12 -28 Q-22 -22 -20 -12 M12 -28 Q22 -22 20 -12"/>
+<circle cx="-14" cy="-60" r="9" fill="#FFFFFF"/><circle cx="14" cy="-60" r="9" fill="#FFFFFF"/><circle cx="-14" cy="-60" r="4.5"/><circle cx="14" cy="-60" r="4.5"/>
+<path d="M-15 -50 Q-14 -64 0 -64 Q14 -64 15 -50 Q12 -36 0 -33 Q-12 -36 -15 -50 Z" fill="#FFFFFF"/>
+<circle cx="-5.5" cy="-51" r="3" /><circle cx="5.5" cy="-51" r="3" /><circle cx="-5.5" cy="-51" r="1" fill="currentColor"/><circle cx="5.5" cy="-51" r="1" fill="currentColor"/>
+<circle cx="0" cy="-43" r="2.2" fill="currentColor"/><path d="M-4 -42 l-13 -3 M-4 -40 l-13 2 M4 -42 l13 -3 M4 -40 l13 2 M-2 -37 q2 -3 4 0" stroke-width="1.6"/><path d="M-3 -33 h6 l-2 5 l4 11 l-5 5 l-5 -5 l4 -11 Z" fill="currentColor"/></g>
+</svg>
