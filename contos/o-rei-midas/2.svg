@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>O rei Midas ajoelhado, triste, diante da filha que virou estátua de ouro</title>
+<path d="M29 232 V52 H51 V232 Z M24 52 h32 v-8 h-32 Z M24 232 h32 v-7 h-32 Z" fill="#FFFFFF"/><path d="M36 220 V57 M44 220 V57"/><path d="M349 232 V52 H371 V232 Z M344 52 h32 v-8 h-32 Z M344 232 h32 v-7 h-32 Z" fill="#FFFFFF"/><path d="M356 220 V57 M364 220 V57"/><path d="M16 44 H384"/>
+<path d="M0 236 Q200 236 400 236"/>
+<path d="M222 250 h76 v-14 h-76 Z" fill="#FFFFFF"/>
+<g transform="translate(260 236) scale(1.25)"><path d="M-12 1 h8 M4 1 h8"/><path d="M-8 -66 L-20 -4 L20 -4 L8 -66 Z" fill="#FFFFFF"/><path d="M10 -60 Q20 -42 18 -26 M-10 -60 Q-26 -56 -38 -52"/><circle cx="-40" cy="-52" r="3.5" fill="#FFFFFF"/><circle cx="0" cy="-78" r="12" fill="#FFFFFF"/><path d="M-12 -80 Q-10 -92 0 -91 Q10 -92 12 -80 M-12 -80 q-5 7.199999999999999 -3 14 M12 -80 q5 7.199999999999999 3 14"/><circle cx="-15" cy="-64" r="2.5" fill="#FFFFFF"/><circle cx="15" cy="-64" r="2.5" fill="#FFFFFF"/><circle cx="-4.615384615384615" cy="-78" r="1.6" fill="currentColor"/><circle cx="4.615384615384615" cy="-78" r="1.6" fill="currentColor"/><path d="M-4 -72 q4 4 8 0"/></g>
+<path d="M214 113 L216.1 117.9 L221 120 L216.1 122.1 L214 127 L211.9 122.1 L207 120 L211.9 117.9 Z"/><path d="M308 107 L309.5 110.5 L313 112 L309.5 113.5 L308 117 L306.5 113.5 L303 112 L306.5 110.5 Z"/><path d="M318 163 L320.1 167.9 L325 170 L320.1 172.1 L318 177 L315.9 172.1 L311 170 L315.9 167.9 Z"/><path d="M290 87 L291.5 90.5 L295 92 L291.5 93.5 L290 97 L288.5 93.5 L285 92 L288.5 90.5 Z"/><path d="M212 171 L214.1 175.9 L219 178 L214.1 180.1 L212 185 L209.9 180.1 L205 178 L209.9 175.9 Z"/>
+<path d="M112 250 Q108 206 134 188 H156 Q172 214 170 236 H190 V250 Z" fill="#FFFFFF"/><path d="M122 220 q22 8 46 0"/>
+<path d="M152 196 Q176 196 192 176"/><circle cx="194" cy="173" r="3.5" fill="#FFFFFF"/>
+<circle cx="146" cy="170" r="14" fill="#FFFFFF"/>
+<path d="M133 172 Q132 194 146 200 Q160 194 159 172 Q153 178 146 177 Q139 178 133 172 Z" fill="#FFFFFF"/>
+<path d="M134 160 L134 146 L140 153 L146 142 L152 153 L158 146 L158 160 Z" fill="#FFFFFF"/>
+<circle cx="141" cy="168" r="1.6" fill="currentColor"/><circle cx="152" cy="168" r="1.6" fill="currentColor"/><path d="M137 163 l6 -2 M156 163 l-6 -2"/><path d="M156 172 q3 5 0 7 q-3 -2 0 -7"/>
+</svg>

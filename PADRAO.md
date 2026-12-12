@@ -98,6 +98,14 @@ Valem para as categorias `animais` (Bichos de verdade), `ciencia` (Como funciona
 - **Convivência:** situações do dia a dia da criança, sem discurso político e sem culpa. O final mostra algo ao alcance da criança (cumprimentar, dividir com discrição, perguntar antes de ajudar) e deixa para os adultos o que é dos adultos.
 - Nas 5 perguntas, ao menos uma do tipo "o que fazer se...", quando o tema pedir.
 
+### Mitologia e religiões
+
+- `mitologia` é para as histórias de povos antigos (gregos, nórdicos, egípcios...). `religioes` é para as religiões que têm seguidores hoje. **Nunca chamar uma religião viva de mitologia.** As histórias da Bíblia continuam em `biblicas`.
+- **Dizer de quem é a história**, no começo ou no fim ("no hinduísmo, contam que..."), sem afirmar nem negar que aconteceu, sem comparar religiões e sem tentar convencer.
+- Tom de respeito: nada de piada com o que é sagrado. Os nomes e objetos importantes são explicados no próprio texto.
+- Registrar nas `notas` a fonte, as variações conhecidas, o que foi amenizado e o que foi inventado.
+- **Imagens:** respeitar o costume de cada religião. Maomé e os outros profetas do islã não são desenhados.
+
 ### Direitos autorais
 
 - **Sempre recontar com palavras próprias.** Os contos clássicos (Grimm, Andersen, Perrault, Esopo, La Fontaine) e as lendas do folclore são de domínio público; as traduções e adaptações publicadas, não.

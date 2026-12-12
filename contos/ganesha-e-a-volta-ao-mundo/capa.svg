@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Ganesha sorrindo, com a manga dourada e o ratinho ao lado</title>
+<path d="M-10 230 L60 140 L110 200 L200 100 L290 200 L340 146 L410 230"/><path d="M42 163 l10 8 l8 -8 l10 10 l12 -10 M174 129 l12 10 l14 -12 l12 12 l14 -10 M324 164 l8 8 l8 -8 l8 8 l8 -8"/>
+<circle cx="350" cy="50" r="16"/><path d="M350 24 v-7 M350 76 v7 M324 50 h-7 M376 50 h7 M332 32 l-5 -5 M368 32 l5 -5 M332 68 l-5 5 M368 68 l5 5"/>
+<path d="M0 280 Q200 274 400 280"/>
+<g transform="translate(50 288) scale(1.1)"><path d="M0 0 V-22 M0 -10 q8 -6 12 -2 q-6 6 -12 2"/><circle cx="-6" cy="-30" r="4" fill="#FFFFFF"/><circle cx="6" cy="-30" r="4" fill="#FFFFFF"/><circle cx="-4" cy="-37" r="4" fill="#FFFFFF"/><circle cx="4" cy="-37" r="4" fill="#FFFFFF"/><circle cx="0" cy="-32" r="3.5" fill="#FFFFFF"/></g><g transform="translate(82 292) scale(0.9)"><path d="M0 0 V-22 M0 -10 q8 -6 12 -2 q-6 6 -12 2"/><circle cx="-6" cy="-30" r="4" fill="#FFFFFF"/><circle cx="6" cy="-30" r="4" fill="#FFFFFF"/><circle cx="-4" cy="-37" r="4" fill="#FFFFFF"/><circle cx="4" cy="-37" r="4" fill="#FFFFFF"/><circle cx="0" cy="-32" r="3.5" fill="#FFFFFF"/></g><g transform="translate(362 290) scale(1.1)"><path d="M0 0 V-22 M0 -10 q8 -6 12 -2 q-6 6 -12 2"/><circle cx="-6" cy="-30" r="4" fill="#FFFFFF"/><circle cx="6" cy="-30" r="4" fill="#FFFFFF"/><circle cx="-4" cy="-37" r="4" fill="#FFFFFF"/><circle cx="4" cy="-37" r="4" fill="#FFFFFF"/><circle cx="0" cy="-32" r="3.5" fill="#FFFFFF"/></g>
+<g transform="translate(190 286) scale(1.75)">
+<path d="M-10 -18 L-12 0 M10 -18 L12 0 M-19 1 h9 M10 1 h9"/>
+<path d="M-15 -64 Q-36 -40 -26 -12 H26 Q36 -40 15 -64 Z" fill="#FFFFFF"/><path d="M-30 -30 Q0 -16 30 -30 M-8 -22 L-4 -12 M8 -22 L4 -12"/>
+<path d="M-15 -56 Q-34 -46 -30 -30 M15 -56 Q40 -40 58 -52"/><circle cx="-30" cy="-27" r="3.5" fill="#FFFFFF"/><circle cx="60" cy="-53" r="3.5" fill="#FFFFFF"/>
+<path d="M-15 -98 Q-50 -116 -48 -84 Q-46 -62 -16 -74 Z M15 -98 Q50 -116 48 -84 Q46 -62 16 -74 Z" fill="#FFFFFF"/><path d="M-22 -92 Q-42 -100 -40 -82 M22 -92 Q42 -100 40 -82"/>
+<circle cx="0" cy="-86" r="21" fill="#FFFFFF"/>
+<path d="M-15 -101 L-17 -118 L-7 -110 L0 -128 L7 -110 L17 -118 L15 -101 Q0 -108 -15 -101 Z" fill="#FFFFFF"/><circle cx="0" cy="-112" r="2"/>
+<circle cx="-9" cy="-90" r="1.8" fill="currentColor"/><circle cx="9" cy="-90" r="1.8" fill="currentColor"/><path d="M0 -100 v6"/>
+<path d="M-9 -74 q-8 4 -9 12 q8 -1 12 -8 Z M9 -74 q5 2 6 5 l-8 1 Z" fill="#FFFFFF"/>
+<path d="M-7 -84 Q-9 -58 1 -50 Q14 -46 18 -58 Q11 -54 8 -60 Q5 -68 7 -84" fill="#FFFFFF"/><path d="M-6 -74 h11 M-6 -66 h12"/></g>
+<g transform="translate(295 192) scale(1.4)"><path d="M0 0 Q-16 -4 -14 -18 Q-12 -32 4 -30 Q18 -26 15 -12 Q12 2 0 0 Z" fill="#FFFFFF"/><path d="M4 -30 q0 -6 4 -8 M6 -35 q10 -6 14 2 q-8 4 -14 -2"/></g>
+<path d="M330 131 L332.1 135.9 L337 138 L332.1 140.1 L330 145 L327.9 140.1 L323 138 L327.9 135.9 Z"/><path d="M334 171 L335.5 174.5 L339 176 L335.5 177.5 L334 181 L332.5 177.5 L329 176 L332.5 174.5 Z"/><path d="M292 123 L293.5 126.5 L297 128 L293.5 129.5 L292 133 L290.5 129.5 L287 128 L290.5 126.5 Z"/>
+<g transform="translate(304 284) scale(1.7)"><path d="M-14 -6 q-14 2 -22 -6"/><ellipse cx="0" cy="-8" rx="14" ry="9" fill="#FFFFFF"/><circle cx="6" cy="-18" r="5" fill="#FFFFFF"/><circle cx="14" cy="-10" r="6" fill="#FFFFFF"/><path d="M20 -10 l4 1"/><circle cx="15" cy="-12" r="1.2" fill="currentColor"/><path d="M-6 0 v2 M6 0 v2"/></g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <title>Thor, de barba e capa, erguendo o martelo entre raios e nuvens</title>
+<g transform="translate(50 70) scale(1.5)"><path d="M0 0 q-14 0 -12 -12 q2 -12 16 -10 q4 -14 20 -12 q14 2 14 14 q14 -2 14 10 q0 10 -12 10 Z" fill="#FFFFFF"/></g><g transform="translate(290 66) scale(1.5)"><path d="M0 0 q-14 0 -12 -12 q2 -12 16 -10 q4 -14 20 -12 q14 2 14 14 q14 -2 14 10 q0 10 -12 10 Z" fill="#FFFFFF"/></g>
+<g transform="translate(80 84) scale(1.1)"><path d="M0 0 L-16 34 L-3 32 L-14 64 L16 24 L3 26 L14 0 Z" fill="#FFFFFF"/></g><g transform="translate(340 74) scale(1.1)"><path d="M0 0 L-16 34 L-3 32 L-14 64 L16 24 L3 26 L14 0 Z" fill="#FFFFFF"/></g>
+<path d="M0 260 L60 190 L110 236 L170 180 M240 190 L300 230 L350 176 L400 240"/>
+<path d="M0 282 Q200 274 400 282"/>
+<g transform="translate(237 120) rotate(12) scale(1.15)"><path d="M-4 0 V-34 H4 V0 Z" fill="#FFFFFF"/><path d="M-22 -32 V-56 H22 V-32 Z" fill="#FFFFFF"/><path d="M-14 -32 v-24 M14 -32 v-24 M-4 -8 h8 M-4 -16 h8"/></g>
+<g transform="translate(200 284) scale(1.55)"><path d="M-14 -95 L-34 -10 L34 -10 L14 -95 Z" fill="#FFFFFF"/><path d="M-7 -26 L-8 0 M7 -26 L8 0"/><path d="M-12 1 h8 M4 1 h8"/><path d="M-12 -96 L-24 -26 L24 -26 L12 -96 Z" fill="#FFFFFF"/><path d="M-18 -46 h36"/><path d="M-14 -90 L-28 -70 L-15 -56 M14 -90 Q30 -94 25 -110"/><circle cx="25" cy="-113" r="4" fill="#FFFFFF"/><circle cx="0" cy="-112" r="14" fill="#FFFFFF"/><path d="M-14 -112 Q-15 -128 0 -127 Q15 -128 14 -112 L16 -90 M-14 -112 L-16 -90 M-10 -121 q10 6 20 0"/><circle cx="-5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><circle cx="5.384615384615384" cy="-112" r="1.6" fill="currentColor"/><path d="M-13 -110 Q-14 -86 0 -82 Q14 -86 13 -110 Q7 -104 0 -105 Q-7 -104 -13 -110 Z" fill="#FFFFFF"/></g>
+</svg>
